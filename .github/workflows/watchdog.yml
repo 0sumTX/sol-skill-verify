@@ -1,4 +1,4 @@
-name: Solana Skill & pay.sh Watchdog
+name: Solana Skill Registry Watchdog
 
 on:
   schedule:
@@ -38,7 +38,7 @@ jobs:
           npm run build
           npm test
 
-      - name: Run 1-PDA Merkle Snapshot & HTTP 402 payTo Watchdog
+      - name: Run 1-PDA Merkle Snapshot and Continuity Checks
         id: snapshot
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -63,6 +63,7 @@ jobs:
           fi
 
           node dist/cli.js snapshot \
+            --sources sources.json \
             --out-dir registry/snapshot \
             --manifest-uri "$MANIFEST_URI" \
             --cluster "$SOLANA_CLUSTER" \
@@ -100,7 +101,7 @@ jobs:
             const body = [
               `### Watchdog Quarantined ${alert.count} Skill Change(s)`,
               "",
-              `These skills were **excluded from the on-chain 1-PDA Merkle root** because they triggered continuity or security checks:`,
+              `These skills were **excluded from the onchain 1-PDA Merkle root** because they triggered continuity or security checks:`,
               "",
               "| Repo | Skill Path | Reason | Detail |",
               "|---|---|---|---|",

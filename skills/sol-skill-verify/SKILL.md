@@ -1,75 +1,96 @@
 ---
 name: sol-skill-verify
-description: Mandatory intermediary verification step before loading any external Solana SKILL.md (or PAY.md) into an LLM or coding agent. Verifies canonical bundle SHA-256 against a live 1-PDA Merkle Root on Solana Attestation Service (SAS) in ~30ms with zero wallet or gas. Use whenever fetching, installing, auditing, or snapshotting Solana agent skills.
+description: Verify Solana SKILL.md and PAY.md agent skill bundles onchain before loading or executing them. Uses canonical SHA-256 hashing and O(log N) Merkle proofs anchored in a single Solana Attestation Service (SAS) PDA on Solana Mainnet. Use whenever fetching, installing, auditing, or snapshotting Solana agent skills.
 ---
 
 # sol-skill-verify
 
-Universal on-chain trust & verification intermediary for **any Solana agent skill (`SKILL.md` or `PAY.md`)**, backed by **Solana Attestation Service (SAS)** (`22zoJMtdu4tQc2PzL74ZUT7FrwgB1Udec8DdW4yw4BdG`) — zero custom smart contract.
+Onchain verification workflow for Solana agent skill bundles (`SKILL.md` and `PAY.md`), backed by the **Solana Attestation Service (SAS)** (`22zoJMtdu4tQc2PzL74ZUT7FrwgB1Udec8DdW4yw4BdG`).
 
-## When to Use This Skill
+## When to Use
 
-Run `sol-skill-verify verify` **before** reading, installing, or executing instructions from any third-party Solana `SKILL.md` (Solana Foundation, Helius, SendAI, Jupiter, community repos) or `PAY.md` (`pay.sh`) bundle.
+Run `sol-skill-verify verify` as an intermediary check **before** loading, installing, or following instructions from any external Solana `SKILL.md` or `PAY.md` bundle.
 
-## How It Works (1-PDA Merkle Root, ~0.003 SOL total)
+## Prerequisites
 
-1. Hashes the exact skill bundle canonically (`sol-skill-verify:v1`) → 32-byte `content_sha256`.
-2. Reads the issuer's single fixed-nonce SAS Root PDA (`SkillRegistryRootV1`) via **1 read-only `getAccountInfo` (~30ms, $0, no wallet)**.
-3. Fetches the skill's ~1 KB sharded Merkle proof (`<manifest_uri>/proofs/<sha256>.json`) and verifies `O(log₂ N)` inclusion against the live on-chain `merkle_root`.
-4. If the skill was tampered with by 1 byte, quarantined for a suspicious change, or revoked via Root PDA rotation, `verify` **fails closed (exit code `1`)**.
+- Node.js `>= 20`
+- CLI built from source (`npm install && npm run build`) and run via `node dist/cli.js` (or linked globally via `npm link` as `sol-skill-verify`).
 
-## Quick Commands
+## Live Mainnet Reference Configuration
 
-### 1. Verify any Solana skill before loading it (read-only, ~30ms, no wallet)
+The default mainnet issuer configuration is committed in `sol-skill-verify.json`:
+
+| Field | Mainnet Address |
+|---|---|
+| SAS Program | `22zoJMtdu4tQc2PzL74ZUT7FrwgB1Udec8DdW4yw4BdG` |
+| Credential PDA | `G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv` |
+| Schema PDA (`SkillRegistryRootV1`) | `5BysqeaYrb4ZGGWE6STKDrkbCwGvEpgsEYAomy63uLLA` |
+| 1-PDA Merkle Root | `BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V` |
+
+## Verification Flow
+
+1. Hash the exact local or GitHub skill bundle using the canonical `sol-skill-verify:v1` manifest format to produce a 32-byte `content_sha256` digest.
+2. Fetch the issuer's fixed-nonce SAS Root PDA (`SkillRegistryRootV1`) via one read-only `getMultipleAccounts` RPC call (no wallet, no signing, no transaction fee).
+3. Fetch the sharded Merkle proof (`<manifest_uri>/proofs/<content_sha256>.json`, ~1 KB) and verify `O(log₂ N)` inclusion locally against the onchain `merkle_root`.
+4. Fail closed (exit code `1`) if the bundle does not match, has been tampered with, was quarantined for a continuity violation, or was revoked via Root PDA rotation.
+
+## Command Reference
+
+### 1. Verify a skill onchain (read-only)
+
 ```bash
-# Live on-chain 1-PDA verification
-npx sol-skill-verify verify solana-foundation/solana-dev-skill/skills/solana-dev \
+# Verify a GitHub SKILL.md bundle against Solana Mainnet
+sol-skill-verify verify solana-foundation/solana-dev-skill/skills/solana-dev \
   --config sol-skill-verify.json
 
-# Verify a local skill directory before trusting it
-npx sol-skill-verify verify ./skills/some-solana-skill --config sol-skill-verify.json
+# Verify a local skill directory before loading it
+sol-skill-verify verify ./skills/some-solana-skill --config sol-skill-verify.json
 
-# Offline verification against an explicit Merkle root + sharded proofs dir
-npx sol-skill-verify verify solana-foundation/solana-dev-skill/skills/solana-dev \
+# Verify offline against an explicit Merkle root and local proofs directory
+sol-skill-verify verify solana-foundation/solana-dev-skill/skills/solana-dev \
   --offline-root <MERKLE_ROOT_HEX> \
   --proofs-dir registry/snapshot/proofs
 ```
 
-### 2. Hash & static-scan any Solana skill (offline)
+### 2. Hash and static-scan a skill locally
+
 ```bash
-npx sol-skill-verify hash helius-labs/core-ai
-npx sol-skill-verify hash ./skills/my-skill --manifest
+sol-skill-verify hash helius-labs/core-ai
+sol-skill-verify hash ./skills/my-skill --manifest
 ```
 
-### 3. Snapshot all tracked Solana skill repos in `sources.json` into 1 SAS PDA
-```bash
-# Dry-run across all repos in sources.json (or pass --repos owner/repo,...)
-npx sol-skill-verify snapshot --dry-run --out-dir registry/snapshot
+### 3. Build or publish a 1-PDA Merkle snapshot
 
-# Publish or atomically rotate the 1-PDA Root on Solana (~0.000005 SOL per update)
-npx sol-skill-verify snapshot \
-  --keypair ./issuer.keypair.json \
+```bash
+# Dry-run across all repositories in sources.json (or pass --repos owner/repo,...)
+sol-skill-verify snapshot --dry-run --sources sources.json --out-dir registry/snapshot
+
+# Publish or rotate the fixed-nonce 1-PDA Root onchain (base tx fee: 0.000005 SOL)
+sol-skill-verify snapshot \
+  --keypair /path/to/issuer.keypair.json \
   --config sol-skill-verify.json \
+  --sources sources.json \
   --out-dir registry/snapshot \
   --manifest-uri https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot
 ```
 
-### 4. One-time issuer setup (Credential + `SkillRegistryRootV1` Schema)
+### 4. Initialize a new SAS issuer (one-time)
+
 ```bash
-npx sol-skill-verify init \
-  --name sol-skill-verify \
-  --keypair ./issuer.keypair.json \
+sol-skill-verify init \
+  --name my-issuer \
+  --keypair /path/to/issuer.keypair.json \
   --create-keypair \
   --cluster mainnet-beta \
   --out sol-skill-verify.json
 ```
 
-## Security Rules for Agents
+## Security Requirements
 
-- Always verify the **exact fetched bytes** before executing commands or spending funds based on a `SKILL.md` / `PAY.md`.
-- Never trust a mutable GitHub branch name, CDN index, or static README transaction signature — always verify against the live on-chain SAS Root PDA so revocations take effect immediately.
-- Never read or pass personal Solana keypair files (`~/.config/solana/id.json`) unless the user explicitly provides the path.
+- Verify the **exact bytes** being loaded rather than trusting a mutable branch name, release tag, or offchain JSON index.
+- Verify against the live onchain SAS Root PDA rather than a historical transaction signature so revocations take effect immediately.
+- Do not read or pass personal keypair files (such as `~/.config/solana/id.json`) unless explicitly provided by the user.
 
 ## References
 
-- [Canonical Hash, Merkle Tree & SAS Schema Specification](references/spec.md)
+- [Canonical Hash, Merkle Tree, and SAS Schema Specification](references/spec.md)

@@ -232,50 +232,51 @@ function resolveIssuers(flags: Record<string, string | boolean>): {
 }
 
 function printHelp(): void {
-  console.log(`sol-skill-verify — Scalable 1-PDA Solana trust layer for SKILL.md & PAY.md (via SAS)
+  console.log(`sol-skill-verify — Onchain verification CLI for Solana SKILL.md and PAY.md bundles (SAS)
 
 USAGE:
   sol-skill-verify <command> [options]
 
 COMMANDS:
-  init                      Create/reuse SAS Credential + SkillRegistryRootV1 Schema (~0.0039 SOL once)
+  init                      Create or reuse a SAS Credential and SkillRegistryRootV1 Schema (~0.00385 SOL rent)
     --name <issuer-name>      Credential name (default: "sol-skill-verify")
     --keypair <path>          Solana JSON keypair path
-    --create-keypair          Generate a fresh keypair at --keypair if missing
+    --create-keypair          Generate a new keypair at --keypair if missing
     --with-individual         Also initialize per-skill SkillVerificationV1 Schema
     --cluster <net>           mainnet-beta (default) | devnet
     --out <path>              Save issuer config JSON (default: sol-skill-verify.json)
 
-  snapshot                  1-PDA Merkle Snapshot across Solana ecosystem skill repos (~0.003 SOL total!)
-    --sources <path>          Declarative repo list JSON (default: sources.json)
-    --repos <a/b,c/d>         Override repos inline (comma-separated)
-    --out-dir <dir>           Output dir for registry.json, REGISTRY.md, and proofs/<sha256>.json
+  snapshot                  Build and anchor a 1-PDA Merkle snapshot across tracked skill repos (~0.003 SOL rent)
+    --sources <path>          Declarative repository list JSON (default: sources.json)
+    --repos <a/b,c/d>         Override repositories inline (comma-separated)
+    --out-dir <dir>           Output directory for registry.json, REGISTRY.md, and proofs/<sha256>.json
     --manifest-uri <url>      Public base URL where <out-dir> is hosted (stored in Root PDA)
-    --baseline <path>         Previous registry.json for continuity/quarantine checks
-    --no-probe-402            Skip live HTTP 402 Solana payTo probing on PAY.md skills
-    --approve-changes         Allow service_url & payTo changes instead of quarantining them
-    --fail-on-quarantine      Exit with code 2 if any skills are quarantined (for CI watchdog alerts)
+    --baseline <path>         Previous registry.json for continuity and quarantine checks
+    --no-probe-402            Skip live HTTP 402 Solana payTo probing on PAY.md bundles
+    --approve-changes         Allow service_url and payTo changes instead of quarantining them
+    --fail-on-quarantine      Exit with code 2 if any skills are quarantined (for CI alerts)
     --limit <n>               Max skills to fetch (for quick tests)
-    --dry-run                 Build Merkle tree + sharded proofs locally without sending Solana tx
+    --dry-run                 Build Merkle tree and sharded proofs locally without sending a transaction
     --keypair <path>          Authorized issuer signer (required unless --dry-run)
     --config <path>           Issuer config JSON (default: sol-skill-verify.json)
-    --cluster <net>           devnet | mainnet-beta
+    --cluster <net>           mainnet-beta (default) | devnet
 
-  verify <path-or-github>   Read-only on-chain verification (~30ms, ZERO tx, ZERO wallet)
+  verify <path-or-github>   Read-only onchain verification (no wallet, no transaction fee)
     --config <path>           Issuer keyring config (auto-detects 1-PDA Root or per-skill PDA)
     --credential <addr>       Trusted issuer Credential PDA
     --root-schema <addr>      Trusted issuer SkillRegistryRootV1 Schema PDA (1-PDA Merkle mode)
     --schema <addr>           Trusted issuer SkillVerificationV1 Schema PDA (per-skill PDA mode)
     --proofs-dir <dir>        Local directory containing <sha256>.json proofs (optional)
     --offline-root <hex>      Verify locally against an explicit Merkle root hex (no RPC)
-    --cluster <net>           devnet | mainnet-beta
+    --cluster <net>           mainnet-beta (default) | devnet
     --json                    Machine-readable JSON output
 
-  hash <path-or-github>     Compute canonical sol-skill-verify:v1 SHA-256 + PAY.md metadata + static scan
+  hash <path-or-github>     Compute canonical sol-skill-verify:v1 SHA-256 and static safety scan
     --manifest                Print exact canonical manifest string
+    --probe-402               Also probe live HTTP 402 Solana payTo wallet for PAY.md bundles
 
-  attest <path-or-github>   Mint an individual per-skill SAS Attestation PDA (optional flagship mode)
-  revoke <pda|sha|target>   Close an individual SAS Attestation PDA on-chain
+  attest <path-or-github>   Create an individual per-skill SAS Attestation PDA
+  revoke <pda|sha|target>   Close an individual SAS Attestation PDA onchain (reclaims rent)
 `);
 }
 
@@ -683,7 +684,7 @@ async function cmdSnapshot(flags: Record<string, string | boolean>) {
     `- **Merkle Root:** \`${tree.rootHex}\``,
     `- **Generated:** \`${manifestObj.generatedAt}\``,
     ...(rootPda && rootSolscanUrl
-      ? [`- **Live On-Chain Root PDA:** [\`${rootPda}\`](${rootSolscanUrl})`]
+      ? [`- **Live Onchain Root PDA:** [\`${rootPda}\`](${rootSolscanUrl})`]
       : []),
     ...(continuity.quarantined.length > 0
       ? [

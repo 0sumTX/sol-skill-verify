@@ -1,5 +1,5 @@
-name: "Attest Solana Skill (Zero-Wallet OIDC)"
-description: "Automatically mint a Solana Attestation Service (SAS) PDA for SKILL.md / PAY.md using GitHub OIDC (no wallet, no SOL, no secrets required)"
+name: "Attest Solana Skill (GitHub OIDC)"
+description: "Create a Solana Attestation Service (SAS) PDA for a SKILL.md or PAY.md bundle using GitHub OIDC (no wallet, SOL, or repository secrets required)"
 inputs:
   skill-path:
     description: "Path to SKILL.md, PAY.md, or skill directory inside the repo"
@@ -13,10 +13,10 @@ outputs:
     description: "Derived SAS Attestation PDA address"
     value: ${{ steps.attest.outputs.pda }}
   solscan-url:
-    description: "Solscan link to the live on-chain PDA"
+    description: "Solscan link to the live onchain PDA"
     value: ${{ steps.attest.outputs.solscan_url }}
   badge-markdown:
-    description: "Ready-to-paste README badge markdown"
+    description: "Markdown badge linking to the Solscan PDA"
     value: ${{ steps.attest.outputs.badge }}
 runs:
   using: "composite"

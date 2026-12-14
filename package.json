@@ -1,7 +1,7 @@
 {
   "name": "sol-skill-verify",
   "version": "0.1.0",
-  "description": "Solana on-chain trust layer for SKILL.md & PAY.md files powered by Solana Attestation Service (SAS)",
+  "description": "Onchain verification layer for Solana SKILL.md and PAY.md agent skill bundles powered by the Solana Attestation Service (SAS)",
   "type": "module",
   "bin": {
     "sol-skill-verify": "./dist/cli.js"
@@ -18,8 +18,18 @@
     "dist",
     "skills",
     "sources.json",
-    "README.md"
+    "sol-skill-verify.json",
+    "README.md",
+    "LICENSE"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0sumTX/sol-skill-verify.git"
+  },
+  "homepage": "https://github.com/0sumTX/sol-skill-verify#readme",
+  "bugs": {
+    "url": "https://github.com/0sumTX/sol-skill-verify/issues"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "tsx src/cli.ts",
@@ -32,9 +42,8 @@
     "solana-attestation-service",
     "skill-md",
     "agent-skills",
-    "pay-sh",
-    "verification",
-    "trust-layer"
+    "merkle-proof",
+    "verification"
   ],
   "license": "MIT",
   "engines": {
@@ -42,7 +51,7 @@
   },
   "dependencies": {
     "@solana/kit": "^2.1.1",
-    "sas-lib": "latest"
+    "sas-lib": "^1.0.10"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
