@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "191a21b554ec97cbaa71231dee94e2966afb55c6e09acd3387adb8b7aeee3db8",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/pumpfun",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "fdd94fbf9830cdc29eb819c887573d531821a91c6228bf724e10e8cb6fdcb010",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "1715a59ece3a8a8b0a55c95e541e36c21a85a379557f598017bb12cde9ede4a7",
+    "e940ef83751054c031af957b083af64ad36cc8a418d5b15f3f97a55724be4b95",
+    "dc3e780f0a70ae6b14f45c91eda99a872afd95b5076b508263be0dd4296ae948",
+    "0698733b0d4ac64c2c06015fe13dfac06c49e45821748b947c22c6951f53c0b9",
+    "efcf898d228347500218f2baa9640c50b2f26ad7efcd0c92a0f3472a9e1cb7b7",
+    "fbd0be70e99f3eccea6027e43148f76cb1cf8fcf4ebc26e81caf4c94754adbd7",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

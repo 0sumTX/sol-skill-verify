@@ -1,0 +1,23 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "eb210a93ca133378b3234e99c07d9d2d82b56f8e7d1214e00d4f83f68af5f933",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/solana-foundation/google/kgsearch",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "4e43768cd72595507265ee672375b180fac1455e631c771b94c4f751d09d443d",
+    "service_url": "https://kgsearch.google.gateway-402.com",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "edecb8c6f2f7d86daad85a16b16aef55cb8a782b9c590e8c03559e5ea2d583af",
+    "29b08e10db30e93322a1b91ae8713350e89b2a4e7fd256e4a424655a5a37b180",
+    "9802c5cd5d0cb310e3f29706bed66b112f9327cc08703363f15637bfc0de8383",
+    "f58d875160c93cf89007feaa496ae082b5a8aa0382881b17c77f34715b4784a2",
+    "596de316b8c838162af1b763d7f9858eee6125eae0e1eaa14ee9447685c3565a",
+    "dd150e1807898d4a9908fc181b3abb9ae7ded82adc75ae1809ed332f4bfabd09"
+  ]
+}

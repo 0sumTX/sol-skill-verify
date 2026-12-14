@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "9841969e67a48a6cd157b21c8358b94bd4ceb75156a49da703dcb6468b861db2",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/solana-agent-kit",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "2ab2cb5b892f5dbab87dfa4f88625b57df38b97b7040fdafc9e6e17d63dbe504",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "98722cfc8c7486f2a5e1301f681066a503c56fe695fe73707578100b0604dfec",
+    "31a6343679a489296fb865fcd3374b986ad8783691b14c0388bba4d2875fd035",
+    "2dc9a9dcf7bd4d1842317ede490bcef2a1071f407ef0080c13adef645a53c129",
+    "897618134a7ea3310873e044a849110f0bc4ff8d9d318897baa838e9f74f6711",
+    "22aa6f5f95df47aee907f47dbb45f8b01b43c70604b998d8cf6925cbdca08624",
+    "575786e2d5c8a2cd876112b30303d5924c727cf31edc8446b2dd8378d9d80951",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

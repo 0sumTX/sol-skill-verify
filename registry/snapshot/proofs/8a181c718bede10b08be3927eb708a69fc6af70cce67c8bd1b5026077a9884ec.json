@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "0223cb8ea9c1dd41fbfb31c618b2b4313d3af4636a94e5eb45f540df05d8c938",
+  "leaf": {
+    "repo": "helius-labs/core-ai",
+    "skill_path": "helius-skills/helius-okx",
+    "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+    "content_sha256": "8a181c718bede10b08be3927eb708a69fc6af70cce67c8bd1b5026077a9884ec",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@9fcc4f52"
+  },
+  "proof": [
+    "0398d1f124c8405e7d01023e47fba05cb9a02907d325cb634ac365c26fcb5336",
+    "d5cd7349a6901cffb406c9798544079f7b1c8fb9615dd9ca0183ef733fef3834",
+    "cf3dd86e6baa0fd11ae2d8c3947c5dc82c16d5980bf6d7da0fc5f0519939b679",
+    "f3bb95fe49cc3a5a3b46131b05f8415ce29d18e2609a0237b4e38f3b22476576",
+    "4d88415f2a4e997c929b55b2206710672d1e677cc3846a92227512d5d1c44210",
+    "fbd0be70e99f3eccea6027e43148f76cb1cf8fcf4ebc26e81caf4c94754adbd7",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

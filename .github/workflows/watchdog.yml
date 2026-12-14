@@ -1,0 +1,128 @@
+name: Solana Skill & pay.sh Watchdog
+
+on:
+  schedule:
+    # Run every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      approve_changes:
+        description: "Approve PAY.md service_url / payTo changes instead of quarantining"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Force dry-run (skip on-chain 1-PDA Root rotation)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install, build, and run unit tests
+        run: |
+          npm ci
+          npm run build
+          npm test
+
+      - name: Run 1-PDA Merkle Snapshot & HTTP 402 payTo Watchdog
+        id: snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SOLANA_CLUSTER: ${{ vars.SOLANA_CLUSTER || 'mainnet-beta' }}
+          SOLANA_RPC_URL: ${{ secrets.SOLANA_RPC_URL }}
+          ISSUER_KEYPAIR_JSON: ${{ secrets.ISSUER_KEYPAIR_JSON }}
+          MANIFEST_URI: ${{ vars.MANIFEST_URI || format('https://raw.githubusercontent.com/{0}/main/registry/snapshot', github.repository) }}
+        run: |
+          set -euo pipefail
+          EXTRA_ARGS=()
+          if [[ "${{ inputs.approve_changes }}" == "true" ]]; then
+            EXTRA_ARGS+=(--approve-changes)
+          fi
+
+          if [[ -n "${ISSUER_KEYPAIR_JSON:-}" && "${{ inputs.dry_run }}" != "true" && -f "sol-skill-verify.json" ]]; then
+            printf '%s' "$ISSUER_KEYPAIR_JSON" > /tmp/issuer.keypair.json
+            chmod 600 /tmp/issuer.keypair.json
+            trap 'rm -f /tmp/issuer.keypair.json' EXIT
+            EXTRA_ARGS+=(--keypair /tmp/issuer.keypair.json --config sol-skill-verify.json)
+          else
+            EXTRA_ARGS+=(--dry-run)
+          fi
+
+          node dist/cli.js snapshot \
+            --out-dir registry/snapshot \
+            --manifest-uri "$MANIFEST_URI" \
+            --cluster "$SOLANA_CLUSTER" \
+            "${EXTRA_ARGS[@]}"
+
+          QUARANTINED=$(jq -r '.count // 0' registry/snapshot/quarantine-alert.json)
+          ROOT=$(jq -r '.merkleRoot' registry/snapshot/registry.json)
+          SKILLS=$(jq -r '.skillCount' registry/snapshot/registry.json)
+          echo "quarantined=${QUARANTINED}" >> "$GITHUB_OUTPUT"
+          echo "merkle_root=${ROOT}" >> "$GITHUB_OUTPUT"
+          echo "skill_count=${SKILLS}" >> "$GITHUB_OUTPUT"
+
+      - name: Commit updated snapshot, sharded proofs, and REGISTRY.md
+        run: |
+          git config user.name "sol-skill-verify-watchdog[bot]"
+          git config user.email "watchdog@sol-skill-verify.local"
+          git add registry/snapshot/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(watchdog): update snapshot (${{ steps.snapshot.outputs.skill_count }} skills, root ${{ steps.snapshot.outputs.merkle_root }})"
+            git push
+          else
+            echo "No snapshot changes detected."
+          fi
+
+      - name: Open GitHub Security Alert Issue on Quarantine
+        if: steps.snapshot.outputs.quarantined != '0'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("node:fs");
+            const alert = JSON.parse(fs.readFileSync("registry/snapshot/quarantine-alert.json", "utf8"));
+            const rows = alert.quarantined.map(
+              (q) => `| \`${q.repo}\` | \`${q.skillPath}\` | \`${q.reason}\` | ${q.detail} |`,
+            );
+            const body = [
+              `### Watchdog Quarantined ${alert.count} Skill Change(s)`,
+              "",
+              `These skills were **excluded from the on-chain 1-PDA Merkle root** because they triggered continuity or security checks:`,
+              "",
+              "| Repo | Skill Path | Reason | Detail |",
+              "|---|---|---|---|",
+              ...rows,
+              "",
+              "If verified legitimate, re-run the Watchdog workflow with `approve_changes: true`.",
+            ].join("\n");
+
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `[Watchdog Quarantine] ${alert.count} skill change(s) flagged (${alert.generatedAt.slice(0, 10)})`,
+              body,
+              labels: ["security-alert"],
+            });
+
+      - name: Optional Webhook Alert (Discord / Slack / Custom)
+        if: steps.snapshot.outputs.quarantined != '0' && secrets.ALERT_WEBHOOK_URL != ''
+        env:
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+        run: |
+          BODY=$(jq -c '{content: ("sol-skill-verify Watchdog quarantined " + (.count|tostring) + " skill(s): " + ([.quarantined[] | .repo + ":" + .skillPath + " (" + .reason + ")"] | join(", ")))}' registry/snapshot/quarantine-alert.json)
+          curl -fsSL -X POST "$ALERT_WEBHOOK_URL" \
+            -H "Content-Type: application/json" \
+            -d "$BODY"

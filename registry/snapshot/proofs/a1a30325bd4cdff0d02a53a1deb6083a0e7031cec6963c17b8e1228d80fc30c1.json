@@ -1,0 +1,23 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "f19a7a432b827b9b2ff373a4d13b28ef5754b55d47f867505c0c670de5a5b8e0",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/zz-code-recon",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "a1a30325bd4cdff0d02a53a1deb6083a0e7031cec6963c17b8e1228d80fc30c1",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "f06dc2842838976d6582f544e37f3ffcbdeef1407779a241b573503c66e636b0",
+    "86212be9a5a636ddcb85f9c25b4cb7568ef02ab9334c8ff3477951e7b3f698ec",
+    "dee9b20ebeededeebb0253498ebd15109b52029a9d34eb1cd71a0145c88c11a3",
+    "f58d875160c93cf89007feaa496ae082b5a8aa0382881b17c77f34715b4784a2",
+    "596de316b8c838162af1b763d7f9858eee6125eae0e1eaa14ee9447685c3565a",
+    "dd150e1807898d4a9908fc181b3abb9ae7ded82adc75ae1809ed332f4bfabd09"
+  ]
+}

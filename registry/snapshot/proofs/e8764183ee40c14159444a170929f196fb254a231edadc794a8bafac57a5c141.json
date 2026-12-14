@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "0b79314dd13d643342df9662d005044138a4f63a33f4c9853466f40458809fb5",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/paysponge/2captcha",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "e8764183ee40c14159444a170929f196fb254a231edadc794a8bafac57a5c141",
+    "service_url": "https://2captcha.x402.paysponge.com",
+    "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "0668e264c5ab4b42f8e827d0e4f19538a97b618f7cae975c1095794874471a13",
+    "30f821441b53784b4f4eb8b3d6e17e0ae170a1c82f0c89cfdb3e55730122cda3",
+    "31801c900d34ccce5d20bef17e816b04890c206474b25df3ecc0f703714d0caf",
+    "f3bb95fe49cc3a5a3b46131b05f8415ce29d18e2609a0237b4e38f3b22476576",
+    "4d88415f2a4e997c929b55b2206710672d1e677cc3846a92227512d5d1c44210",
+    "fbd0be70e99f3eccea6027e43148f76cb1cf8fcf4ebc26e81caf4c94754adbd7",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

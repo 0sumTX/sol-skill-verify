@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "c24c3d99f03373e3b8fb63bee8b9f00566cc57f6c0b69b892c49f8d58f5ec63b",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/paysponge/tripadvisor",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "523b3c3975efbc53ce0f69a6b8aa4905882dad98957273bb16959b662f1c773d",
+    "service_url": "https://tripadvisor.x402.paysponge.com",
+    "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "be61d520ceedbcb7928b647026f924c2cd789468e9b61d354dbc488cb890ad5e",
+    "66fc80e29976b599275d0d7d55779b411b2efc3036e354995a26b84b591b7cd2",
+    "cf0618af4b064958303e7c2370838d4a30d0dd0d002a884a007a3b97751f1a04",
+    "3de84d307a8d99e13ecf4a8d0b94e060d0f2223401279c1abadd5f737315c363",
+    "929cf16ef017ce4b287ab68de59282d30a3648db8b5fdc24c14a79ca974b1b1d",
+    "ca57b0969dcf41e136b4f665408dc0aa5fbf4fb88e26a5d32f0f50902d41ae84",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

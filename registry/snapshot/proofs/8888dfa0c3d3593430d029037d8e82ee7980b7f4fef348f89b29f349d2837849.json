@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "a9a6f89cb39a6133d18f52f798ae216a0e387338ab8b32719e4511e6f4a1ee9f",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/light-protocol",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "8888dfa0c3d3593430d029037d8e82ee7980b7f4fef348f89b29f349d2837849",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "ac79233e535745850acd0684f68b189c8b423eabf0ab1470f6e8b62318a32048",
+    "016840fb165f12034bdfcc64050e8cf900bf0f53f9669400f2e9093760604324",
+    "345865704a5d95da5fa2548b66b6905dd2fadaa3ca612e206e96cf3405268887",
+    "3de84d307a8d99e13ecf4a8d0b94e060d0f2223401279c1abadd5f737315c363",
+    "929cf16ef017ce4b287ab68de59282d30a3648db8b5fdc24c14a79ca974b1b1d",
+    "ca57b0969dcf41e136b4f665408dc0aa5fbf4fb88e26a5d32f0f50902d41ae84",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

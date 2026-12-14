@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "7b75992ce46c1f17e895aff71a0a9f2bb25020329915f7411d93088734adf0f1",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/brij/travel",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "063e6fb0c8393a35db0fa2151281f20ebaab94bcda460651e7fc3ebef70b4d37",
+    "service_url": "https://travel.brij.fi",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "7b03438939ba6c126e40b902efbd132928ba39a35bcbf2e701b532b17249a579",
+    "ffef28abc0b804950f50526c3010c6c9e92999fd134425ad243d08d73bbdc4cb",
+    "fdf7ec5954aad72e2a3c7611289f08f45a454ae6e262abe9ff392911a7fa12a0",
+    "0c78f71316e93545b6f078e0613c616972cd31a57ff215da43b2126d32f7b002",
+    "4e7afcad4f453d7a62d47d8003fa4d60a0bbde99d6a83907bba204ab58ceead8",
+    "575786e2d5c8a2cd876112b30303d5924c727cf31edc8446b2dd8378d9d80951",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

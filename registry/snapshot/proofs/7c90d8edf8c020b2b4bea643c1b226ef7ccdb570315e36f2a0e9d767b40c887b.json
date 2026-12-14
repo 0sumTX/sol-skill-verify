@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "9b3c43e8b00547f69770cdba99dae3dfca096855cce8410bffb6da41deafd97d",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/carbium",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "7c90d8edf8c020b2b4bea643c1b226ef7ccdb570315e36f2a0e9d767b40c887b",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "9c2c57d75d86ee32115e3579265e2be69a839ed4fe79a8dac79ab67d686882ec",
+    "34eff2cc9a909674f17681576f0ec9e0dfd83e21969fcca4f6342dc515f9dbf9",
+    "c2d7660626c92b37536a6740421973069554d55096954f3d13447fc77f17e9e5",
+    "b073f974304526a8a361ab8b7f7ee2180435d5bfd0f9b233876f284cd7335380",
+    "22aa6f5f95df47aee907f47dbb45f8b01b43c70604b998d8cf6925cbdca08624",
+    "575786e2d5c8a2cd876112b30303d5924c727cf31edc8446b2dd8378d9d80951",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "44749af2d8c89b9bfc6611af1e9bdaaf1b04bea8ee92fdeb6dbca63610940827",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/solana-foundation/alibaba/imagerecog",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "ac7943a457b91832b824f209ccb370acd25c855c8d375d91e24e1d7f665eaa57",
+    "service_url": "https://imagerecog.alibaba.gateway-402.com",
+    "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "44187a8a1bcf387af095389c19e99b07e92b26e66e966bd0c56211969ea61fa3",
+    "7d2587c1a95e08080dc206b3bf5b744497e334805579d03a36a535b93a578ea3",
+    "d71d87b07d4c55a37cde762c7d82bcb5791f492c425e720e050c64159d2e90bd",
+    "130751beb7f13eec411be95b4e331906f79a073d88c8e240210b56b46174d7fc",
+    "3f9587a56288d0d6ad0fbaa84999efeb3f9cbd0336871f44f581378aa7bbf080",
+    "668f6d5eedae4fcf43d5e63f40eb8262e893b4d7630023d64b1fdc68448e4e55",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

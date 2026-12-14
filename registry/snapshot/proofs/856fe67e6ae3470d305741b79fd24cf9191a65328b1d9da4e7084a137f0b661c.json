@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "5aae4a7ab52b4030e114877fd63b7d88773ca76d7929ef1290e3c0d1a82027f1",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/solana-foundation/alibaba/machinetranslation",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "856fe67e6ae3470d305741b79fd24cf9191a65328b1d9da4e7084a137f0b661c",
+    "service_url": "https://machinetranslation.alibaba.gateway-402.com",
+    "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "5904e3debbe7723d805d0ffb69e6aeeb156fa74b66ee20a1020da24746d5f48e",
+    "b5590edd6b71c0e17855bb4f81114b61544561c25363f058d3ec79aad022c923",
+    "f10117b81f5ac3a0e1186f0c22d0415c6cb9f4229d0a63d1f76c65363d84bc79",
+    "2c8ad3ed77733a7209dbbbf1d8e57a4c88a96198380a402ce45769a91ef6734c",
+    "bc2e68a45e6fcdecaebf9d3ad3d6955f6eb4b82c2be852430878ff010fb15aa1",
+    "668f6d5eedae4fcf43d5e63f40eb8262e893b4d7630023d64b1fdc68448e4e55",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

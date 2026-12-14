@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "0fa7725fdf34c6835f434908dd14740199f14871d7ae5bccf4af7bb617fff14a",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/apify/web-data",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "a05df121efb9d15760ccfffea0238ac68dcb14e89252c880f034ad593d58122d",
+    "service_url": "https://agi.apify.com",
+    "pay_to": "ECUPkq6DP8VUSEueL4qNznyNDJLwu6PQhnMQ5cuZsTLH",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "0fbeaaddf32bdf261eb37fe5adc0c94bb83574f75faede9af40e356ca5d316e2",
+    "730f932d498e458b420c9bb4f4b08bba117af9c9d20aa0032a75b935bd1d9bde",
+    "d3e4e14f2b62e8869eabf4ae45d130a0064490ebd11aba249bc99030326465c2",
+    "5dfef8e7e67171a997339120f39a78a4d2e1d0eb71a4aff9417e7c1b0e26309d",
+    "4d88415f2a4e997c929b55b2206710672d1e677cc3846a92227512d5d1c44210",
+    "fbd0be70e99f3eccea6027e43148f76cb1cf8fcf4ebc26e81caf4c94754adbd7",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

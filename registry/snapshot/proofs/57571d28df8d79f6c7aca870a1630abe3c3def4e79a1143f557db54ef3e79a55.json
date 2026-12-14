@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "060332b8f9f1ed6bd376fb28bf6644d0934efd1c5c8c79d5b63922387f535a72",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/socialintel/influencer-search",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "57571d28df8d79f6c7aca870a1630abe3c3def4e79a1143f557db54ef3e79a55",
+    "service_url": "https://api.socialintel.dev",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "063a970025d941e85fbf6198b24b31fa35c681b52484e72c52d8f251db7ef454",
+    "0362de829f747f06503a9f44660b83e813555f5d3db8282f359f7637a30948b9",
+    "31801c900d34ccce5d20bef17e816b04890c206474b25df3ecc0f703714d0caf",
+    "f3bb95fe49cc3a5a3b46131b05f8415ce29d18e2609a0237b4e38f3b22476576",
+    "4d88415f2a4e997c929b55b2206710672d1e677cc3846a92227512d5d1c44210",
+    "fbd0be70e99f3eccea6027e43148f76cb1cf8fcf4ebc26e81caf4c94754adbd7",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

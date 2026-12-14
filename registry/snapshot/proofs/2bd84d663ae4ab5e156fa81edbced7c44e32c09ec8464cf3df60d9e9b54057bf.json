@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "3e8d13566b83cd592d6fbb87624e12ed05c803152778663a152951b7892bc5c7",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/vulnhunter",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "2bd84d663ae4ab5e156fa81edbced7c44e32c09ec8464cf3df60d9e9b54057bf",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "3f54dd7a1850d4742b26c7b40eca5bc09187fc32ce41877a25dae825dd632e99",
+    "f247ae92195d0ca135ef321e42458ea7bf59ff42d279b9d66b74a7ac0a4a7243",
+    "678b4e506e0f115c68b05dee2c35dfe44e42212f9ff009e24a331aed19b74130",
+    "130751beb7f13eec411be95b4e331906f79a073d88c8e240210b56b46174d7fc",
+    "3f9587a56288d0d6ad0fbaa84999efeb3f9cbd0336871f44f581378aa7bbf080",
+    "668f6d5eedae4fcf43d5e63f40eb8262e893b4d7630023d64b1fdc68448e4e55",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

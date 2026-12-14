@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "ce36bcbe97b2a265ac0f89d6b5885874811ae4b52be6e14f260d7d7a2aeccb84",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/solana-foundation/google/bigquery",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "663a4dd9906b35314f3f4b15a609c09d67407c6d6470f66c6f249ee05b1244bd",
+    "service_url": "https://bigquery.google.gateway-402.com/bigquery/v2",
+    "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "cebb3681d5c63e3fc8cd183e5eb671ac78b18bb46863daace188b4fcbcf92b93",
+    "f34f39b80469fc6f4ff7a05059cd97e26d24fede575f9630a64e1061c1f3a62a",
+    "5f0982e1a199c555823d216fbf76b4c930c1a5f02e0f2372a4f290d3628ee389",
+    "9e58638e18ddf97eabbbf07d3363a619959f46c54fcb4cc7706fc2d8b092ae44",
+    "cefe9c85c81498a42bc47d756939ae866fea8b729a6564b5d393a4fc0b7a4008",
+    "ca57b0969dcf41e136b4f665408dc0aa5fbf4fb88e26a5d32f0f50902d41ae84",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

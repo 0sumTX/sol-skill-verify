@@ -1,0 +1,23 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "e558f36ea7205b63c92ccffb4aaeefc4cdd61112f498ffa991b7367832d7d283",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/ranger-finance",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "c5c17fcf4ebb659e9d4eed86631ce0e19c74c049850dfe7dae6d07a8821061a1",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "e45ff5c5e3bf51707c27cd88e800e5d982d55efdd18baccc04fbcea42c2e4124",
+    "0a0f38c2e69e22af4398a4359fb92d604de70f6d31420cb87590e05d784c8815",
+    "fe6c22142ba8e6cbc2f5ddc9eb98c851fbd0d68e107ab4cbd7f326aea5e19462",
+    "507de47a1f9a84e49f0dace1b186151b44121d6341bbe9feb88a808790350ee6",
+    "596de316b8c838162af1b763d7f9858eee6125eae0e1eaa14ee9447685c3565a",
+    "dd150e1807898d4a9908fc181b3abb9ae7ded82adc75ae1809ed332f4bfabd09"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "2eed57199188333cfe3dd2080718d47cdd3263a675c068e57a178b6f0aacf625",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/helius-phantom",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "3487051e0ad2793e72854a74561b1baff313b7091cf051315f988dc16630f7fa",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "2ce5a4e9fdf375e94d6913905794dfa524470f220f4a51b3f4d492bedfb00290",
+    "6dbbd490bc63308bcaf47088280488296e97c7c59cd19127c179988c0c3c0e6a",
+    "14fbc9f34b38ffd66c1d0d605805e867286e6b59aace4115b051f6225cc6d536",
+    "287f62bbd82b66a6c5adbb422a7d47a49cff21c80ddbb6a79c6bd863583f0614",
+    "3f9587a56288d0d6ad0fbaa84999efeb3f9cbd0336871f44f581378aa7bbf080",
+    "668f6d5eedae4fcf43d5e63f40eb8262e893b4d7630023d64b1fdc68448e4e55",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

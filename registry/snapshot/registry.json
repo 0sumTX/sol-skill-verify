@@ -1,0 +1,1519 @@
+{
+  "spec": "sol-skill-verify:merkle:v1",
+  "cluster": "mainnet-beta",
+  "generatedAt": "2026-12-14T04:24:30.938Z",
+  "merkleRoot": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "skillCount": 150,
+  "manifestUri": "https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot",
+  "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
+  "rootSolscanUrl": "https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
+  "snapshotSeq": "1",
+  "issuer": {
+    "name": "sol-skill-verify",
+    "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
+    "rootSchema": "5BysqeaYrb4ZGGWE6STKDrkbCwGvEpgsEYAomy63uLLA"
+  },
+  "quarantined": [],
+  "skills": [
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/helius-okx",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "8a181c718bede10b08be3927eb708a69fc6af70cce67c8bd1b5026077a9884ec",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/helius-dflow",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "d9086dc8f799977ba4cfb395f3a0ecdfed022ad39975a79f225e116c263ed9ca",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/wallet-analysis",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "a3407ffe389042905e8d76e991c0e72319b349a6c8deec3020c1cf0a60f892f3",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/birdeye",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "7b67343c27b6553c1546766fc4cb504dbea49a14f20119fb5f77fb196eacf5fc",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/socialintel/influencer-search",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "57571d28df8d79f6c7aca870a1630abe3c3def4e79a1143f557db54ef3e79a55",
+      "service_url": "https://api.socialintel.dev",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/airquality",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "53c0f5eccb3494fde4a5a1238d025a6191ea017339dab559105b7f552bf7139a",
+      "service_url": "https://airquality.google.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/solana-dev-skill",
+      "skill_path": "skills/solana-dev",
+      "commit_sha": "a21c280e4e4175a496169fd8c63660da1ccf724d",
+      "content_sha256": "24a840e078fb6ed9ba80ca636233bfdbb5f62f6436cf9c67c54a8ddaff47763e",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 2,
+      "version": "main@a21c280e"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/2captcha",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "e8764183ee40c14159444a170929f196fb254a231edadc794a8bafac57a5c141",
+      "service_url": "https://2captcha.x402.paysponge.com",
+      "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/mohit07062003/ai-scraper",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "312c4b09fc551ee11a5f981beab8f3623b00000be537129767b4692c437a05c2",
+      "service_url": "https://ai-scraper-api.duckdns.org",
+      "pay_to": "",
+      "risk_flags": 32,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-plugin/skills/build",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "cea8275b0581dd38cb1da5d614f932f5e1cd2329c11a1577a7be6f60d40e2fc1",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/apify/web-data",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "a05df121efb9d15760ccfffea0238ac68dcb14e89252c880f034ad593d58122d",
+      "service_url": "https://agi.apify.com",
+      "pay_to": "ECUPkq6DP8VUSEueL4qNznyNDJLwu6PQhnMQ5cuZsTLH",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/embeddings",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "d10acf6a2a58acadc66e5f16862aeafdb947103fb908839eccdb49447a6830ec",
+      "service_url": "https://embeddings.alibaba.gateway-402.com",
+      "pay_to": "BcdwLA62UPEAvRn7AWauMUXKtYMXxdLzTPaSQg5tNaFc,Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/videointelligence",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "689ac72fa48d836f7a74932414864fbb67d9d2fc3653e451bc7cf6a88659845c",
+      "service_url": "https://videointelligence.google.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/iqs",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "87f112603e7da9edb48258f4130b6f0abd7b58901d33c6f66fc9b3c9b0d296da",
+      "service_url": "https://iqs.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/solana-kit",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "871810a344eecfa48a1fbd3a1b0b51fc73a0cccba13cc8a1387d6cfea01485e1",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/rentcast",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "844433715f716ab53bcad45d50fe11dd34b4d61649efb9f2bc723632acc78360",
+      "service_url": "https://rentcast.x402.paysponge.com",
+      "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/clustly/tipping",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "343eca1ad22c6de9662ffd327f4ee5b7c875daa92f24b8f513c3ffc9d73ec19b",
+      "service_url": "https://tip.clustly.ai",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/lavarage",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "aaedd349381ac780a0224c4afa5be775ec5a3f129f3c22762dc26a8ecaa448a0",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/edututor",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "07bbf33be7538ced65aa12b554b39f5a2f501f4edb5c95ca1c6e8db01606ba72",
+      "service_url": "https://edututor.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/pumpfun",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "fdd94fbf9830cdc29eb819c887573d531821a91c6228bf724e10e8cb6fdcb010",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/quicknode/rpc",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "d3af8dfd96c52342045102401cbd357b9cbe20ffb76fdf612fd25905a4fb8a8f",
+      "service_url": "https://x402.quicknode.com",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/marginfi",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "b5e5b0455d99b8ffac9ac29fe0ec4b7658cb1262b2fba4c9d2de750d089c46d2",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/phantom-wallet-mcp",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "c1f2e19da8266fd22cc67868702ebb47389cf4eb1957d04fac473c22f99890e3",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/dtelecom/voice",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "99e66a0dcc4818f701357e32ec36b1bfd00a9b9b5c15aa468dd49119c6351be9",
+      "service_url": "https://x402.dtelecom.org",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/ivpd",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "19208ca6ffaa419786f50cfb44347931ad7a13ad137a22ce4af42b8d12e6583b",
+      "service_url": "https://ivpd.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/svm",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "89925efb9fa7c1a05e5fe87ed1cde2a9479e6d7562d916bc7bbd6cbe7a02725b",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/factchecktools",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "f69c6b166bab94910dea1757b8af2be9dd43bf0c883fa7064571a8526b938e59",
+      "service_url": "https://factchecktools.google.gateway-402.com",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/helius-dflow",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "065ba6e0fde6255256db1acc07e3a4ae612541d7a62dd1ff1d97f6fb606e1ef3",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/smartmoney-market/market-data",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "456ca8a22a685c6d82a2851f98a186bed4b2b3da88001387719196719bfa1961",
+      "service_url": "https://pay.smartmoney.market",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/helius",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "0c982513136cc0802d15b98b9ce0358c353be9be7c0d884ca413a87559095b4a",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/solana-kit-migration",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "7e321f8000dc20cfeb6088d8f694782cf340d00454c82767f72cbeec30038734",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/cryptorefills/shopping",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "ebd02527673b8afd197ede18cc21b11246e7ae325e483609e4532efac6e2eccf",
+      "service_url": "https://solana.x402.cryptorefills.com",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/captcha",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "874dad1c1e9d9edb1ddf9b9141d4c583eba73fb7bede6ee0b204f3e9f8d67380",
+      "service_url": "https://captcha.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/documentai",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "cabac2d3998a0d64cbb1bd1b7763a04ccc38dba3c4d8fbdf3d480809734902e1",
+      "service_url": "https://documentai.google.gateway-402.com",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/saf",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "198bfd3e86e1cf1f9347f9f59fe6902f2f7d2614324a47c3cf51c4cec45c4a59",
+      "service_url": "https://saf.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/helius-phantom",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "3487051e0ad2793e72854a74561b1baff313b7091cf051315f988dc16630f7fa",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/raydium",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "7ffef6e4a89c6a006a09b3a977d5f61387c471eed04c8e61b52ed186bb4478cf",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-cursor/skills/jupiter",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "8d8dcfb851b49c4d98b72065cfe3a805d48e459abfa304b3612eb074aacaf8fb",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/language",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "2a02ecf48acafb9c1a89a30050ce3e0f68dd6dae1fbe6b87cc51e23987759381",
+      "service_url": "https://language.google.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/animation-reverse-engineering",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "9183419cc008ecf7e0a6644cc52d3bb3f03b0db79868de8d63e73b5877f9b5dc",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/orca",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "4ff5da600ff33b89b151d27947f98d2979c0702525e85316843fab89cd50a0f3",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/exa/search",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "7dfff54d2ce2011693435b8d8ffd72b9ae8bdbbada16f7065d96cad19956bc34",
+      "service_url": "https://api.exa.ai",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/vulnhunter",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "2bd84d663ae4ab5e156fa81edbced7c44e32c09ec8464cf3df60d9e9b54057bf",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/fal",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "a07921ab55664c8e3ff113e7541762c199453ac5ed420213d6016d22b4e389bb",
+      "service_url": "https://fal.x402.paysponge.com",
+      "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/earnfi/agent-api",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "74e52c7b17e41524dbce23a0221cfb3e5d2da1bfe2d99f75ed0ef91d98eb804d",
+      "service_url": "https://app.earnfi.fun/api/ai-agent/v1",
+      "pay_to": "n6gdtsz6EyvDp6bWN6fqRG1DG5AuU7R5arSUV5UFdq5",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/surfpool",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "f0ee46b8bb6db1fd43ba92a8e7c063a19dd707bd42137075437fa308fd0a775a",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 2,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/ct-alpha",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "e49acef894536be9105a25c1848ea98c3cc1998ec668b162f51c84fd24ddd48a",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/imagerecog",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "ac7943a457b91832b824f209ccb370acd25c855c8d375d91e24e1d7f665eaa57",
+      "service_url": "https://imagerecog.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/arkham/api",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "e8596000cf0b81ca57aed9dc281d72929aa944dff25c5401886e90bca92e2600",
+      "service_url": "https://api.arkm.com/x402",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/wolframalpha",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "bfa7927657123109ed839c97bd7ea37dde3b28df63929c5df7be809694b66b8a",
+      "service_url": "https://wolframalpha.x402.paysponge.com",
+      "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/generativelanguage",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "d465bcecf8acd2c75390a98f1a17f64d215867b821d77590303d4380da31beff",
+      "service_url": "https://generativelanguage.google.gateway-402.com",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/civicinfo",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "22db175d8abc68f6609d5d81f5de6379cd857ab3c86c8b46082f0e4898a086d9",
+      "service_url": "https://civicinfo.google.gateway-402.com",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/debridge",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "51996c6f855dd11ef7faae8f78c532c6b4c07cb00688181f620d8113949a4288",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/squads",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "d19e0383c820b0b549e3a09d4e1c167a762bcf097026476616a1706fb1715208",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/nyne",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "4d14479db2c41581db8b68445daeb426afd61f728ca0e2e5bd880bb2cac2acf0",
+      "service_url": "https://api.paysponge.com/x402/purchase/svc_d5ymfernpzeh58gb8",
+      "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/lifi",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "9bbea5f4bc3e3cfc83ae9b04197f16710e1f23ea5ad73357c67ee2538bd7a69b",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/translate",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "4bc2d7de6e8bfc2b4fd830a92960ae241f52c0302255941433ef6d51d821e732",
+      "service_url": "https://translate.alibaba.gateway-402.com",
+      "pay_to": "BcdwLA62UPEAvRn7AWauMUXKtYMXxdLzTPaSQg5tNaFc,Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/purch/marketplace",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "cb91c9e40b2adf63be7dd4792ab6d618517fb363fae3e5ecd412643dbc352a9a",
+      "service_url": "https://api.purch.xyz",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/arcium",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "adad2e1fd0e66707bb1d0a830dc5d5fa4aa735b1457efbca5b59c45e704158b3",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 2,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/machinetranslation",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "856fe67e6ae3470d305741b79fd24cf9191a65328b1d9da4e7084a137f0b661c",
+      "service_url": "https://machinetranslation.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/dynamic/wallets",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "4484db431ce2ad7927a92bbfa3072ff20e41759e6047877108ed4bf1f673b908",
+      "service_url": "https://app.dynamicauth.com/api/v0",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/lulo",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "1fb6776aeffaf06b0048ce014622f63b490cb5a534b0a08a44b812d7dee9ed70",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/jupiter",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "6ae091b711384bcfaab2817fb1d4f54a2dd91a1b7586007d70a8d53b27c573fa",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/paimodelgallery",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "d1d95a42caef192ae61d34fae4ad47f7baed4140ef2c9bfac410a66638804329",
+      "service_url": "https://paimodelgallery.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/sol-incinerator",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "41b7e65571d8c6f1ea00c403e0f1f5208e73b1579c50d00580580a022960130e",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/quicknode",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "d6dd69476fdd1d05cffc3eee52fc67ecad864252d6df619b75eca5cb1dff7475",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/pinocchio-development",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "56d9f8e4d03d3e46b3627a906d6263fe58bcb484fc47e63782363089221051fe",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/metengine",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "aad90a33ba6a080770e18e173340167b05c001148a376959f0799e6eacb628e1",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/magicblock",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "ee3e2983bc45bf729690a08e76bdc08906333a17331453efd8a6da3726b858a3",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/reducto",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "ab861558324fd9b5ba5a350ffd18c69995d6290380aed9b63f255e323a494ec2",
+      "service_url": "https://api.paysponge.com/x402/purchase/svc_d672d90ggvqqygj60",
+      "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/meteora",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "cce852c56e06e449f2bec36cf07c7679be5fb49654d741f2f3a9d4cab4b35e08",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/syntalic/pricing",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "14ae12493f3f046e8f4a1de1ecc54cc5f34e47818b268477084e0777bf72b00a",
+      "service_url": "https://api.syntalic.com",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/vybenetwork/solana-analytics",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "5cae32492b3837d7f725e2f96f09a20d4728aa6bb09a7b24be678e15d7262824",
+      "service_url": "https://x402-api.vybenetwork.xyz",
+      "pay_to": "HJHeNjURYf3Lwp5iTnfSt8ktn3oGGTV3A8atJHLn281K",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": ".agents/skills/helius-dflow",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "5c63b9302d369932c448edd16ec00d7a7459779c27d257e715f444bc28eb587f",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/textbelt",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "e92705af89428f1bf582295d10f574d4123bc1e57f2029b62c30994bd5880e3f",
+      "service_url": "https://api.paysponge.com/x402/purchase/svc_d6kszbre4qwg5n4n4",
+      "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/brij/travel",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "063e6fb0c8393a35db0fa2151281f20ebaab94bcda460651e7fc3ebef70b4d37",
+      "service_url": "https://travel.brij.fi",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-plugin/skills/okx",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "9476d6878ed2f97fc8a70144515c88133b6f275e2301042e0fed20a80f661d95",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-cursor/skills/svm",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "891774d66b6bcf4294a9b89ccce84ba39c2edd5e533e121141ddf6805970166f",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/dynamic/environments",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "21c218ee77a7e3c6e318c36707780e5abdac6043a5fa290705f9d65c208e8eb4",
+      "service_url": "https://app.dynamicauth.com/api/v0",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-plugin/skills/svm",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "02acdebe60a1aca47c653c8ad00dda94b60c1bd62d0a8480f122987529ffdbb0",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/coingecko",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "10bc69accfd66761fe467636cb8b035ac55c6a781511df514e89afd70ff16a89",
+      "service_url": "https://pro-api.coingecko.com/api/v3/x402/onchain",
+      "pay_to": "8XhngTRitTcUJMiaDJ6azw8GRSiFPpwhnmV3HYQLHUpL",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": ".agents/skills/svm",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "ea2fc058832db30db1a9d92858af4fb813d836f1faa72d897c521b9f586c019f",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/birdeye/data",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "48dcb64b34fdf71a142ef393a511f31de3a4a3d90e54c9719d9a049097e32408",
+      "service_url": "https://public-api.birdeye.so",
+      "pay_to": "3Wuj6VjJXuCmQZjGRhW56xbEk6TzCyMEUVRZgLBYNE2Z",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/speech",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "e4a5bac55264d16e9a21cdb2d0f218b43ed738afa837a18fb58d0ef534eaa64d",
+      "service_url": "https://speech.google.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/phantom-connect",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "9ec79d416ea5b925f8465cfaba6eeb029e3917aed9c1cf7c5104223acf6e591b",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-plugin/skills/jupiter",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "4a5b4f9a3f3f64b41a96c0968307d1db21a3168b57c16d07fa34c638feb9e40c",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/solana-agent-kit",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "2ab2cb5b892f5dbab87dfa4f88625b57df38b97b7040fdafc9e6e17d63dbe504",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/contactcenterai",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "f6c441c85c5850021889c9fe0c5316ce768a5700377d3bcbab03a7e1a8676d73",
+      "service_url": "https://contactcenterai.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-cursor/skills/okx",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "d39314e109fdeda94ee0829a3d8abaa9292471f4d73f3f0a579f480137d18419",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/helius",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "eb9c4d8833650a08f4443c5d8227fd6ff869c824fb0e7ade995c24ae8bfc976c",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/carbium",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "7c90d8edf8c020b2b4bea643c1b226ef7ccdb570315e36f2a0e9d767b40c887b",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/facebody",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "7a3e8e61f8f24a44a6cff073063db912e2f707ec5f5c1e35e227174c28fc3d57",
+      "service_url": "https://facebody.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/nansen-ai/nansen-api",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "c99d3cf4a32f1a344764fd60ef4cb754494ae30343741919be4b6ea6d907714a",
+      "service_url": "https://api.nansen.ai",
+      "pay_to": "J7ZvJEspvwP1oRxQZ7mYmNmT22NTm3GWq3t7HEbvPZYx",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/dynamic/checkout",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "3aa035e5d5776e6add67a1a5a8ef999fd14cffebc966327ce4d33bf699e57b91",
+      "service_url": "https://app.dynamicauth.com/api/v0",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/helius-jupiter",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "27029b9f247d9806016e1f444618e8e1bbe1680ec95ec2b2a832a9f4821bf82c",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-cursor/skills/dflow",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "e24aa70b079da66e0d1bf8764b21f2da14d8a11384bab46c7ff8dd1cbcd04ad3",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/coingecko",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "eb34967595e9e9f4ee20bc035036180508407ecd5516923d0d9609bb1be86944",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/blocksize/market-data",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "e58bfa19b1dbcabac3ffb516be28886943d1ebab21d1f9d44b65771d2a0f8cfc",
+      "service_url": "https://mcp.blocksize.info",
+      "pay_to": "9qCyPu7sLjnwgcbHYY76eqvtjsrdDxis9nn1sjD8CyJo",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/dripstack/research",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "818a5f177cb9fe7287cd646e41f36c643a6aa8a10e4b9f288477a63d251d9d9a",
+      "service_url": "https://dripstack.xyz",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/agentres/reservations",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "8e8f6d138a81f5e91037ad2509ed312f61da9a2c145ebfb9206da97e6acebf22",
+      "service_url": "https://agentres.dev",
+      "pay_to": "FCFgb8Z63uwim2QpDJW4TGwLqZoENjckwGosLmg26zBS",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/manifest",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "9fed626f41c4c63880e2eb3689966c526ad237e299c5bf8b33e54f8264b0a75a",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": ".agents/skills/helius-jupiter",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "2c2b82ef85bd9820bc8b40377aad447e617b2dae146b8c0d26a1a7d63372808b",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/agentexplorer",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "99fb28a335a7930ed49dbc3aa60d086511561194605d0a59737e39455ec161ba",
+      "service_url": "https://agentexplorer.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-plugin/skills/phantom",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "5285301b1c08c8dd19d32b32605d377b19068dd46ad499a1c289c91c5eb3ef82",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/light-protocol",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "8888dfa0c3d3593430d029037d8e82ee7980b7f4fef348f89b29f349d2837849",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/modelstudio",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "d4ec7b146cb475d4ec3e72e1438f4375dd5dca59e3adc0f2f48b40c59356dd99",
+      "service_url": "https://modelstudio.alibaba.gateway-402.com",
+      "pay_to": "BcdwLA62UPEAvRn7AWauMUXKtYMXxdLzTPaSQg5tNaFc,Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/metaplex",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "9b53fd33b06ba3ccde55a5130857fef368c207a6881ac6044714e86f34e8e3f5",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/helius-phantom",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "03cebba0ce2c927116eac5ac20ca30894064d9ad884637577a97e576be59f43c",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/intelligentspeechinteraction",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "8aa9e63f15599e397699b8644751a7237066b1b35d25f0a00d0a01c341001a2a",
+      "service_url": "https://intelligentspeechinteraction.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-cursor/skills/build",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "33ea542ed0ba809c30c5da258dfdec2d12cc420f9ffa6e17347171a27f80b79e",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/blockrun/blockrun",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "06302a2601a7fc9efaf63b11d137ff930d56227984ca95186139211707f1b55a",
+      "service_url": "https://sol.blockrun.ai",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/tripadvisor",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "523b3c3975efbc53ce0f69a6b8aa4905882dad98957273bb16959b662f1c773d",
+      "service_url": "https://tripadvisor.x402.paysponge.com",
+      "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/venice/ai",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "1324b8929f041c94cb4b780a82152da2756828dbfe4ac88db38f6162975d8d00",
+      "service_url": "https://api.venice.ai/api/v1",
+      "pay_to": "8qUL23aSj7mDWdoLMXGHFvnVCT9wd7jXcysiekroADEL",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/vision",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "bf7740a3373925c390ef81705c2622cc77c02c6fbf53988300d2b0752a356a6d",
+      "service_url": "https://vision.google.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/glim/data",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "70797ac55ede236378ef7e058d5cda7150d2e1d138adc70b0309546c7600b02d",
+      "service_url": "https://glim.sh",
+      "pay_to": "9MkM5Ra48KFcSv9HDQ8sb3C3r5HjouEwGQ6sp1cx1vde",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/texttospeech",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "cab11eaae23e24c44f30b97d6498b14378109e8b49cf044cd253d2c27bdf459d",
+      "service_url": "https://texttospeech.alibaba.gateway-402.com",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/texttospeech",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "8f6eafe8bcfa9865df897082be2fffcc4a22945da6f9b01bdf35928537422324",
+      "service_url": "https://texttospeech.google.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/screenshotone",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "2968eb02a70c482b00607d228c9d093da0983c8657f0735abb6bff181b387754",
+      "service_url": "https://screenshotone.x402.paysponge.com",
+      "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/bigquery",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "663a4dd9906b35314f3f4b15a609c09d67407c6d6470f66c6f249ee05b1244bd",
+      "service_url": "https://bigquery.google.gateway-402.com/bigquery/v2",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/sanctum",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "cf947dcdf197f3771ebb92c183c7cb62c6e1ee7d3dbf76afcf00d11fe0bb3c59",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/translate",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "f261d6b5f6868bc77c95e64f92759474e9c1ada732ac748183e76e3be26095ec",
+      "service_url": "https://translate.google.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/svm",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "72de8f11f24e9072cf5916fb5c231b678ddf110a053830035304e76678532476",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/agentmail/email",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "cd5cf718d2a49cfee22a1eeb177e7ee22c9d4699f9066df81766d9a9dde548be",
+      "service_url": "https://x402.api.agentmail.to",
+      "pay_to": "7r4e5dwNS68MDaxbw7N8jbzHq7RCMBp9z6smHFH4NXWw",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/farui",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "afb15eda6a794367b45101c7756cdd4374d837c36fde32a1e65589799c00ad99",
+      "service_url": "https://farui.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/dflow",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "478137c276d3b1c9bac3720ea930bffaebeccc7345e528de6bdc91961aa76e35",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/aigen",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "9b1b4be7b8e70f15b9d07436a3a616d4242500f30b29e321681a359fe5c0669d",
+      "service_url": "https://aigen.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/perplexity",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "97a4a6dbc058d9b6a70defe33e6d87263b8860014fa7a603c20f92752b8ca22e",
+      "service_url": "https://pplx.x402.paysponge.com",
+      "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/imageseg",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "3037c07d04332f4990fa8d2e63493dfcabb916dba8fa487c3398fd153f556c4e",
+      "service_url": "https://imageseg.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/pyth",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "a6bfef5c45576e514746a68ebeb17845c6d83fff31dcd663a98dae3be0beb83f",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": ".agents/skills/helius-phantom",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "e1a7c1ade67e3b158eefefc9c8c00ad23acd23d8a8bd5f851b5e4af2b305a43d",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/switchboard",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "325ae88579a2883b4d5dd5fc252fb234069cc42c91dc3f17469bde7838a8d5d5",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/ranger-finance",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "c5c17fcf4ebb659e9d4eed86631ce0e19c74c049850dfe7dae6d07a8821061a1",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/glam",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "ce9fc1c58f1d70d01770f30f68662f0445591040028820e5b5d8094d0a362a7f",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": ".agents/skills/helius-okx",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "25b35c18b0dceea83878c43bb8101e9cda0f760402a3023dcd0c8b9b989036d2",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/speech",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "f8c7744ce0deda1ddb829fa2665b5efa4bf605527a6bfe9ae69519d9a9b908f9",
+      "service_url": "https://speech.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": ".agents/skills/helius",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "c0c0f518d6aca9c8660936c849629a52b4f04a8f4c4bab877efa6361c5b1b554",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/kgsearch",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "4e43768cd72595507265ee672375b180fac1455e631c771b94c4f751d09d443d",
+      "service_url": "https://kgsearch.google.gateway-402.com",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-cursor/skills/phantom",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "ee63cebb22e8560d9367f18c07722823ad5801de82111d602450a7aa18afb93a",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/anytrans",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "52685358636bdfaec38a9044a3c05719446280eac8f3f36f24ca14fcdea79074",
+      "service_url": "https://anytrans.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-plugin/skills/dflow",
+      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+      "content_sha256": "fe6ad363747dda626a11cdced9c8dd0fdbcdcee2e477a69b346b7783ca6f28f8",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/places",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "f29cf15cd9c1e38e78599e2cca0c9fd0af514dd48aa9b527cadf654a04afbef9",
+      "service_url": "https://places.google.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/zz-code-recon",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "a1a30325bd4cdff0d02a53a1deb6083a0e7031cec6963c17b8e1228d80fc30c1",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/kamino",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "55ed85dfef6518e3f8230107f8bbac7f54e76610cb44d4ee8606be99c3536219",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/phoenix",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "7d84f1636b47a0edf339d65d6cd050924f7988d470d50a3f2258cd50fc57394b",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/google/addressvalidation",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "1e267c2af12d5855db1f9fa53b7e913286bf39468b58fd231777ff59b6f20f3b",
+      "service_url": "https://addressvalidation.google.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "template",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "782f7447c26bb39dcac7b7fc332386de755083416a2fe3544e942aa90851560e",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/green",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "ac114e15ab2d2aa0e371fb8aba2be635b7a912b2faf5f8f956e5b3acd0678990",
+      "service_url": "https://green.alibaba.gateway-402.com",
+      "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/solana-foundation/alibaba/ocr",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "71ee5735137301aeb7d4bb41356a121944491782d2acd22d53e5d32403a9a9b7",
+      "service_url": "https://ocr.alibaba.gateway-402.com",
+      "pay_to": "BcdwLA62UPEAvRn7AWauMUXKtYMXxdLzTPaSQg5tNaFc,Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/example-skill",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "85639b3232806d9fb95cc15b02196647bd47305230a480e21d5d421e9fb07ddc",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    },
+    {
+      "repo": "sendaifun/skills",
+      "skill_path": "skills/inco",
+      "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+      "content_sha256": "7a56f4c905f6ad81d4eaa6c6851a6214f3c4b5210c31a586474d0302cccf1282",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@06b36b8b"
+    }
+  ]
+}

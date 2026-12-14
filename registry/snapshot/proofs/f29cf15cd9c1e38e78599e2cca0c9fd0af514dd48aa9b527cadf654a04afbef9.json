@@ -1,0 +1,23 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "f06dc2842838976d6582f544e37f3ffcbdeef1407779a241b573503c66e636b0",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/solana-foundation/google/places",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "f29cf15cd9c1e38e78599e2cca0c9fd0af514dd48aa9b527cadf654a04afbef9",
+    "service_url": "https://places.google.gateway-402.com",
+    "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "f19a7a432b827b9b2ff373a4d13b28ef5754b55d47f867505c0c670de5a5b8e0",
+    "86212be9a5a636ddcb85f9c25b4cb7568ef02ab9334c8ff3477951e7b3f698ec",
+    "dee9b20ebeededeebb0253498ebd15109b52029a9d34eb1cd71a0145c88c11a3",
+    "f58d875160c93cf89007feaa496ae082b5a8aa0382881b17c77f34715b4784a2",
+    "596de316b8c838162af1b763d7f9858eee6125eae0e1eaa14ee9447685c3565a",
+    "dd150e1807898d4a9908fc181b3abb9ae7ded82adc75ae1809ed332f4bfabd09"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "sol-skill-verify",
+  "version": "0.1.0",
+  "description": "Solana on-chain trust layer for SKILL.md & PAY.md files powered by Solana Attestation Service (SAS)",
+  "type": "module",
+  "bin": {
+    "sol-skill-verify": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "skills",
+    "sources.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "node --test dist/test/*.test.js",
+    "test:devnet": "tsx src/test/devnet-e2e.ts"
+  },
+  "keywords": [
+    "solana",
+    "sas",
+    "solana-attestation-service",
+    "skill-md",
+    "agent-skills",
+    "pay-sh",
+    "verification",
+    "trust-layer"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@solana/kit": "^2.1.1",
+    "sas-lib": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

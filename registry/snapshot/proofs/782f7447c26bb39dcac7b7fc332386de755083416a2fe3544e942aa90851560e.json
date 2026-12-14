@@ -1,0 +1,22 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "f8f6c27f4178fbbfde856fef6b15013cba7eca6830c7224b56e70dfbcca299b7",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "template",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "782f7447c26bb39dcac7b7fc332386de755083416a2fe3544e942aa90851560e",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "f51db264a9f46996115a0546d7ccee888770b3b60e35359043bb491492973ebf",
+    "79ddc1a3879ca7a70078ce1eba292ca14052fe756301ab37f7d53789cab40cf5",
+    "b97a6dd78cfd9bfaf9dff485839ad69efcec91dce0a8e6a1694ce88abc02b00b",
+    "462c015da14d907d25a606057fc6a11a2cd423bb903666aa37c7ab5418e2445d",
+    "dd150e1807898d4a9908fc181b3abb9ae7ded82adc75ae1809ed332f4bfabd09"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "2a31383d76e49a413fd0f61d1d73998e4ba3f2be3b11e15b4a7cec9bb91a9408",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/solana-kit-migration",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "7e321f8000dc20cfeb6088d8f694782cf340d00454c82767f72cbeec30038734",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "2aea7266e60a74cf3cea2d761b08efdd351dc04d4a57a6f8ee1d00abe70d2ae3",
+    "b2007ef7aa25419bd1280bba127515ea149d0d815471f5496a9dd5b67e407b58",
+    "9a64bc10e5a18c8f30828dc584bb7fd13f81875b37e7648d513d0d8fc3b81961",
+    "ad10077e20abdae062178cf9d0a5c0e7a8fa50d99fa6bc68beb0eee6536b5901",
+    "efcf898d228347500218f2baa9640c50b2f26ad7efcd0c92a0f3472a9e1cb7b7",
+    "fbd0be70e99f3eccea6027e43148f76cb1cf8fcf4ebc26e81caf4c94754adbd7",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "4b8856b4cea8bcf909744c2dcc9607d0decae4851a1c1eac9cdfb995a72b854f",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/solana-foundation/google/civicinfo",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "22db175d8abc68f6609d5d81f5de6379cd857ab3c86c8b46082f0e4898a086d9",
+    "service_url": "https://civicinfo.google.gateway-402.com",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "48f9fe9c1ff051c1ce94064975f994cac0d2b70228a1e14f27aba6cbe3ddce9b",
+    "02e440f20a1dd25d9cb6426fe2c426b8b43536094ab8a305e95c70e85f6f97e7",
+    "62efa7600321c0d5eca84e08519572e07f0633ce7c873aa29c6f8593af84a0de",
+    "6dd9ce454131cc31c15c9502220ab0423797417cdd4fa211d1ad122bdb2827fe",
+    "bc2e68a45e6fcdecaebf9d3ad3d6955f6eb4b82c2be852430878ff010fb15aa1",
+    "668f6d5eedae4fcf43d5e63f40eb8262e893b4d7630023d64b1fdc68448e4e55",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

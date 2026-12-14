@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "6f951aeb10ba52049a20250069ea2d663678ad9af21e99e46a0a4d71d2dff86a",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/meteora",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "cce852c56e06e449f2bec36cf07c7679be5fb49654d741f2f3a9d4cab4b35e08",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "70e532b7700330877358167b8e00bdbb0c4bced58887053cba4b62f45d400647",
+    "e62090a98aef59316d83705824adbe7debc802877551ba45d126a18982d73227",
+    "5eca0d6386e0888dfb770542f25bb8b0e605b16b67ef7c87262bbd9345dff96b",
+    "00d8cbbde4ccd0c756162cdbe9fc974c73c5e634ee0afbe302ddf1dcfe192df1",
+    "4e7afcad4f453d7a62d47d8003fa4d60a0bbde99d6a83907bba204ab58ceead8",
+    "575786e2d5c8a2cd876112b30303d5924c727cf31edc8446b2dd8378d9d80951",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

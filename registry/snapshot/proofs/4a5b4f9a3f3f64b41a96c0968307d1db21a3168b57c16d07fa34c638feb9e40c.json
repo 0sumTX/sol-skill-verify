@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "9683897f2ba5f1307b8cee2bfb295e51791bd97220a94a59946e22b609d12dc7",
+  "leaf": {
+    "repo": "helius-labs/core-ai",
+    "skill_path": "helius-plugin/skills/jupiter",
+    "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+    "content_sha256": "4a5b4f9a3f3f64b41a96c0968307d1db21a3168b57c16d07fa34c638feb9e40c",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@9fcc4f52"
+  },
+  "proof": [
+    "940653bec50175f76d4fff7ce7935436e58c5cc4e044c8f997ef277b7cf81da8",
+    "ddfc5ece022541b32d5837ba8c5021cc5289feca8a44ed7da4f8b3f472f219fb",
+    "2dc9a9dcf7bd4d1842317ede490bcef2a1071f407ef0080c13adef645a53c129",
+    "897618134a7ea3310873e044a849110f0bc4ff8d9d318897baa838e9f74f6711",
+    "22aa6f5f95df47aee907f47dbb45f8b01b43c70604b998d8cf6925cbdca08624",
+    "575786e2d5c8a2cd876112b30303d5924c727cf31edc8446b2dd8378d9d80951",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

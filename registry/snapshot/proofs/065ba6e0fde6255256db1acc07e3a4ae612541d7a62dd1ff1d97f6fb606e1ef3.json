@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "24def548011f64e0ee0471340a830976cbf14a30d54902b4470962c9c6f4d9d2",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/helius-dflow",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "065ba6e0fde6255256db1acc07e3a4ae612541d7a62dd1ff1d97f6fb606e1ef3",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "220fbde00693832584bdd89723a04ce88f676ac1f3600d53271248523bf7dc08",
+    "3c6305fcf1a2e1125ce71b0b3cf8665d5d8b4d14949c67fb3a9a6b4250f0c7a6",
+    "c02b1ba260ca9716bd91293ec05bc250f286f834caf920019b59e94856c153d0",
+    "ad10077e20abdae062178cf9d0a5c0e7a8fa50d99fa6bc68beb0eee6536b5901",
+    "efcf898d228347500218f2baa9640c50b2f26ad7efcd0c92a0f3472a9e1cb7b7",
+    "fbd0be70e99f3eccea6027e43148f76cb1cf8fcf4ebc26e81caf4c94754adbd7",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

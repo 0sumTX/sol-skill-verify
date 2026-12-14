@@ -1,0 +1,11 @@
+{
+  "cluster": "mainnet-beta",
+  "issuers": [
+    {
+      "name": "sol-skill-verify",
+      "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
+      "rootSchema": "5BysqeaYrb4ZGGWE6STKDrkbCwGvEpgsEYAomy63uLLA",
+      "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V"
+    }
+  ]
+}

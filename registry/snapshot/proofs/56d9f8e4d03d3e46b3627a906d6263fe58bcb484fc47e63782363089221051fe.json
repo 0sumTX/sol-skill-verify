@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "651fa640452499371aaa8489440fece5e5c5e1d16c4205911e0c62e2a5fc61a3",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/pinocchio-development",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "56d9f8e4d03d3e46b3627a906d6263fe58bcb484fc47e63782363089221051fe",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "6aa3325fdc7a6c10793c5edde5616f4ff3bd14fefff0f58fe24154b490e6dc40",
+    "f31b9760676a487c8f6b6b4f6ae04df9f9153e0d81c65b871502244303f7147d",
+    "5301c524b92d56128cd6e6ea2f9e0dc3a069870c536a0df8fdc616a32e0d2b71",
+    "00d8cbbde4ccd0c756162cdbe9fc974c73c5e634ee0afbe302ddf1dcfe192df1",
+    "4e7afcad4f453d7a62d47d8003fa4d60a0bbde99d6a83907bba204ab58ceead8",
+    "575786e2d5c8a2cd876112b30303d5924c727cf31edc8446b2dd8378d9d80951",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "8ccde7ce7eb0c8a70036d1da25ac733944c1d4e2673465a287a6adf0e14a8fe2",
+  "leaf": {
+    "repo": "helius-labs/core-ai",
+    "skill_path": ".agents/skills/svm",
+    "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+    "content_sha256": "ea2fc058832db30db1a9d92858af4fb813d836f1faa72d897c521b9f586c019f",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@9fcc4f52"
+  },
+  "proof": [
+    "8a9d82a01d8c6b81f060be81e35eea459df747928140b3d847e0e4ec9cd1058a",
+    "2646d7b5df3484cac70c260b42806f3ab7b4b0cb785dc95a32c55e3b265fe468",
+    "5d8370ee4fc3121ea0ea84df1b9631e110945e2114e6b2a130ad90f4b441030f",
+    "897618134a7ea3310873e044a849110f0bc4ff8d9d318897baa838e9f74f6711",
+    "22aa6f5f95df47aee907f47dbb45f8b01b43c70604b998d8cf6925cbdca08624",
+    "575786e2d5c8a2cd876112b30303d5924c727cf31edc8446b2dd8378d9d80951",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

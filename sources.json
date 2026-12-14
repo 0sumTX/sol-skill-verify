@@ -1,0 +1,9 @@
+{
+  "description": "Tracked Solana ecosystem agent skill repositories (SKILL.md and PAY.md bundles)",
+  "repos": [
+    "solana-foundation/solana-dev-skill",
+    "helius-labs/core-ai",
+    "sendaifun/skills",
+    "solana-foundation/pay-skills"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "a374eedced53a39ac73876df975ff699f9a2a9f4cf3e95bde18e7b293301deae",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/agentres/reservations",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "8e8f6d138a81f5e91037ad2509ed312f61da9a2c145ebfb9206da97e6acebf22",
+    "service_url": "https://agentres.dev",
+    "pay_to": "FCFgb8Z63uwim2QpDJW4TGwLqZoENjckwGosLmg26zBS",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "a2f56f18604a80365ee2ff6d6f7a1a9ee17f4c33d85e9ff5fa530a1c21e1653c",
+    "974640e1815555767ae13e7523e528433f775907d42cd8081f5caa213649dcab",
+    "63c71a75dd3f1e236868e55e09ddd43591e49a55cff601fe945d834e5d4010af",
+    "4f72208d15918078b9caf419e00050d8ce89c923ba249855f182eb72d359fab4",
+    "929cf16ef017ce4b287ab68de59282d30a3648db8b5fdc24c14a79ca974b1b1d",
+    "ca57b0969dcf41e136b4f665408dc0aa5fbf4fb88e26a5d32f0f50902d41ae84",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

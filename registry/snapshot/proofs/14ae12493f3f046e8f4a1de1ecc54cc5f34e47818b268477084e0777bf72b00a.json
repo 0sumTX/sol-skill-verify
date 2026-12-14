@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "70e532b7700330877358167b8e00bdbb0c4bced58887053cba4b62f45d400647",
+  "leaf": {
+    "repo": "solana-foundation/pay-skills",
+    "skill_path": "providers/syntalic/pricing",
+    "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+    "content_sha256": "14ae12493f3f046e8f4a1de1ecc54cc5f34e47818b268477084e0777bf72b00a",
+    "service_url": "https://api.syntalic.com",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@2f0def0f"
+  },
+  "proof": [
+    "6f951aeb10ba52049a20250069ea2d663678ad9af21e99e46a0a4d71d2dff86a",
+    "e62090a98aef59316d83705824adbe7debc802877551ba45d126a18982d73227",
+    "5eca0d6386e0888dfb770542f25bb8b0e605b16b67ef7c87262bbd9345dff96b",
+    "00d8cbbde4ccd0c756162cdbe9fc974c73c5e634ee0afbe302ddf1dcfe192df1",
+    "4e7afcad4f453d7a62d47d8003fa4d60a0bbde99d6a83907bba204ab58ceead8",
+    "575786e2d5c8a2cd876112b30303d5924c727cf31edc8446b2dd8378d9d80951",
+    "645a4544b1cc6442ed20171f4e3c54b1f054bd637f96c02454e2f0590b349c51",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

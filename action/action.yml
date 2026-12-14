@@ -1,0 +1,58 @@
+name: "Attest Solana Skill (Zero-Wallet OIDC)"
+description: "Automatically mint a Solana Attestation Service (SAS) PDA for SKILL.md / PAY.md using GitHub OIDC (no wallet, no SOL, no secrets required)"
+inputs:
+  skill-path:
+    description: "Path to SKILL.md, PAY.md, or skill directory inside the repo"
+    required: false
+    default: "."
+  relayer-url:
+    description: "sol-skill-verify OIDC relayer endpoint"
+    required: true
+outputs:
+  attestation-pda:
+    description: "Derived SAS Attestation PDA address"
+    value: ${{ steps.attest.outputs.pda }}
+  solscan-url:
+    description: "Solscan link to the live on-chain PDA"
+    value: ${{ steps.attest.outputs.solscan_url }}
+  badge-markdown:
+    description: "Ready-to-paste README badge markdown"
+    value: ${{ steps.attest.outputs.badge }}
+runs:
+  using: "composite"
+  steps:
+    - name: Request GitHub OIDC token & attest on Solana
+      id: attest
+      shell: bash
+      run: |
+        set -euo pipefail
+        if [[ -z "${ACTIONS_ID_TOKEN_REQUEST_URL:-}" || -z "${ACTIONS_ID_TOKEN_REQUEST_TOKEN:-}" ]]; then
+          echo "Error: workflow must grant 'permissions: id-token: write'" >&2
+          exit 1
+        fi
+        AUDIENCE="${{ inputs.relayer-url }}"
+        OIDC_JWT=$(curl -fsSL \
+          -H "Authorization: bearer ${ACTIONS_ID_TOKEN_REQUEST_TOKEN}" \
+          "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=${AUDIENCE}" | jq -r '.value')
+
+        RESP=$(curl -fsSL -X POST "${{ inputs.relayer-url }}/v1/attest-oidc" \
+          -H "Content-Type: application/json" \
+          -H "Authorization: Bearer ${OIDC_JWT}" \
+          -d "{\"skillPath\":\"${{ inputs.skill-path }}\"}")
+
+        PDA=$(echo "$RESP" | jq -r '.attestationPda')
+        SOLSCAN=$(echo "$RESP" | jq -r '.solscanUrl')
+        BADGE=$(echo "$RESP" | jq -r '.badge')
+
+        echo "pda=${PDA}" >> "$GITHUB_OUTPUT"
+        echo "solscan_url=${SOLSCAN}" >> "$GITHUB_OUTPUT"
+        echo "badge=${BADGE}" >> "$GITHUB_OUTPUT"
+
+        {
+          echo "### Solana Skill Attestation (SAS)"
+          echo ""
+          echo "${BADGE}"
+          echo ""
+          echo "- **PDA:** \`${PDA}\`"
+          echo "- **Solscan:** ${SOLSCAN}"
+        } >> "$GITHUB_STEP_SUMMARY"

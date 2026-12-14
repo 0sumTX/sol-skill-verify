@@ -1,0 +1,23 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "eeb01ede0201c407949312f1fa631d360fb9e996bdb68885b65fa2bc97a8fe86",
+  "leaf": {
+    "repo": "helius-labs/core-ai",
+    "skill_path": "helius-plugin/skills/dflow",
+    "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
+    "content_sha256": "fe6ad363747dda626a11cdced9c8dd0fdbcdcee2e477a69b346b7783ca6f28f8",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@9fcc4f52"
+  },
+  "proof": [
+    "edefb56c078ae7fc46ab4241e9c6512f37dd6eb34c60c517fe8ee435a9ff7518",
+    "6236e4b75fa32d5c75097ae63842f5a8a555722d88038100e1e98a401e477b87",
+    "9802c5cd5d0cb310e3f29706bed66b112f9327cc08703363f15637bfc0de8383",
+    "f58d875160c93cf89007feaa496ae082b5a8aa0382881b17c77f34715b4784a2",
+    "596de316b8c838162af1b763d7f9858eee6125eae0e1eaa14ee9447685c3565a",
+    "dd150e1807898d4a9908fc181b3abb9ae7ded82adc75ae1809ed332f4bfabd09"
+  ]
+}

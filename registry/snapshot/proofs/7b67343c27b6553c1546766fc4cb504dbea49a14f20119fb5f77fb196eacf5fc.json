@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "leafHash": "05cea9231c62e3a015c196e5dfec13b1cb8499b0a59da0e2c18dd2aa07d720ae",
+  "leaf": {
+    "repo": "sendaifun/skills",
+    "skill_path": "skills/birdeye",
+    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "content_sha256": "7b67343c27b6553c1546766fc4cb504dbea49a14f20119fb5f77fb196eacf5fc",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@06b36b8b"
+  },
+  "proof": [
+    "0458ff51bbf9602997e37a49dcfd7b9405fcf79e10201f165938f11f39f388aa",
+    "5c8d5dbd0d9f25c9961a439028becee763ed1ff914cc38cddb8675050837ea31",
+    "cf3dd86e6baa0fd11ae2d8c3947c5dc82c16d5980bf6d7da0fc5f0519939b679",
+    "f3bb95fe49cc3a5a3b46131b05f8415ce29d18e2609a0237b4e38f3b22476576",
+    "4d88415f2a4e997c929b55b2206710672d1e677cc3846a92227512d5d1c44210",
+    "fbd0be70e99f3eccea6027e43148f76cb1cf8fcf4ebc26e81caf4c94754adbd7",
+    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
+    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+  ]
+}

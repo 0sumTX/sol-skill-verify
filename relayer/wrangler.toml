@@ -1,0 +1,13 @@
+name = "sol-skill-verify-relayer"
+main = "src/worker.ts"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+SOLANA_CLUSTER = "devnet"
+ALLOWED_REPOS = "solana-foundation/*"
+# Set via `wrangler secret put`:
+#   RELAYER_KEYPAIR_JSON
+#   SAS_CREDENTIAL_PDA
+#   SAS_SCHEMA_PDA
+#   SOLANA_RPC_URL (optional)
