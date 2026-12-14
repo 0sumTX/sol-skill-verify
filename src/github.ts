@@ -36,8 +36,37 @@ function githubHeaders(): Record<string, string> {
   return headers;
 }
 
+const RETRYABLE_STATUSES = new Set([429, 500, 502, 503, 504]);
+
+async function fetchWithRetry(
+  url: string,
+  init: RequestInit,
+  maxAttempts = 4,
+): Promise<Response> {
+  let lastErr: unknown;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      const res = await fetch(url, init);
+      if (res.ok || !RETRYABLE_STATUSES.has(res.status) || attempt === maxAttempts) {
+        return res;
+      }
+      const retryAfter = Number(res.headers.get("retry-after") ?? "");
+      const delayMs =
+        Number.isFinite(retryAfter) && retryAfter > 0
+          ? Math.min(retryAfter * 1000, 10_000)
+          : 500 * 2 ** (attempt - 1);
+      await new Promise((r) => setTimeout(r, delayMs));
+    } catch (err) {
+      lastErr = err;
+      if (attempt === maxAttempts) throw err;
+      await new Promise((r) => setTimeout(r, 500 * 2 ** (attempt - 1)));
+    }
+  }
+  throw lastErr;
+}
+
 async function fetchJson<T>(url: string): Promise<T> {
-  const res = await fetch(url, { headers: githubHeaders() });
+  const res = await fetchWithRetry(url, { headers: githubHeaders() });
   if (!res.ok) {
     const body = await res.text().catch(() => "");
     throw new Error(`GitHub API ${res.status} for ${url}: ${body.slice(0, 200)}`);
@@ -46,7 +75,7 @@ async function fetchJson<T>(url: string): Promise<T> {
 }
 
 async function fetchRawBytes(url: string): Promise<Uint8Array> {
-  const res = await fetch(url, {
+  const res = await fetchWithRetry(url, {
     headers: { "User-Agent": "sol-skill-verify/0.1.0" },
   });
   if (!res.ok) {
