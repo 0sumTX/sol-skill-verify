@@ -486,6 +486,8 @@ async function cmdSnapshot(flags: Record<string, string | boolean>) {
     pay: ReturnType<typeof extractPayMetadata>;
   }> = [];
 
+  const failedRepos: Array<{ repo: string; error: string }> = [];
+
   for (const repo of repos) {
     if (fetchedSkills.length >= limit) break;
     console.log(`Discovering skills in ${repo}...`);
@@ -500,10 +502,16 @@ async function cmdSnapshot(flags: Record<string, string | boolean>) {
         fetchedSkills.push({ skill, pay: extractPayMetadata(skill.files) });
       }
     } catch (err) {
-      console.warn(
-        `  [WARN] Skipping ${repo}: ${err instanceof Error ? err.message : String(err)}`,
-      );
+      const msg = err instanceof Error ? err.message : String(err);
+      failedRepos.push({ repo, error: msg });
+      console.warn(`  [WARN] Failed to fetch ${repo}: ${msg}`);
     }
+  }
+
+  if (failedRepos.length > 0 && !flags["allow-partial"]) {
+    throw new Error(
+      `Aborting snapshot: ${failedRepos.length} repo(s) failed to fetch (${failedRepos.map((f) => f.repo).join(", ")}). Refusing to rotate onchain root with a partial catalog (set GITHUB_TOKEN or pass --allow-partial).`,
+    );
   }
 
   let probedPayToCount = 0;

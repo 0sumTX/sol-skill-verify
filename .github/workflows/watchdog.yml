@@ -2,8 +2,8 @@ name: Solana Skill Registry Watchdog
 
 on:
   schedule:
-    # Run every 6 hours
-    - cron: "0 */6 * * *"
+    # Run hourly at :17 past the hour (avoids :00 UTC GitHub Actions cron congestion)
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       approve_changes:
@@ -53,6 +53,7 @@ jobs:
         run: |
           set -euo pipefail
           PREV_ROOT=$(jq -r '.merkleRoot // ""' registry/snapshot/registry.json 2>/dev/null || echo "")
+          PREV_QUARANTINE=$(jq -c '(.quarantined // []) | sort_by(.repo, .skillPath, .reason)' registry/snapshot/quarantine-alert.json 2>/dev/null || echo "[]")
 
           EXTRA_ARGS=(--config sol-skill-verify.json)
           if [[ "${{ inputs.approve_changes }}" == "true" ]]; then
@@ -81,6 +82,11 @@ jobs:
             "${EXTRA_ARGS[@]}"
 
           QUARANTINED=$(jq -r '.count // 0' "${OUT_DIR}/quarantine-alert.json")
+          NEW_QUARANTINE=$(jq -c '(.quarantined // []) | sort_by(.repo, .skillPath, .reason)' "${OUT_DIR}/quarantine-alert.json")
+          QUARANTINE_CHANGED="false"
+          if [[ "$NEW_QUARANTINE" != "$PREV_QUARANTINE" ]]; then
+            QUARANTINE_CHANGED="true"
+          fi
           NEW_ROOT=$(jq -r '.merkleRoot' "${OUT_DIR}/registry.json")
           SKILLS=$(jq -r '.skillCount' "${OUT_DIR}/registry.json")
           ROOT_CHANGED="false"
@@ -91,6 +97,7 @@ jobs:
           echo "live_mode=${LIVE_MODE}" >> "$GITHUB_OUTPUT"
           echo "out_dir=${OUT_DIR}" >> "$GITHUB_OUTPUT"
           echo "quarantined=${QUARANTINED}" >> "$GITHUB_OUTPUT"
+          echo "quarantine_changed=${QUARANTINE_CHANGED}" >> "$GITHUB_OUTPUT"
           echo "merkle_root=${NEW_ROOT}" >> "$GITHUB_OUTPUT"
           echo "root_changed=${ROOT_CHANGED}" >> "$GITHUB_OUTPUT"
           echo "skill_count=${SKILLS}" >> "$GITHUB_OUTPUT"
@@ -105,11 +112,11 @@ jobs:
             echo "- **Mode:** \`${MODE_LABEL}\`"
             echo "- **Skills verified:** \`${SKILLS}\`"
             echo "- **Merkle root:** \`${NEW_ROOT}\` (changed: \`${ROOT_CHANGED}\`)"
-            echo "- **Quarantined:** \`${QUARANTINED}\`"
+            echo "- **Quarantined:** \`${QUARANTINED}\` (changed: \`${QUARANTINE_CHANGED}\`)"
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit updated snapshot, sharded proofs, and REGISTRY.md
-        if: steps.snapshot.outputs.live_mode == 'true' && (steps.snapshot.outputs.root_changed == 'true' || steps.snapshot.outputs.quarantined != '0')
+        if: steps.snapshot.outputs.live_mode == 'true' && (steps.snapshot.outputs.root_changed == 'true' || steps.snapshot.outputs.quarantine_changed == 'true')
         run: |
           git config user.name "sol-skill-verify-watchdog[bot]"
           git config user.email "watchdog@sol-skill-verify.local"
@@ -122,7 +129,7 @@ jobs:
           fi
 
       - name: Open GitHub Security Alert Issue on Quarantine
-        if: steps.snapshot.outputs.quarantined != '0'
+        if: steps.snapshot.outputs.quarantined != '0' && steps.snapshot.outputs.quarantine_changed == 'true'
         uses: actions/github-script@v7
         env:
           OUT_DIR: ${{ steps.snapshot.outputs.out_dir }}
@@ -154,7 +161,7 @@ jobs:
             });
 
       - name: Optional Webhook Alert (Discord / Slack / Custom)
-        if: steps.snapshot.outputs.quarantined != '0'
+        if: steps.snapshot.outputs.quarantined != '0' && steps.snapshot.outputs.quarantine_changed == 'true'
         env:
           OUT_DIR: ${{ steps.snapshot.outputs.out_dir }}
           ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}

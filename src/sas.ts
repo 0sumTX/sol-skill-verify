@@ -146,7 +146,16 @@ async function sendInstructions(
     rpc: client.rpc,
     rpcSubscriptions: client.rpcSubscriptions,
   });
-  await sendAndConfirm(signedTx, { commitment: "confirmed" });
+  try {
+    await sendAndConfirm(signedTx, { commitment: "confirmed" });
+  } catch (err) {
+    const ctx = (err as { context?: { logs?: string[] }; cause?: { context?: { logs?: string[] } } });
+    const logs = ctx?.context?.logs ?? ctx?.cause?.context?.logs;
+    if (logs?.length) {
+      throw new Error(`${err instanceof Error ? err.message : String(err)}\nLogs:\n${logs.join("\n")}`);
+    }
+    throw err;
+  }
   return getSignatureFromTransaction(signedTx);
 }
 

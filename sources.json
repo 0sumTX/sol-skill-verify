@@ -2,8 +2,30 @@
   "description": "Tracked Solana ecosystem agent skill repositories (SKILL.md and PAY.md bundles)",
   "repos": [
     "solana-foundation/solana-dev-skill",
+    "solana-foundation/pay-skills",
+    "solana-mobile/solana-mobile-dev-skill",
     "helius-labs/core-ai",
+    "jup-ag/agent-skills",
+    "phantom/phantom-connect-cursor-plugin",
+    "metaplex-foundation/skill",
+    "magicblock-labs/magicblock-dev-skill",
+    "Lightprotocol/skills",
+    "arcium-hq/agent-skills",
+    "MeteoraAg/meteora-invent",
+    "DFlowProtocol/dflow_phantom-connect-skill",
+    "alchemyplatform/skills",
+    "quiknode-labs/blockchain-skills",
+    "quiknode-labs/solana-anchor-claude-skill",
     "sendaifun/skills",
-    "solana-foundation/pay-skills"
+    "sendaifun/solana-new",
+    "solanabr/ai-kit",
+    "solanabr/solana-game-skill",
+    "solanabr/auditor-skill",
+    "Frankcastleauditor/safe-solana-builder",
+    "QEDGen/solana-skills",
+    "bitget-wallet-ai-lab/bitget-wallet-skill",
+    "GMGNAI/gmgn-skills",
+    "0sumTX/sol-skill-verify",
+    "0sumTX/drip"
   ]
 }
