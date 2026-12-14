@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "460e2169b44fabcb58761b809a305a761097a634ddc7e031bd85d71a73dd9d86",
+  "leaf": {
+    "repo": "sendaifun/solana-new",
+    "skill_path": "skills/idea/find-next-crypto-idea",
+    "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
+    "content_sha256": "c1662d470f5576d0a802b79dd324c4344324491b3998660ff8c796170b7412eb",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@38a494a2"
+  },
+  "proof": [
+    "4648a7468fdfb9ca480e36ac20e761c28ce3eb080dd6c1798a3b755508d449eb",
+    "bc9568301a5f249fdeec497589a4335d1285369f06b20f71a11d08b7e0a69fae",
+    "a1dadb46c003580690aba75f19e514b1ccd7dd6bd9abb06818d1070600f3f2d7",
+    "68bdbb7ef0d52906565871f9f694758a9426d08910b9025096b4e004ee0e200a",
+    "2062591a879e0fc4af9b370d8c664e79e9904893addc8dd38d1134491c082072",
+    "efdac33ccb5648d1b28b6ebe987670f43a642dfc3c4760eddc8b60aac1e1ec12",
+    "5cc04df7b0b0256545caab24f033f99d50cd9c5acae8be714a39f3efefb15d45",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

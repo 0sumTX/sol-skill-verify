@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "8756f40ba79336561e1b1fd63095cb48763688848ea953b9c1c3bd869dc44afb",
+  "leaf": {
+    "repo": "0sumTX/sol-skill-verify",
+    "skill_path": "skills/sol-skill-verify",
+    "commit_sha": "e61330b522d263afe3cf6eb61d533670ddc26f4a",
+    "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@e61330b5"
+  },
+  "proof": [
+    "8714c29331052bcf5680ee5751790a484d1d6805c3aeabc5144150df31168d6d",
+    "52677356940f1e4948d8e7625e2718394fe1775aa845e682000bd81d2b4796db",
+    "15c9024c5f54276a0e628b709bac642eab6f706363857fac9fb24c12af081a40",
+    "ac35a87384a52df789b811060bbb5fbf0564558036fc3be412742b470e1c1a1c",
+    "88c90d878f72cf50f5c00b05c295b2f44192a7a780eb80e6cce3016f35f3ea8a",
+    "804fa2ebf641eb1b0579ef249432db44c469b59e6ecdc3f47927f826edc7d550",
+    "ade11676cdcdabd66971c5debc6a4e45f26abfec1ebff4ad130a18c0461c3c03",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

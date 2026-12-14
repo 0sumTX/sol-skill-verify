@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "75af885136fc0a12288038c9c5c3160632602491f1894d631add28ae534663e4",
+  "leaf": {
+    "repo": "sendaifun/solana-new",
+    "skill_path": "skills/build/scaffold-project",
+    "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
+    "content_sha256": "f15056b231dc89e3df3063dde106bd1c006bc430c6b02b0850a75861b622be15",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@38a494a2"
+  },
+  "proof": [
+    "759c4e3d666c334ef7c4f44105402953d4ba1309fb461a1959c3a7125b54b529",
+    "d5cde6d3323021e7d79a4417c77669c87832636c972e57c202f981505291f79d",
+    "bf5d0daf5bc67201da673205ad69cb1e074b4c1cae5d7617c4e91589d30bd69b",
+    "2bb274c8ab93f0e78261bcb8712c3461f7babc3fc1a4209fa14417058e1d8a96",
+    "29db8c56ecab244d0b2cc670ca96a8fd68ba3b30ef41baf5595e628cc724fd50",
+    "f4ce3869fb8471558281312be64ed1b079dad0e104c52b08cc53e6fcd25c38cf",
+    "5cc04df7b0b0256545caab24f033f99d50cd9c5acae8be714a39f3efefb15d45",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "9d963cb87da5843c5b803c4b96b0d567d3b3f5e75c74445fd663e6e539dffea4",
+  "leaf": {
+    "repo": "Lightprotocol/skills",
+    "skill_path": "skills/zk",
+    "commit_sha": "0f52958edd1872d43c9d94fd58f558abb250789a",
+    "content_sha256": "1cdd72b4cd0272e6ebdbbedc41578e46bdf50d21ee8b46e23095df9ade69253a",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@0f52958e"
+  },
+  "proof": [
+    "9cefef62cbe38f20c6dde6e677ac1c88507228574e72e65870d70a43f4f366d0",
+    "fe200b05b583d806e36cfbde1e1c321d2abfa7622988f19d839b018296de8c5e",
+    "6aeb903610c63e6065b6d0423f7d09c6e434be85196e6bff8204ede04f9c3050",
+    "488cc3e6cb026ad86e323ff22a52563e2c92c442bb383cfd2569e9f258b8715a",
+    "dd12636b2b3225bffab8d1bedf222445fd46f1de0155a2bac2c51374b31ff97c",
+    "8f94cf28f6ba5e9f9002402e4bd3cfb46ae7592b6ddb4aa2d712706690f84066",
+    "ade11676cdcdabd66971c5debc6a4e45f26abfec1ebff4ad130a18c0461c3c03",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

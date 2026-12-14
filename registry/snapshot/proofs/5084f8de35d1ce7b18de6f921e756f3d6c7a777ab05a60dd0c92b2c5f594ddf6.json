@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "54fc7e96a73167f746177336058c19265fc04bf39192d9f998ec4a664e89c700",
+  "leaf": {
+    "repo": "sendaifun/solana-new",
+    "skill_path": "skills/idea/learn",
+    "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
+    "content_sha256": "5084f8de35d1ce7b18de6f921e756f3d6c7a777ab05a60dd0c92b2c5f594ddf6",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@38a494a2"
+  },
+  "proof": [
+    "553949b2c407cbedd2364779f31b849955fd3862ac2ea85d177857c14da02d26",
+    "d40f83f82f1b418492337b92c6aa6138857c4bf9e814b393f52ef91ea641b95d",
+    "b76160dad9919d49d38dc11a6a0a229bc6aaac88358bc5b07f41701c210bcce3",
+    "43b6628a2a71e21a4dca34d6033060c6b8490c24df57d384f7c4d43b85cbbc7b",
+    "9081118a53b5b0816a31d25da0c0aa15a72c9af94a798ba7ac9e9b43537311ba",
+    "efdac33ccb5648d1b28b6ebe987670f43a642dfc3c4760eddc8b60aac1e1ec12",
+    "5cc04df7b0b0256545caab24f033f99d50cd9c5acae8be714a39f3efefb15d45",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

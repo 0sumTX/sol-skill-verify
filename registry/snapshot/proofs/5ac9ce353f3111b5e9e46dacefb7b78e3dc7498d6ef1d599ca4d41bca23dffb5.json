@@ -1,0 +1,20 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "ffe6834cae59ff77a57f972a36c1144b012aa33e281494a7c8d1ad16ade0d8d7",
+  "leaf": {
+    "repo": "metaplex-foundation/skill",
+    "skill_path": "skills/metaplex",
+    "commit_sha": "23a17cbe848c0e38aa29ae565fabdcf8fdce7d4b",
+    "content_sha256": "5ac9ce353f3111b5e9e46dacefb7b78e3dc7498d6ef1d599ca4d41bca23dffb5",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@23a17cbe"
+  },
+  "proof": [
+    "41540763e6d85a5a917730e6edf6a37ca5d45757a880de42f3d81af97fe23bf5",
+    "1d92a32d851c3c06380e3b354900a356892ee0965e82132b4f1bde88970e7761",
+    "592bff9003ee8d0bdc7352e8490763d2319098bffce5a9f7161f3caa556cbe42"
+  ]
+}

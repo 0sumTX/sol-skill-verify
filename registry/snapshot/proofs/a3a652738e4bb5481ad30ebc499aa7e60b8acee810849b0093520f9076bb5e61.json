@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "609af1dc3948f91cac09cf721f7e451c2dfda121566258e88f1325256a8cd125",
+  "leaf": {
+    "repo": "sendaifun/solana-new",
+    "skill_path": "skills/idea/solana-beginner",
+    "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
+    "content_sha256": "a3a652738e4bb5481ad30ebc499aa7e60b8acee810849b0093520f9076bb5e61",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 2,
+    "version": "main@38a494a2"
+  },
+  "proof": [
+    "60cfe5c9b5eaadc0e028a62ab24e6d548b77a1561584ea7b5006c8cea9606849",
+    "049ff93f36bcb4ebb9c0bcaf5cc20afb3932da09836063ac7d742d29c002325c",
+    "8d3d714f451c5ad95634cbda15abe99aba67eb01c05a69a41ab183e206c9a256",
+    "20f9f7d4c39687b406f413a242156e70be2e37551fc65be418907e3f62097e1d",
+    "55db6e55c05bdab426c9d2ee43e08264ca2b9e0dbb68efa848a90b7554ccbc46",
+    "f4ce3869fb8471558281312be64ed1b079dad0e104c52b08cc53e6fcd25c38cf",
+    "5cc04df7b0b0256545caab24f033f99d50cd9c5acae8be714a39f3efefb15d45",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

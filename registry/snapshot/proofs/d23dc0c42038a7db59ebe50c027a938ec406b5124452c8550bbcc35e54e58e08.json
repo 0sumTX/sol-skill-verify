@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "99b0d2e1f81f8abb252830d7c764597a21b7003555ac46bb4d15c114639e6b86",
+  "leaf": {
+    "repo": "DFlowProtocol/dflow_phantom-connect-skill",
+    "skill_path": "skill",
+    "commit_sha": "153966b81b501729259bde3e9c2e9b7cc9d6f36e",
+    "content_sha256": "d23dc0c42038a7db59ebe50c027a938ec406b5124452c8550bbcc35e54e58e08",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@153966b8"
+  },
+  "proof": [
+    "99d0a1744a9aeeab05a3413ac0a55f2b6f552d8511a27323d1acb491d24aea6a",
+    "80fe4927e5547ad1b82dafe1e76a4fef2d3b169851bcc9814e4e0597dad3378d",
+    "e0cb3a0e8697ab6334955fd67bcc3a07af8ccca90a5dbce27364a55e9e959584",
+    "1b0f63071fc104674c365e9d5aee20f8bcf90747ebe9410ab6e86a1a80d09db8",
+    "59344c0b66e0a597d4fa0be80ebd5fe898e683d4afea8da0c344fdf064bca548",
+    "804fa2ebf641eb1b0579ef249432db44c469b59e6ecdc3f47927f826edc7d550",
+    "ade11676cdcdabd66971c5debc6a4e45f26abfec1ebff4ad130a18c0461c3c03",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

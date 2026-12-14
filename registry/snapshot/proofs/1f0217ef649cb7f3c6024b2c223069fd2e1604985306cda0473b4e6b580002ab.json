@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "d9b98f6d46e20591d7dbd2f3b1b6e6b186096afb73d8700ccfec65f93ccf4e5a",
+  "leaf": {
+    "repo": "quiknode-labs/solana-anchor-claude-skill",
+    "skill_path": "skills/solana",
+    "commit_sha": "829845d13f307421f9dc33694252b41e424cf132",
+    "content_sha256": "1f0217ef649cb7f3c6024b2c223069fd2e1604985306cda0473b4e6b580002ab",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@829845d1"
+  },
+  "proof": [
+    "d8b3061557b18e3003e3ba4c7922bfa4565824a1fb37fb217371ba38e06058c0",
+    "49bdabc6d5a88bd90e7d5a50a2cd0803018750bbf7fdd8590e1b75c5a0c930bf",
+    "82ed819f679f06dc5085199dbf77c20cc93ec1616af31caf60f28d82248e78a2",
+    "25a8c29d572120416265e32b6cac3e62dd4229745f3f6dc3f29155cf2cfd8740",
+    "22fcd1087a0c2d7b1f880f4e8e69b1dfc5b75eaa6388198548680bba922dc901",
+    "d66ca32ffb1f38ca638a009fa089b6d57af57847384b3a0d336d9e1cc49cbd68",
+    "d06c9201852dafd6195ce3c906d9f43e8f1424003676d42d58bcec8ec4f34def",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

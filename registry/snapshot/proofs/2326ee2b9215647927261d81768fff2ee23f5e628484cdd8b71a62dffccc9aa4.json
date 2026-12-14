@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "f96e4bc840dafbf32f86320c1cbc2b2fbb232400d62230bbdab0c61c167d0df0",
+  "leaf": {
+    "repo": "solana-mobile/solana-mobile-dev-skill",
+    "skill_path": "skills/solana-mobile-publishing",
+    "commit_sha": "5e9958b71a0dd54904eeafc429ac176bf574108d",
+    "content_sha256": "2326ee2b9215647927261d81768fff2ee23f5e628484cdd8b71a62dffccc9aa4",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@5e9958b7"
+  },
+  "proof": [
+    "fa3f22974152b766952c4a715fac2548f473213e954d8832e31c25b973352042",
+    "68fda092d4ba7ef2bf79cbcef1ce22cfc6808aba113df7eb69fe673ce5600806",
+    "aa5e27b7820ba0cbb99af7e1c39acf9a8647ffa067a0317380eb567b67678dcd",
+    "750b15395d0ba0ad92e5cf598b8de2bff234d7d4e33496bd7eeee0c97c0fa7fe",
+    "a8bfae9c3e69220d3e1e47d4749cd9da74238e0b12485ea8a888914a9d8b604a",
+    "19f342aee58b374d3a9b5c9c3e74710960faf46542954bd5b098e6c3ebe6e50b",
+    "d06c9201852dafd6195ce3c906d9f43e8f1424003676d42d58bcec8ec4f34def",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

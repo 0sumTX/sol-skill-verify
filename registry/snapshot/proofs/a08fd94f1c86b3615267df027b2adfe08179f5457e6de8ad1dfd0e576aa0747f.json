@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "6e8499cdeebd3725e8098f0edd33e4d236d3280b30898dc48e0ab7a88b2d7650",
+  "leaf": {
+    "repo": "sendaifun/solana-new",
+    "skill_path": "skills/build/animation-reverse-engineering",
+    "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
+    "content_sha256": "a08fd94f1c86b3615267df027b2adfe08179f5457e6de8ad1dfd0e576aa0747f",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@38a494a2"
+  },
+  "proof": [
+    "6e53058b4346a69149a7323296c9a1d1059e30d1fbb0abf4d1f5800b7c2dd1c0",
+    "0e431d52cde73c9922e57ae71ffcfdfdba631cc6758779dee33ebc8151bdfafd",
+    "e157a9506b273ada126f87dd652267f155eb8dedbd8d42f35d11eb504963c03e",
+    "43e65cd28269a361b26c7cf6b26f2ea1d197eb22fc1d7dbefcb2c12e94617bdf",
+    "29db8c56ecab244d0b2cc670ca96a8fd68ba3b30ef41baf5595e628cc724fd50",
+    "f4ce3869fb8471558281312be64ed1b079dad0e104c52b08cc53e6fcd25c38cf",
+    "5cc04df7b0b0256545caab24f033f99d50cd9c5acae8be714a39f3efefb15d45",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

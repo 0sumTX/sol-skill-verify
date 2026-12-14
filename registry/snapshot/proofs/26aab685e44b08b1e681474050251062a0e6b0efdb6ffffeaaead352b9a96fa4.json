@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "b9bfbd8650efff095c4fab3e6c314444ea15fa46fb58a0e92666acc772b18e42",
+  "leaf": {
+    "repo": "phantom/phantom-connect-cursor-plugin",
+    "skill_path": "skills/setup-react-native-app",
+    "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
+    "content_sha256": "26aab685e44b08b1e681474050251062a0e6b0efdb6ffffeaaead352b9a96fa4",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@4162aa88"
+  },
+  "proof": [
+    "be61d520ceedbcb7928b647026f924c2cd789468e9b61d354dbc488cb890ad5e",
+    "0397f414b14649af9a5fde38a090ce351ff617967a164c52f64f326ee415d605",
+    "6ed16052e99ed7f4c0fd9a43a99223e0fcd7a1bea58c1f8d6fc8ef2f2beb9514",
+    "d6316acda9fb8c9d0e1be090aef4624268ad6c7adb86848c554373a0f8c4fb76",
+    "5daef13fdc56b5eb988db2c0e33e4ea17e1e180ab6ccef5029596a38ea3a3241",
+    "8f94cf28f6ba5e9f9002402e4bd3cfb46ae7592b6ddb4aa2d712706690f84066",
+    "ade11676cdcdabd66971c5debc6a4e45f26abfec1ebff4ad130a18c0461c3c03",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

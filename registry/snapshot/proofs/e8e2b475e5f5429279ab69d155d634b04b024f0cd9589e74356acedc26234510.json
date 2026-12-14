@@ -1,0 +1,21 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "fb39302779d515bdabc73f7a67cd7237f3f3233c635bdf37e9d144117c3ca767",
+  "leaf": {
+    "repo": "sendaifun/solana-new",
+    "skill_path": "skills/build/page-load-animations",
+    "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
+    "content_sha256": "e8e2b475e5f5429279ab69d155d634b04b024f0cd9589e74356acedc26234510",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@38a494a2"
+  },
+  "proof": [
+    "fc9867b1d9c519e7065206e04a72a39ce3415ffc02a2f27a7b366114ac97445f",
+    "8c0f93749251ab5e7b8220119c85f72c9731033c79d87a6a1ce28792588b7a63",
+    "0c86aed266177d01312b40bd502ecd98b2f2654e4c7630bfa426b4531ceaecfc",
+    "592bff9003ee8d0bdc7352e8490763d2319098bffce5a9f7161f3caa556cbe42"
+  ]
+}

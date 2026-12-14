@@ -1,25 +1,26 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
-  "leafHash": "1c44eb8be5801899e476bc6182ca1a055deb7aa981e8397ab481628de55d9f6b",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "3f16efd7f7b07edae776b1cb5cf1b35aa3ff7636025c16f542c9ddf4d28341e4",
   "leaf": {
-    "repo": "sendaifun/skills",
+    "repo": "phantom/phantom-connect-cursor-plugin",
     "skill_path": "skills/phantom-wallet-mcp",
-    "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
+    "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
     "content_sha256": "c1f2e19da8266fd22cc67868702ebb47389cf4eb1957d04fac473c22f99890e3",
     "service_url": "",
     "pay_to": "",
     "risk_flags": 0,
-    "version": "main@06b36b8b"
+    "version": "main@4162aa88"
   },
   "proof": [
-    "1c53d99a1b6e9c2c9db343063115cfe5e0cfdfc20f9a88cb8a4d0085ce434e8e",
-    "d33e485c9045375990c8c5b4883ac1d9fd452767a89af6f53ea2df7c4c3dd151",
-    "0893ce61156c11d4c536a973a2796446db865ac384f39903c4380f34810badf3",
-    "0698733b0d4ac64c2c06015fe13dfac06c49e45821748b947c22c6951f53c0b9",
-    "efcf898d228347500218f2baa9640c50b2f26ad7efcd0c92a0f3472a9e1cb7b7",
-    "fbd0be70e99f3eccea6027e43148f76cb1cf8fcf4ebc26e81caf4c94754adbd7",
-    "423e4e14b0ac31df63e69eb96b050588d7d25cb1fd5da4b8f536e5f901cd8dcb",
-    "6c0b046e373ef8a810aaef0cd348afc50e8c622c7ac0d32d81e9bc6a1b07f47b"
+    "3e8d13566b83cd592d6fbb87624e12ed05c803152778663a152951b7892bc5c7",
+    "f247ae92195d0ca135ef321e42458ea7bf59ff42d279b9d66b74a7ac0a4a7243",
+    "f75bde25f508a3c6fff91b74ad6fcc0b520a034c8ae3d1f71bd8d99fccf29a39",
+    "ba32a5e8f29f1b94c65b1c989acbd610437fe605f6de9222d7e0a4a3dee1eb43",
+    "c81d159e02202d60636cb85b35d869849743c849bdcfe9827e2f8758ed9480fd",
+    "b0e14d403b9913a3ee20d358c508e123b79a69468eda95c9e5bddd5501e6fe47",
+    "8ffe2cba430587a26592e2e4379a204294b2cd7d7104cbde67c93b627a4d97b5",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
   ]
 }

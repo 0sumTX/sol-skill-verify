@@ -1,0 +1,21 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "fae927d9ccf744486bb2f6963b7e5e0c56060a38be68d3f5159955db9e007aa8",
+  "leaf": {
+    "repo": "GMGNAI/gmgn-skills",
+    "skill_path": "skills/gmgn-cooking",
+    "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
+    "content_sha256": "573325b41b133eceb1478d7c90a3a5e860e9e51b9d856e05d48af82ec48ace1f",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@09fce2bd"
+  },
+  "proof": [
+    "fa8eec8070f64bbeb9d0d95529edc89b59229a79e091a66d9b4a1ed50841cc68",
+    "370136ae22e1fda2bb20785ca6b010c5d355237ad7928e41ffed63350cf8cea0",
+    "0c86aed266177d01312b40bd502ecd98b2f2654e4c7630bfa426b4531ceaecfc",
+    "592bff9003ee8d0bdc7352e8490763d2319098bffce5a9f7161f3caa556cbe42"
+  ]
+}

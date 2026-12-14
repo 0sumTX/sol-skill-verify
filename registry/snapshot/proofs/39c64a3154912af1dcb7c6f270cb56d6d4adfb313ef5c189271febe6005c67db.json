@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "0c7d17b0679780b7d49d2349741738aaff837057d77ab68c43e924fc7bb6c1e8",
+  "leaf": {
+    "repo": "Frankcastleauditor/safe-solana-builder",
+    "skill_path": ".",
+    "commit_sha": "6154caba7fb3b92d549fb3f38ffaf77645e7045f",
+    "content_sha256": "39c64a3154912af1dcb7c6f270cb56d6d4adfb313ef5c189271febe6005c67db",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@6154caba"
+  },
+  "proof": [
+    "0c8722240c96d0e95dfc8c45f74414f10da29eee4f2eb45593617517dabe5536",
+    "c4e46ce4427df23766103217d3019870604be4afee277e655b83939f43d55f2a",
+    "7a23bfd30313818a2a32f1558a601128f82593128b089a4b3e77db3663b93e0f",
+    "adf8f48d8ae8fb5bf086134ee02be130638c623dcbf0724e1dc5163e6a12b894",
+    "69b4517a96880fc461e78f9a812716be4b658f05e37152af77e0cfc413c7acb3",
+    "2f4c235a05d1113a074f5aeb8fe24251a2bec23cd133cfb585aa800cf3ce0ff4",
+    "8ffe2cba430587a26592e2e4379a204294b2cd7d7104cbde67c93b627a4d97b5",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "c6dbd9e1e7704d1d73848f25392ea36de9cfe3379673040cb01dfbf9efc792c0",
+  "leaf": {
+    "repo": "alchemyplatform/skills",
+    "skill_path": "skills/ecosystem/opensea",
+    "commit_sha": "add94e5059c39edc9917bb5a4585cc1a1cefeed2",
+    "content_sha256": "3bddc971921bad427d9faa9d09b9351840c9a176b0701785790fa5d24efade69",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@add94e50"
+  },
+  "proof": [
+    "c81ad3b6195be7b73e810b2e0cf59ffbe5b7591f0362854866538e044a51b034",
+    "c04c53a077b4fd43110d641abcdbd6d480a161c3f39319e58ba993cc6d269d40",
+    "42b41df721674db67bd54d1ca2f29a121a24699fe42d26b9c10cbd7314bf6e6d",
+    "af85357110ff64fed7a183fc30aca50b229243f13678ab70cd5ec153491e2435",
+    "1835614c29fbdb4fa4978c380ba58f0e131cec6d925d46c38247923d2b5ee9c2",
+    "d66ca32ffb1f38ca638a009fa089b6d57af57847384b3a0d336d9e1cc49cbd68",
+    "d06c9201852dafd6195ce3c906d9f43e8f1424003676d42d58bcec8ec4f34def",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "1a464d487a15f1778ad4048db07f090a8b90f300af74559ec7f61a07c3005b1b",
+  "leaf": {
+    "repo": "alchemyplatform/skills",
+    "skill_path": "plugins/alchemy/skills/agentic-gateway",
+    "commit_sha": "add94e5059c39edc9917bb5a4585cc1a1cefeed2",
+    "content_sha256": "b8889fc9143302c300a37f3c4d48c5fb49b7524672724b2ad2eb800e7787dfcf",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@add94e50"
+  },
+  "proof": [
+    "1c02936a7c1316917062a1f211b53aa70e1b9049b8cb41df0c92151aa9f5e1f3",
+    "4370165d385ec4de4ccb636373b9c2c68787947275b4869f3d245b535ce1129c",
+    "3e069f932a1e7ffe40da215591c3784e3caf1b3b4ee41675de152909fae4fc78",
+    "2db4ecd144ec6731ecf738f8902433b3d6454ea490a872f314b272aba85d54f3",
+    "6ae86ad4498d3155802bfc69d9a2ce7e3e1162c6fcb5a07f02e3f6522e320cdc",
+    "2f4c235a05d1113a074f5aeb8fe24251a2bec23cd133cfb585aa800cf3ce0ff4",
+    "8ffe2cba430587a26592e2e4379a204294b2cd7d7104cbde67c93b627a4d97b5",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "fec6ee68f2abda57ef8f96bf6554b05165b5f3de7d570fddd803c98d2e4e6c96",
+  "leaf": {
+    "repo": "alchemyplatform/skills",
+    "skill_path": "plugins/alchemy/skills/alchemy-mcp",
+    "commit_sha": "add94e5059c39edc9917bb5a4585cc1a1cefeed2",
+    "content_sha256": "f3ee5dc45eca8f9ae85cb04b61709b03190c000b1ea39c8b1d2831dc3b9421d1",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@add94e50"
+  },
+  "proof": [
+    "fec91c17a34e5aefecd3b3951368cbc65fd8795626fcdce66e536e3e45e1e466",
+    "ffe6834cae59ff77a57f972a36c1144b012aa33e281494a7c8d1ad16ade0d8d7",
+    "1d92a32d851c3c06380e3b354900a356892ee0965e82132b4f1bde88970e7761",
+    "592bff9003ee8d0bdc7352e8490763d2319098bffce5a9f7161f3caa556cbe42"
+  ]
+}

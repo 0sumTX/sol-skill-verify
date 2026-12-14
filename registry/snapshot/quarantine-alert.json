@@ -1,5 +1,30 @@
 {
-  "generatedAt": "2026-12-14T04:24:30.938Z",
-  "count": 0,
-  "quarantined": []
+  "generatedAt": "2026-12-14T16:05:07.266Z",
+  "count": 4,
+  "quarantined": [
+    {
+      "repo": "solanabr/auditor-skill",
+      "skillPath": ".",
+      "reason": "high-risk-scan-finding",
+      "detail": "High-severity static scan failure (risk_flags=27)"
+    },
+    {
+      "repo": "QEDGen/solana-skills",
+      "skillPath": "skills/qedgen-auditor",
+      "reason": "high-risk-scan-finding",
+      "detail": "High-severity static scan failure (risk_flags=1)"
+    },
+    {
+      "repo": "GMGNAI/gmgn-skills",
+      "skillPath": "skills/gmgn-holder-analysis",
+      "reason": "high-risk-scan-finding",
+      "detail": "High-severity static scan failure (risk_flags=1)"
+    },
+    {
+      "repo": "GMGNAI/gmgn-skills",
+      "skillPath": "skills/gmgn-wallet-score",
+      "reason": "high-risk-scan-finding",
+      "detail": "High-severity static scan failure (risk_flags=1)"
+    }
+  ]
 }

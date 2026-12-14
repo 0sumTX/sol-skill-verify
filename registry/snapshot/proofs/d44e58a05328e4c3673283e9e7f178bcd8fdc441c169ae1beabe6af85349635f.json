@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "91e76c63b2320616aaddba482fe3d8df340f9618134ae8e8cd6bb926a421f490",
+  "leaf": {
+    "repo": "sendaifun/solana-new",
+    "skill_path": "skills/build/virtual-solana-incubator",
+    "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
+    "content_sha256": "d44e58a05328e4c3673283e9e7f178bcd8fdc441c169ae1beabe6af85349635f",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@38a494a2"
+  },
+  "proof": [
+    "92737e7919760b39c362c4c5b20f61776dff09df80cf4985b2b3418fa581762d",
+    "d5ed024456e447cae749ae8e7cf58f232b98a602263f32109a5322551ba42b3b",
+    "06ba294b15115f3b0eaa78bf3c34ba7fe5bda93fc542282777da5c8bb448c1cf",
+    "a24323caedf9151038591f16f2cb4beb3de73530b1512da05d4c1a2da3143eab",
+    "59344c0b66e0a597d4fa0be80ebd5fe898e683d4afea8da0c344fdf064bca548",
+    "804fa2ebf641eb1b0579ef249432db44c469b59e6ecdc3f47927f826edc7d550",
+    "ade11676cdcdabd66971c5debc6a4e45f26abfec1ebff4ad130a18c0461c3c03",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

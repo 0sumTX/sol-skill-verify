@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "e2aaa370f72fdc82cf0ae4f2a8640e6249ef8988cdb9ea121bf42df83e5cc3cd",
+  "leaf": {
+    "repo": "bitget-wallet-ai-lab/bitget-wallet-skill",
+    "skill_path": ".",
+    "commit_sha": "9175a19d9a71db24de97ef7e4b2f060af5e8fe8b",
+    "content_sha256": "4df6a5d9ed059ffe670b9c55881ea1f865c6fc4ca48a3b53055454913d98f8ed",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@9175a19d"
+  },
+  "proof": [
+    "e2fb454c94ed56172160acd46eda4d66d3ab8646eeadc9c5d517d6b337513c83",
+    "ac52312e959cd9ae667c600a30b5e6d69313da66032ad1c0efb65f15bba5ea7b",
+    "526a19dafff01b05463fb3faf4c2cad84765fce9fa6b6f111adde135d8d58e15",
+    "5aa9ec25ab60277118f1aaf91ebe3406f5f433df47cfa4af067514f9f34136e0",
+    "42ded92d7e7e4441badad35dcebfcd8d4d7806ea879b57f2ed999f0fa44f092d",
+    "19f342aee58b374d3a9b5c9c3e74710960faf46542954bd5b098e6c3ebe6e50b",
+    "d06c9201852dafd6195ce3c906d9f43e8f1424003676d42d58bcec8ec4f34def",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "e85e6c992c59dadf079c17e220415ca362a45f4ea9f6240d072d694b87e41b3f",
+  "leaf": {
+    "repo": "sendaifun/solana-new",
+    "skill_path": "skills/build/build-defi-protocol",
+    "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
+    "content_sha256": "84a27fe2306bb01b487601c50f5ab2260bda83250faeb394457a5de742e7b488",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@38a494a2"
+  },
+  "proof": [
+    "e88683643debad0217bf6b527af988e50bbcf978672a32c010902928efa6d963",
+    "7dfe876d7c2ebc28f535ccd3675c67474b80c661bcb6a22cb802aa7fe9b306ed",
+    "4a7cda66a5bcabfbed69e718bbf13597a2f8de9c2aede979ab0fc083db3b0770",
+    "cf10dafef3063acc3688c582243714a82f98183add8fdf0fef4bedb149dfae42",
+    "42ded92d7e7e4441badad35dcebfcd8d4d7806ea879b57f2ed999f0fa44f092d",
+    "19f342aee58b374d3a9b5c9c3e74710960faf46542954bd5b098e6c3ebe6e50b",
+    "d06c9201852dafd6195ce3c906d9f43e8f1424003676d42d58bcec8ec4f34def",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

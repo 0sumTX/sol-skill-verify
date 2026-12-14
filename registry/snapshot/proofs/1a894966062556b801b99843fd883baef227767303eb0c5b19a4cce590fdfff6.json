@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "caac22d7afc7f089764c5f9e12411cebf1f68dcd003703ec2b8d19bcb7e80534",
+  "leaf": {
+    "repo": "jup-ag/agent-skills",
+    "skill_path": ".plugins/integrate-jupiter/codex/skills/jupiter-lend",
+    "commit_sha": "a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f",
+    "content_sha256": "1a894966062556b801b99843fd883baef227767303eb0c5b19a4cce590fdfff6",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@a2211e3f"
+  },
+  "proof": [
+    "ce36bcbe97b2a265ac0f89d6b5885874811ae4b52be6e14f260d7d7a2aeccb84",
+    "0ad10f4b5ab76e4ddd9a94e7a8720f384f5c39c48826ee77abb945b01cc476d9",
+    "9d35518a94b794a2805eafc875346223c2dc4dbda8311d95e3b1479c5904e766",
+    "af85357110ff64fed7a183fc30aca50b229243f13678ab70cd5ec153491e2435",
+    "1835614c29fbdb4fa4978c380ba58f0e131cec6d925d46c38247923d2b5ee9c2",
+    "d66ca32ffb1f38ca638a009fa089b6d57af57847384b3a0d336d9e1cc49cbd68",
+    "d06c9201852dafd6195ce3c906d9f43e8f1424003676d42d58bcec8ec4f34def",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

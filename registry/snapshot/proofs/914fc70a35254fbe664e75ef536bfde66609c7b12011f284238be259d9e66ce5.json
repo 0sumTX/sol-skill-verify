@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "a139fbde5c94d00bbb8ce2545e0e7ffd9126ef8d91635bceae2228baee7bf033",
+  "leaf": {
+    "repo": "sendaifun/solana-new",
+    "skill_path": "skills/idea/colosseum-copilot",
+    "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
+    "content_sha256": "914fc70a35254fbe664e75ef536bfde66609c7b12011f284238be259d9e66ce5",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@38a494a2"
+  },
+  "proof": [
+    "a23bd53c5729cb07281a4a789798589b4644023dd7b3ff58f0d6abf17afda7b6",
+    "793f537a7224bd55b8236b0bbc518447039c5b889a530d1f2c5d5092ba61670d",
+    "4c0fbccf2bb71d1980cde999e86be65347363a82555daea79475aceb0983096c",
+    "d5ed6dcb76e4070d99cca79df38e97916f6d0effaa75f0c4c02d89abd3877d03",
+    "dd12636b2b3225bffab8d1bedf222445fd46f1de0155a2bac2c51374b31ff97c",
+    "8f94cf28f6ba5e9f9002402e4bd3cfb46ae7592b6ddb4aa2d712706690f84066",
+    "ade11676cdcdabd66971c5debc6a4e45f26abfec1ebff4ad130a18c0461c3c03",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

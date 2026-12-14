@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "63a4066c31fa1800a124f75f4cb5e3e921531bcb6725d6d47343502ac9e0f2e1",
+  "leaf": {
+    "repo": "GMGNAI/gmgn-skills",
+    "skill_path": "skills/gmgn-track",
+    "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
+    "content_sha256": "0a884e668dfab31125ab596f236e4a702b051c26ef43340f30793d567d762f9c",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@09fce2bd"
+  },
+  "proof": [
+    "63882399926ba0ee4e4ff631a10bd48f7a4fd9489a1b1bff3c7ac6ab2c4c8b32",
+    "5735acbf7dec7682fed6f2730f00b48592b8b2faa0c511fc70cd3c0bc6888006",
+    "df5286c66f81a6e3cb006ab5ce9b82634e179af07dd6f063b651725bf338f9f6",
+    "20f9f7d4c39687b406f413a242156e70be2e37551fc65be418907e3f62097e1d",
+    "55db6e55c05bdab426c9d2ee43e08264ca2b9e0dbb68efa848a90b7554ccbc46",
+    "f4ce3869fb8471558281312be64ed1b079dad0e104c52b08cc53e6fcd25c38cf",
+    "5cc04df7b0b0256545caab24f033f99d50cd9c5acae8be714a39f3efefb15d45",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

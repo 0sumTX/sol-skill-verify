@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "215e01457018c7e07cf8df1d82830bf5e2abf03334bd328baf470aa097c62810",
+  "leaf": {
+    "repo": "sendaifun/solana-new",
+    "skill_path": "skills/idea/competitive-landscape",
+    "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
+    "content_sha256": "edff65dda0806eb69e6ed5695cf89deb0322c51d214cccc996e390cca0b84025",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@38a494a2"
+  },
+  "proof": [
+    "1da6c731993164e77c45b18e8a383e438e9f574a5bbec1391890e705450f70d9",
+    "b77b40a96813b6765ad71cf1639446004e328f91ab0167ed69aef482b703b99c",
+    "d6f3e1d570d185e727f992cb351b44a9fecb2380f43e56bae377c39317305610",
+    "d4e38a745f6cdfcc93db28219691a436fb88e8950f3f3d19fad676f6c76b362d",
+    "8a5490e5f2725017f6f3281f9e45ba85d9ac7a93fe9bb6b0dcdd3a516c70d19c",
+    "b0e14d403b9913a3ee20d358c508e123b79a69468eda95c9e5bddd5501e6fe47",
+    "8ffe2cba430587a26592e2e4379a204294b2cd7d7104cbde67c93b627a4d97b5",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

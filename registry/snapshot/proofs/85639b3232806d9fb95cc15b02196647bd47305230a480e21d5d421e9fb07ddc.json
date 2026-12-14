@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "deb1f78733eaa874be32ceb8ac697d6c7b4acc61d4139ada1e6212b1dd99f96a",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
   "leafHash": "fc9867b1d9c519e7065206e04a72a39ce3415ffc02a2f27a7b366114ac97445f",
   "leaf": {
     "repo": "sendaifun/skills",
@@ -13,9 +13,9 @@
     "version": "main@06b36b8b"
   },
   "proof": [
-    "fec91c17a34e5aefecd3b3951368cbc65fd8795626fcdce66e536e3e45e1e466",
-    "e7c4c393ddc1fe5258c8c40fc964b17bb8ddcb23ab078a60256305fb38605282",
-    "462c015da14d907d25a606057fc6a11a2cd423bb903666aa37c7ab5418e2445d",
-    "dd150e1807898d4a9908fc181b3abb9ae7ded82adc75ae1809ed332f4bfabd09"
+    "fb39302779d515bdabc73f7a67cd7237f3f3233c635bdf37e9d144117c3ca767",
+    "8c0f93749251ab5e7b8220119c85f72c9731033c79d87a6a1ce28792588b7a63",
+    "0c86aed266177d01312b40bd502ecd98b2f2654e4c7630bfa426b4531ceaecfc",
+    "592bff9003ee8d0bdc7352e8490763d2319098bffce5a9f7161f3caa556cbe42"
   ]
 }

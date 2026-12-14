@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "5d7f7c705f441cb60532005fbdef07d630343f25c0dafd399736b46078d4e7f0",
+  "leaf": {
+    "repo": "Lightprotocol/skills",
+    "skill_path": "skills/testing",
+    "commit_sha": "0f52958edd1872d43c9d94fd58f558abb250789a",
+    "content_sha256": "0cbbf3effbe5d5fbe17ca0e419b39eac215de1b7d302a375f7dba44c8c3bb5a6",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@0f52958e"
+  },
+  "proof": [
+    "5d5aee550ab9665899a185e56c0de6ec98ebbecc64995221b6970659c7d97198",
+    "0d00dbdb7d87fe446c8b6326712e04db09e6286e604f9b859c14669ed86518be",
+    "389bcb5c50a6ce50b2f459ff74f6642b31aff374384d2de1379a4826465d2c16",
+    "9d77580249cf7de00269081abd82890f1b93b9aa4e977497893dfd6de70dae1d",
+    "9081118a53b5b0816a31d25da0c0aa15a72c9af94a798ba7ac9e9b43537311ba",
+    "efdac33ccb5648d1b28b6ebe987670f43a642dfc3c4760eddc8b60aac1e1ec12",
+    "5cc04df7b0b0256545caab24f033f99d50cd9c5acae8be714a39f3efefb15d45",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

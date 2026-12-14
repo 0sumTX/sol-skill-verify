@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "1d64bdcd0d4f4a1dea5934cdc55ff115b0a63ea775af6a0d343b31a31d4c74ea",
+  "leaf": {
+    "repo": "DFlowProtocol/dflow_phantom-connect-skill",
+    "skill_path": "phantom-wallet-mcp",
+    "commit_sha": "153966b81b501729259bde3e9c2e9b7cc9d6f36e",
+    "content_sha256": "670299d3cf2ffff4c9a85f95ff772e8699336ea7de262d8e9dfb67686b9bf24d",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@153966b8"
+  },
+  "proof": [
+    "1ce239b868bf2b5c556aad77ef4ddacbbedafc6b0939bd9aa0fe093dab7a58f8",
+    "3eff0c42afc83157227f2079045bbaaac866e30063703618200bfb100b33087f",
+    "d6f3e1d570d185e727f992cb351b44a9fecb2380f43e56bae377c39317305610",
+    "d4e38a745f6cdfcc93db28219691a436fb88e8950f3f3d19fad676f6c76b362d",
+    "8a5490e5f2725017f6f3281f9e45ba85d9ac7a93fe9bb6b0dcdd3a516c70d19c",
+    "b0e14d403b9913a3ee20d358c508e123b79a69468eda95c9e5bddd5501e6fe47",
+    "8ffe2cba430587a26592e2e4379a204294b2cd7d7104cbde67c93b627a4d97b5",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

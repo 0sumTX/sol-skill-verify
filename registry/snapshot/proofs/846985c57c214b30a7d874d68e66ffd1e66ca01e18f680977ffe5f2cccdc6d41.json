@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "9435bbd412343a84ed7480257534d578d4a6110b5c76329bacee4fb50beb9906",
+  "leaf": {
+    "repo": "sendaifun/solana-new",
+    "skill_path": "skills/launch/video-craft",
+    "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
+    "content_sha256": "846985c57c214b30a7d874d68e66ffd1e66ca01e18f680977ffe5f2cccdc6d41",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@38a494a2"
+  },
+  "proof": [
+    "9574ddd14ccf6286bd4fe1732ca95775c01bdaeed690c923298d32eb44746bea",
+    "158e1f27ac5ff31c5d96e9930db9547ec06947d3a01ef923f500585172a54631",
+    "6c55bc7a37bd789b29cb4d74b6ba923052f4fe004f18760054071f3d17cc0680",
+    "a24323caedf9151038591f16f2cb4beb3de73530b1512da05d4c1a2da3143eab",
+    "59344c0b66e0a597d4fa0be80ebd5fe898e683d4afea8da0c344fdf064bca548",
+    "804fa2ebf641eb1b0579ef249432db44c469b59e6ecdc3f47927f826edc7d550",
+    "ade11676cdcdabd66971c5debc6a4e45f26abfec1ebff4ad130a18c0461c3c03",
+    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

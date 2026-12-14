@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "058a6c19476578b53f34fe47be481d7978000b49dec2deb4057a03aaadca59ff",
+  "leaf": {
+    "repo": "arcium-hq/agent-skills",
+    "skill_path": "skills/arcium",
+    "commit_sha": "3442dbb9f7a2c8ef501eb40d9c927b5abd053d2f",
+    "content_sha256": "6c36b5046e638ca89c736248c36f08829692d59b6012b2e53ebf96df0a86ba26",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 2,
+    "version": "main@3442dbb9"
+  },
+  "proof": [
+    "0458ff51bbf9602997e37a49dcfd7b9405fcf79e10201f165938f11f39f388aa",
+    "5c8d5dbd0d9f25c9961a439028becee763ed1ff914cc38cddb8675050837ea31",
+    "f8320ee65ccf6f5d34290f6ed2d0860fb4fc8066dc4ec863bd063e1a06b7aea3",
+    "a2e7145251c1b38a9441e3b6103b3442d1df6b0d2f1d79fbc2ec49c767bacb4f",
+    "69b4517a96880fc461e78f9a812716be4b658f05e37152af77e0cfc413c7acb3",
+    "2f4c235a05d1113a074f5aeb8fe24251a2bec23cd133cfb585aa800cf3ce0ff4",
+    "8ffe2cba430587a26592e2e4379a204294b2cd7d7104cbde67c93b627a4d97b5",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}

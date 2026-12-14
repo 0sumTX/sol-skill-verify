@@ -1,0 +1,26 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
+  "leafHash": "4e90819ab036b54e4f2a00af610b0725b927dab1cfa7a7dbcf06b71a8f2fae1a",
+  "leaf": {
+    "repo": "phantom/phantom-connect-cursor-plugin",
+    "skill_path": "skills/add-social-login",
+    "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
+    "content_sha256": "121df44c8476b3ebb11b5829ba27e3c3890ddf6111dcf57284a66427b3dece0a",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@4162aa88"
+  },
+  "proof": [
+    "4e9a8b1fe2e7223e164aac4ce75a55eb4d263f839e6b17a69be7e7ec8add341b",
+    "749ecd23b10059b31ada03615457dd19c8fdfc6e2c3f2ace9b0657c168f4be5d",
+    "cbf6ecac4836738f094068af07fdbb2c8687b1e88f3dfc7afb9c0d266dcb5d81",
+    "89c326e2e08a116dfc96ddc5cb0c10d0ba6760b46ff74a651f30df7564e040ed",
+    "2062591a879e0fc4af9b370d8c664e79e9904893addc8dd38d1134491c082072",
+    "efdac33ccb5648d1b28b6ebe987670f43a642dfc3c4760eddc8b60aac1e1ec12",
+    "5cc04df7b0b0256545caab24f033f99d50cd9c5acae8be714a39f3efefb15d45",
+    "f1407de460caef804a850bff0b1c0d91488714843a4290be6088815e76877595",
+    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+  ]
+}
