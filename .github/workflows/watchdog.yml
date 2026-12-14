@@ -11,13 +11,17 @@ on:
         type: boolean
         default: false
       dry_run:
-        description: "Force dry-run (skip on-chain 1-PDA Root rotation)"
+        description: "Force dry-run (skip onchain 1-PDA Root rotation and git push)"
         type: boolean
         default: false
 
 permissions:
   contents: write
   issues: write
+
+concurrency:
+  group: sol-skill-verify-watchdog
+  cancel-in-progress: false
 
 jobs:
   watchdog:
@@ -48,35 +52,64 @@ jobs:
           MANIFEST_URI: ${{ vars.MANIFEST_URI || format('https://raw.githubusercontent.com/{0}/main/registry/snapshot', github.repository) }}
         run: |
           set -euo pipefail
-          EXTRA_ARGS=()
+          PREV_ROOT=$(jq -r '.merkleRoot // ""' registry/snapshot/registry.json 2>/dev/null || echo "")
+
+          EXTRA_ARGS=(--config sol-skill-verify.json)
           if [[ "${{ inputs.approve_changes }}" == "true" ]]; then
             EXTRA_ARGS+=(--approve-changes)
           fi
 
           if [[ -n "${ISSUER_KEYPAIR_JSON:-}" && "${{ inputs.dry_run }}" != "true" && -f "sol-skill-verify.json" ]]; then
+            LIVE_MODE="true"
+            OUT_DIR="registry/snapshot"
             printf '%s' "$ISSUER_KEYPAIR_JSON" > /tmp/issuer.keypair.json
             chmod 600 /tmp/issuer.keypair.json
             trap 'rm -f /tmp/issuer.keypair.json' EXIT
-            EXTRA_ARGS+=(--keypair /tmp/issuer.keypair.json --config sol-skill-verify.json)
+            EXTRA_ARGS+=(--keypair /tmp/issuer.keypair.json)
           else
-            EXTRA_ARGS+=(--dry-run)
+            # In dry-run mode, write to /tmp so live mainnet proofs on main never desync from the onchain Root PDA.
+            LIVE_MODE="false"
+            OUT_DIR="/tmp/watchdog-snapshot"
+            EXTRA_ARGS+=(--dry-run --baseline registry/snapshot/registry.json)
           fi
 
           node dist/cli.js snapshot \
             --sources sources.json \
-            --out-dir registry/snapshot \
+            --out-dir "$OUT_DIR" \
             --manifest-uri "$MANIFEST_URI" \
             --cluster "$SOLANA_CLUSTER" \
             "${EXTRA_ARGS[@]}"
 
-          QUARANTINED=$(jq -r '.count // 0' registry/snapshot/quarantine-alert.json)
-          ROOT=$(jq -r '.merkleRoot' registry/snapshot/registry.json)
-          SKILLS=$(jq -r '.skillCount' registry/snapshot/registry.json)
+          QUARANTINED=$(jq -r '.count // 0' "${OUT_DIR}/quarantine-alert.json")
+          NEW_ROOT=$(jq -r '.merkleRoot' "${OUT_DIR}/registry.json")
+          SKILLS=$(jq -r '.skillCount' "${OUT_DIR}/registry.json")
+          ROOT_CHANGED="false"
+          if [[ "$NEW_ROOT" != "$PREV_ROOT" ]]; then
+            ROOT_CHANGED="true"
+          fi
+
+          echo "live_mode=${LIVE_MODE}" >> "$GITHUB_OUTPUT"
+          echo "out_dir=${OUT_DIR}" >> "$GITHUB_OUTPUT"
           echo "quarantined=${QUARANTINED}" >> "$GITHUB_OUTPUT"
-          echo "merkle_root=${ROOT}" >> "$GITHUB_OUTPUT"
+          echo "merkle_root=${NEW_ROOT}" >> "$GITHUB_OUTPUT"
+          echo "root_changed=${ROOT_CHANGED}" >> "$GITHUB_OUTPUT"
           echo "skill_count=${SKILLS}" >> "$GITHUB_OUTPUT"
 
+          MODE_LABEL="dry-run"
+          if [[ "$LIVE_MODE" == "true" ]]; then
+            MODE_LABEL="live-onchain"
+          fi
+          {
+            echo "### Solana Skill Registry Watchdog"
+            echo ""
+            echo "- **Mode:** \`${MODE_LABEL}\`"
+            echo "- **Skills verified:** \`${SKILLS}\`"
+            echo "- **Merkle root:** \`${NEW_ROOT}\` (changed: \`${ROOT_CHANGED}\`)"
+            echo "- **Quarantined:** \`${QUARANTINED}\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Commit updated snapshot, sharded proofs, and REGISTRY.md
+        if: steps.snapshot.outputs.live_mode == 'true' && (steps.snapshot.outputs.root_changed == 'true' || steps.snapshot.outputs.quarantined != '0')
         run: |
           git config user.name "sol-skill-verify-watchdog[bot]"
           git config user.email "watchdog@sol-skill-verify.local"
@@ -85,16 +118,18 @@ jobs:
             git commit -m "chore(watchdog): update snapshot (${{ steps.snapshot.outputs.skill_count }} skills, root ${{ steps.snapshot.outputs.merkle_root }})"
             git push
           else
-            echo "No snapshot changes detected."
+            echo "No snapshot changes to commit."
           fi
 
       - name: Open GitHub Security Alert Issue on Quarantine
         if: steps.snapshot.outputs.quarantined != '0'
         uses: actions/github-script@v7
+        env:
+          OUT_DIR: ${{ steps.snapshot.outputs.out_dir }}
         with:
           script: |
             const fs = require("node:fs");
-            const alert = JSON.parse(fs.readFileSync("registry/snapshot/quarantine-alert.json", "utf8"));
+            const alert = JSON.parse(fs.readFileSync(`${process.env.OUT_DIR}/quarantine-alert.json`, "utf8"));
             const rows = alert.quarantined.map(
               (q) => `| \`${q.repo}\` | \`${q.skillPath}\` | \`${q.reason}\` | ${q.detail} |`,
             );
@@ -119,11 +154,15 @@ jobs:
             });
 
       - name: Optional Webhook Alert (Discord / Slack / Custom)
-        if: steps.snapshot.outputs.quarantined != '0' && secrets.ALERT_WEBHOOK_URL != ''
+        if: steps.snapshot.outputs.quarantined != '0'
         env:
+          OUT_DIR: ${{ steps.snapshot.outputs.out_dir }}
           ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
         run: |
-          BODY=$(jq -c '{content: ("sol-skill-verify Watchdog quarantined " + (.count|tostring) + " skill(s): " + ([.quarantined[] | .repo + ":" + .skillPath + " (" + .reason + ")"] | join(", ")))}' registry/snapshot/quarantine-alert.json)
+          if [[ -z "${ALERT_WEBHOOK_URL:-}" ]]; then
+            exit 0
+          fi
+          BODY=$(jq -c '{content: ("sol-skill-verify Watchdog quarantined " + (.count|tostring) + " skill(s): " + ([.quarantined[] | .repo + ":" + .skillPath + " (" + .reason + ")"] | join(", ")))}' "${OUT_DIR}/quarantine-alert.json")
           curl -fsSL -X POST "$ALERT_WEBHOOK_URL" \
             -H "Content-Type: application/json" \
             -d "$BODY"
