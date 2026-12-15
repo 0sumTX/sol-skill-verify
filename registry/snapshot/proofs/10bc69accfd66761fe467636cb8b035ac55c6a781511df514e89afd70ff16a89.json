@@ -1,26 +1,25 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
-  "leafHash": "8a9d82a01d8c6b81f060be81e35eea459df747928140b3d847e0e4ec9cd1058a",
+  "root": "7adfdc89320e6f706e04c5287b30b5cfd04cfd841516a7eef422bdccfa173276",
+  "leafHash": "ce55957e9d7170281aa4c00181f62dffe37795bd4bb66dfa8c03aa3737942961",
   "leaf": {
     "repo": "solana-foundation/pay-skills",
     "skill_path": "providers/paysponge/coingecko",
     "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
     "content_sha256": "10bc69accfd66761fe467636cb8b035ac55c6a781511df514e89afd70ff16a89",
     "service_url": "https://pro-api.coingecko.com/api/v3/x402/onchain",
-    "pay_to": "8XhngTRitTcUJMiaDJ6azw8GRSiFPpwhnmV3HYQLHUpL",
+    "pay_to": "",
     "risk_flags": 0,
     "version": "main@2f0def0f"
   },
   "proof": [
-    "8ccde7ce7eb0c8a70036d1da25ac733944c1d4e2673465a287a6adf0e14a8fe2",
-    "d54d5745f7e9cbcb059b3e2093fac1fadb294693703b1bd86b94dcec3ca89cd9",
-    "5be3ea14968a5eb87e23e60217740c6f73f481e78d6d576f3e86ae6d3b0bbb8c",
-    "ac35a87384a52df789b811060bbb5fbf0564558036fc3be412742b470e1c1a1c",
-    "88c90d878f72cf50f5c00b05c295b2f44192a7a780eb80e6cce3016f35f3ea8a",
-    "804fa2ebf641eb1b0579ef249432db44c469b59e6ecdc3f47927f826edc7d550",
-    "ade11676cdcdabd66971c5debc6a4e45f26abfec1ebff4ad130a18c0461c3c03",
-    "4e82d1ea1c5d04da72732f99edc2a6cd7ff8464f317b53db2bc6375d5fad5008",
-    "12f126db64b14e8356de44c06ebfc4454ee47d5e0092e8b89cec8a78e96b654f"
+    "cebb3681d5c63e3fc8cd183e5eb671ac78b18bb46863daace188b4fcbcf92b93",
+    "4be585ad02ba829fcbd505523ef1afa66e11755e95f1003801903a2785f761da",
+    "f0a70a660e8358b3d28d7cd65806894412c24a3af2b48d6c9267264cc77ffbf8",
+    "f054dce1d13f0b7bbc809c40c6252f6d999e571591242d4f7dfb32fa9ef224ee",
+    "04ee49657e51e151f8b61107e367bf1dd1e3874dc3066e1c49e1f26bf20b3444",
+    "b3438430f1282c1dd636262209b35714139102c8a48a0ee1db05d449a382b729",
+    "fb8ff1a529516c885554b0c42809b0f88af8f820dc8fc286b034ca666a253c3a",
+    "13f61243d178ee526082294c6c8b11678bb16051fdc4e40008b5930a859138e7"
   ]
 }

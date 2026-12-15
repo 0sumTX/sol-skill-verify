@@ -1,13 +1,13 @@
 {
   "spec": "sol-skill-verify:merkle:v1",
   "cluster": "mainnet-beta",
-  "generatedAt": "2026-12-14T16:05:07.266Z",
-  "merkleRoot": "8c90f3c915fda07366ae81c8faf039b79636bf94c6740080d0fd53cfc88d796e",
-  "skillCount": 263,
+  "generatedAt": "2026-12-15T12:41:29.731Z",
+  "merkleRoot": "7adfdc89320e6f706e04c5287b30b5cfd04cfd841516a7eef422bdccfa173276",
+  "skillCount": 255,
   "manifestUri": "https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot",
   "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
   "rootSolscanUrl": "https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
-  "snapshotSeq": "3",
+  "snapshotSeq": "4",
   "issuer": {
     "name": "sol-skill-verify",
     "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
@@ -631,16 +631,6 @@
       "version": "main@06b36b8b"
     },
     {
-      "repo": "phantom/phantom-connect-cursor-plugin",
-      "skill_path": "skills/phantom-wallet-mcp",
-      "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
-      "content_sha256": "c1f2e19da8266fd22cc67868702ebb47389cf4eb1957d04fac473c22f99890e3",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@4162aa88"
-    },
-    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/paysponge/fal",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -821,16 +811,6 @@
       "version": "main@add94e50"
     },
     {
-      "repo": "phantom/phantom-connect-cursor-plugin",
-      "skill_path": "skills/add-social-login",
-      "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
-      "content_sha256": "121df44c8476b3ebb11b5829ba27e3c3890ddf6111dcf57284a66427b3dece0a",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@4162aa88"
-    },
-    {
       "repo": "sendaifun/solana-new",
       "skill_path": "skills/idea/defillama-research",
       "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
@@ -839,16 +819,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@38a494a2"
-    },
-    {
-      "repo": "phantom/phantom-connect-cursor-plugin",
-      "skill_path": "skills/send-sol-transaction",
-      "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
-      "content_sha256": "86f6addf9f20bbc6b9aa4ac6979db561e089a950064a372e6417e3480cb2a44a",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@4162aa88"
     },
     {
       "repo": "sendaifun/skills",
@@ -1101,16 +1071,6 @@
       "version": "main@09fce2bd"
     },
     {
-      "repo": "phantom/phantom-connect-cursor-plugin",
-      "skill_path": "skills/setup-browser-app",
-      "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
-      "content_sha256": "0b905f2ac601f0a0e6d17bed570e3dd116b21986f677677f3e4d29a523f7cfff",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@4162aa88"
-    },
-    {
       "repo": "jup-ag/agent-skills",
       "skill_path": ".plugins/integrate-jupiter/codex/skills/jupiter-vrfd",
       "commit_sha": "a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f",
@@ -1159,16 +1119,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@a2211e3f"
-    },
-    {
-      "repo": "phantom/phantom-connect-cursor-plugin",
-      "skill_path": "skills/phantom-connect",
-      "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
-      "content_sha256": "9ec79d416ea5b925f8465cfaba6eeb029e3917aed9c1cf7c5104223acf6e591b",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@4162aa88"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -1401,16 +1351,6 @@
       "version": "main@2f0def0f"
     },
     {
-      "repo": "phantom/phantom-connect-cursor-plugin",
-      "skill_path": "skills/setup-react-app",
-      "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
-      "content_sha256": "efe966953daf764ec67b275dc1b4f98d2d9951965ff595eca942520b64aa69e1",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@4162aa88"
-    },
-    {
       "repo": "jup-ag/agent-skills",
       "skill_path": ".plugins/integrate-jupiter/claude/skills/jupiter-lend",
       "commit_sha": "a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f",
@@ -1429,26 +1369,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@9fcc4f52"
-    },
-    {
-      "repo": "0sumTX/sol-skill-verify",
-      "skill_path": "skills/sol-skill-verify",
-      "commit_sha": "e61330b522d263afe3cf6eb61d533670ddc26f4a",
-      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@e61330b5"
-    },
-    {
-      "repo": "solana-foundation/pay-skills",
-      "skill_path": "providers/paysponge/coingecko",
-      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
-      "content_sha256": "10bc69accfd66761fe467636cb8b035ac55c6a781511df514e89afd70ff16a89",
-      "service_url": "https://pro-api.coingecko.com/api/v3/x402/onchain",
-      "pay_to": "8XhngTRitTcUJMiaDJ6azw8GRSiFPpwhnmV3HYQLHUpL",
-      "risk_flags": 0,
-      "version": "main@2f0def0f"
     },
     {
       "repo": "helius-labs/core-ai",
@@ -1669,16 +1589,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@09fce2bd"
-    },
-    {
-      "repo": "phantom/phantom-connect-cursor-plugin",
-      "skill_path": ".claude/skills/phantom-connect",
-      "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
-      "content_sha256": "26a41fc6c78e310e39f82bebb4b5da21bf80d052dc129355ec55d6265d5bfac4",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@4162aa88"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -1941,16 +1851,6 @@
       "version": "main@9fcc4f52"
     },
     {
-      "repo": "phantom/phantom-connect-cursor-plugin",
-      "skill_path": "skills/setup-react-native-app",
-      "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
-      "content_sha256": "26aab685e44b08b1e681474050251062a0e6b0efdb6ffffeaaead352b9a96fa4",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@4162aa88"
-    },
-    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/blockrun/blockrun",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -2121,6 +2021,16 @@
       "version": "main@2f0def0f"
     },
     {
+      "repo": "solana-foundation/pay-skills",
+      "skill_path": "providers/paysponge/coingecko",
+      "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
+      "content_sha256": "10bc69accfd66761fe467636cb8b035ac55c6a781511df514e89afd70ff16a89",
+      "service_url": "https://pro-api.coingecko.com/api/v3/x402/onchain",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@2f0def0f"
+    },
+    {
       "repo": "sendaifun/skills",
       "skill_path": "skills/sanctum",
       "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
@@ -2159,6 +2069,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "0sumTX/sol-skill-verify",
+      "skill_path": "skills/sol-skill-verify",
+      "commit_sha": "c43b730dd83236c39a07c56c54ff3f22c9242695",
+      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@c43b730d"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -2259,6 +2179,16 @@
       "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
       "risk_flags": 0,
       "version": "main@2f0def0f"
+    },
+    {
+      "repo": "phantom/phantom-connect-cursor-plugin",
+      "skill_path": "skills/phantom-wallet-mcp",
+      "commit_sha": "b654d667a98d3489e7c4881e21cd69d865f96115",
+      "content_sha256": "39aaef84fbd9c20aeee4e98c2c0f647a489378d9f8904ed93474d816a0b22919",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@b654d667"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -2369,16 +2299,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@a2211e3f"
-    },
-    {
-      "repo": "phantom/phantom-connect-cursor-plugin",
-      "skill_path": "skills/sign-message",
-      "commit_sha": "4162aa88131f0a6b6f0c050b176736f0773d038c",
-      "content_sha256": "c2efd2f1c419f9349dc58647046496a0e719e7f767582c76d8028a99353d256b",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@4162aa88"
     },
     {
       "repo": "sendaifun/solana-new",

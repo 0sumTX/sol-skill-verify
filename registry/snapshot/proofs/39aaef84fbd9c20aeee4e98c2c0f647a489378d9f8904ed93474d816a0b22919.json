@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "7adfdc89320e6f706e04c5287b30b5cfd04cfd841516a7eef422bdccfa173276",
+  "leafHash": "dc928785aa966c1e03276d925cd4efc7fa8a6f0efababddcf37b7faa549e827b",
+  "leaf": {
+    "repo": "phantom/phantom-connect-cursor-plugin",
+    "skill_path": "skills/phantom-wallet-mcp",
+    "commit_sha": "b654d667a98d3489e7c4881e21cd69d865f96115",
+    "content_sha256": "39aaef84fbd9c20aeee4e98c2c0f647a489378d9f8904ed93474d816a0b22919",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@b654d667"
+  },
+  "proof": [
+    "e0226b3df35c43001b1f116cf5407cbcdd3ad00fb47e4f58ddf28faf23a34e64",
+    "d7b8361b4d0cd6276e6eaa3a6fed9f201e96d0bae80bdbcfb2b3e2065461fc08",
+    "05cf6d88c95011dd114a51dc45497303865f636f026d55bbbbe5e0d4aa083a74",
+    "061c6bc2eac6f8dc84a7f3be85385e927fbb17d3ab57dd051433fd2480c59b05",
+    "cbaee3af6184c92d6e8873d4ff76a97d2d8cbde096ec533e5614063b08a1062e",
+    "b3438430f1282c1dd636262209b35714139102c8a48a0ee1db05d449a382b729",
+    "fb8ff1a529516c885554b0c42809b0f88af8f820dc8fc286b034ca666a253c3a",
+    "13f61243d178ee526082294c6c8b11678bb16051fdc4e40008b5930a859138e7"
+  ]
+}
