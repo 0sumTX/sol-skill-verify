@@ -1,13 +1,13 @@
 {
   "spec": "sol-skill-verify:merkle:v1",
   "cluster": "mainnet-beta",
-  "generatedAt": "2026-12-15T12:41:29.731Z",
-  "merkleRoot": "7adfdc89320e6f706e04c5287b30b5cfd04cfd841516a7eef422bdccfa173276",
+  "generatedAt": "2026-12-16T17:57:57.326Z",
+  "merkleRoot": "b3419c12ac90be5881534f4864bd6b3f1597f6d4b5deec0082e6a3e996749bcb",
   "skillCount": 255,
   "manifestUri": "https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot",
   "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
   "rootSolscanUrl": "https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
-  "snapshotSeq": "4",
+  "snapshotSeq": "5",
   "issuer": {
     "name": "sol-skill-verify",
     "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
@@ -191,16 +191,6 @@
       "version": "main@9fcc4f52"
     },
     {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-dev-score",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "64c670252576933e50337e0b6e121937bea4ba0f5ddf2518440d83a6e43ed647",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
-    },
-    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/apify/web-data",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -259,6 +249,16 @@
       "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
       "risk_flags": 0,
       "version": "main@2f0def0f"
+    },
+    {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-kline-pattern",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "b5c5284fdd58aebf5139ea0cf7dc21d2dfc3e25d0f47b2be469aa2073d4f8e0a",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 2,
+      "version": "main@a7aa99cc"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -451,6 +451,16 @@
       "version": "main@9fcc4f52"
     },
     {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-wallet-review",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "113cb080dc5e270a60a2c6756ccf6bb88300d51b05733bf21c45674c52b1428f",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
       "repo": "sendaifun/skills",
       "skill_path": "skills/solana-kit-migration",
       "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
@@ -469,16 +479,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@2f0def0f"
-    },
-    {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-contract-dd",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "9de3b17e7ceb42f94b32f59f21038ae7624be928e3d75c1970da91d3ee3964af",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -531,16 +531,6 @@
       "version": "main@06b36b8b"
     },
     {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-heat-rank",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "194c45da21fd1686105134b695b5de0fc44a42cf815f676ce765e79e8c122eff",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
-    },
-    {
       "repo": "helius-labs/core-ai",
       "skill_path": "helius-cursor/skills/jupiter",
       "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
@@ -561,6 +551,16 @@
       "version": "main@2f0def0f"
     },
     {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-dev-score",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "64c670252576933e50337e0b6e121937bea4ba0f5ddf2518440d83a6e43ed647",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
       "repo": "alchemyplatform/skills",
       "skill_path": "skills/agentic-gateway",
       "commit_sha": "add94e5059c39edc9917bb5a4585cc1a1cefeed2",
@@ -579,16 +579,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@06b36b8b"
-    },
-    {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-wallet-style",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "2152217682bc4c0c81ac23be84bb765137f109ba66a5998322af8f9016d83ee1",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -821,6 +811,16 @@
       "version": "main@38a494a2"
     },
     {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-track",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "85e5c3376b9222179fe5ec5b7b1451732030f781ac0585c89b4b5cd6f7231e16",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
       "repo": "sendaifun/skills",
       "skill_path": "skills/lifi",
       "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
@@ -829,6 +829,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@06b36b8b"
+    },
+    {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-wallet-analysis",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "80c2eddae9a3716c2808c45a6cf5c773d737164a00e0714d3e1e527109fecfed",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -931,16 +941,6 @@
       "version": "main@06b36b8b"
     },
     {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-market",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "225d1a6c56fa693277bb53e6ebd571f4adc17ab8ca3bf250fb2e9b6568cfd71e",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
-    },
-    {
       "repo": "sendaifun/skills",
       "skill_path": "skills/jupiter",
       "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
@@ -1041,16 +1041,6 @@
       "version": "main@5e9958b7"
     },
     {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-track",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "0a884e668dfab31125ab596f236e4a702b051c26ef43340f30793d567d762f9c",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
-    },
-    {
       "repo": "sendaifun/skills",
       "skill_path": "skills/pinocchio-development",
       "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
@@ -1059,16 +1049,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@06b36b8b"
-    },
-    {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-wallet-analysis",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "80c2eddae9a3716c2808c45a6cf5c773d737164a00e0714d3e1e527109fecfed",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
     },
     {
       "repo": "jup-ag/agent-skills",
@@ -1241,16 +1221,6 @@
       "version": "main@add94e50"
     },
     {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-token-buy",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "90322af0eb725bc370b5ba61204dfbdfeb5efbf29fc9fa2e90a9e43f64e06709",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
-    },
-    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/paysponge/textbelt",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -1299,16 +1269,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@9fcc4f52"
-    },
-    {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-kline-pattern",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "b5c5284fdd58aebf5139ea0cf7dc21d2dfc3e25d0f47b2be469aa2073d4f8e0a",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 2,
-      "version": "main@09fce2bd"
     },
     {
       "repo": "jup-ag/agent-skills",
@@ -1361,6 +1321,16 @@
       "version": "main@a2211e3f"
     },
     {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-wallet-style",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "2152217682bc4c0c81ac23be84bb765137f109ba66a5998322af8f9016d83ee1",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
       "repo": "helius-labs/core-ai",
       "skill_path": "helius-plugin/skills/svm",
       "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
@@ -1369,6 +1339,26 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@9fcc4f52"
+    },
+    {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-contract-dd",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "9de3b17e7ceb42f94b32f59f21038ae7624be928e3d75c1970da91d3ee3964af",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-narrative",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "42e13526900d14d2ec448f3ddb78589b0bd5b911c87b54df0177803cf77ce38c",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
     },
     {
       "repo": "helius-labs/core-ai",
@@ -1381,16 +1371,6 @@
       "version": "main@9fcc4f52"
     },
     {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-swap",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "107aec18e9722f09cfc7d3fe1f9603fc77c92412aea8832dcacd13914b30587f",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
-    },
-    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/birdeye/data",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -1399,16 +1379,6 @@
       "pay_to": "3Wuj6VjJXuCmQZjGRhW56xbEk6TzCyMEUVRZgLBYNE2Z",
       "risk_flags": 0,
       "version": "main@2f0def0f"
-    },
-    {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-wallet-review",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "113cb080dc5e270a60a2c6756ccf6bb88300d51b05733bf21c45674c52b1428f",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -1491,16 +1461,6 @@
       "version": "main@9fcc4f52"
     },
     {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-portfolio",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "633a5329d44e12ea73e0349b4c337951c606e9b30e6b5fbba2a300b2932f66eb",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
-    },
-    {
       "repo": "jup-ag/agent-skills",
       "skill_path": ".plugins/integrate-jupiter/claude/skills/jupiter-swap-migration",
       "commit_sha": "a2211e3f6a7caa03310c7a9a8d816e723b0bdc5f",
@@ -1511,6 +1471,16 @@
       "version": "main@a2211e3f"
     },
     {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-token",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "d61078fa105165ec753ec9e203ad04fa1bb8e828132ce9d48470dace4b8dca28",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
       "repo": "sendaifun/skills",
       "skill_path": "skills/solana-agent-kit",
       "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
@@ -1519,6 +1489,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@06b36b8b"
+    },
+    {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-portfolio",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "7d1c707800dcccbef7e3b72d803777998c76a3efcb389bcd78bd13869d69310b",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -1571,6 +1551,16 @@
       "version": "main@06b36b8b"
     },
     {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-cooking",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "573325b41b133eceb1478d7c90a3a5e860e9e51b9d856e05d48af82ec48ace1f",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/alibaba/facebody",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -1579,16 +1569,6 @@
       "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
       "risk_flags": 0,
       "version": "main@2f0def0f"
-    },
-    {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-narrative",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "42e13526900d14d2ec448f3ddb78589b0bd5b911c87b54df0177803cf77ce38c",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -1771,6 +1751,16 @@
       "version": "main@06b36b8b"
     },
     {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-callout",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "33ab073e427038711590707d1be5c98969f0d0ba2fe9efb16eaa9eaa7f08338b",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/alibaba/modelstudio",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -1871,6 +1861,16 @@
       "version": "main@72246c1d"
     },
     {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-market",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "225d1a6c56fa693277bb53e6ebd571f4adc17ab8ca3bf250fb2e9b6568cfd71e",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/paysponge/tripadvisor",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -1922,13 +1922,13 @@
     },
     {
       "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-callout",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "33ab073e427038711590707d1be5c98969f0d0ba2fe9efb16eaa9eaa7f08338b",
+      "skill_path": "skills/gmgn-swap",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "107aec18e9722f09cfc7d3fe1f9603fc77c92412aea8832dcacd13914b30587f",
       "service_url": "",
       "pay_to": "",
       "risk_flags": 0,
-      "version": "main@09fce2bd"
+      "version": "main@a7aa99cc"
     },
     {
       "repo": "solanabr/auditor-skill",
@@ -1981,16 +1981,6 @@
       "version": "main@2f0def0f"
     },
     {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-callout-score",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "fe8d34b134b59a75a4a5f3999d8f1963d91833baa29dac9ba4b65c5bb3eb6dda",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
-    },
-    {
       "repo": "solana-mobile/solana-mobile-dev-skill",
       "skill_path": "skills/solana-mobile-wallet",
       "commit_sha": "5e9958b71a0dd54904eeafc429ac176bf574108d",
@@ -2041,6 +2031,16 @@
       "version": "main@06b36b8b"
     },
     {
+      "repo": "0sumTX/sol-skill-verify",
+      "skill_path": "skills/sol-skill-verify",
+      "commit_sha": "8cdf0efd55a3d3a6e36f8f1ae6cf4c7eb86852dc",
+      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@8cdf0efd"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/google/translate",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -2069,16 +2069,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@9fcc4f52"
-    },
-    {
-      "repo": "0sumTX/sol-skill-verify",
-      "skill_path": "skills/sol-skill-verify",
-      "commit_sha": "c43b730dd83236c39a07c56c54ff3f22c9242695",
-      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@c43b730d"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -2191,6 +2181,26 @@
       "version": "main@b654d667"
     },
     {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-callout-score",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "fe8d34b134b59a75a4a5f3999d8f1963d91833baa29dac9ba4b65c5bb3eb6dda",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-heat-rank",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "194c45da21fd1686105134b695b5de0fc44a42cf815f676ce765e79e8c122eff",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/alibaba/imageseg",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -2219,16 +2229,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@9175a19d"
-    },
-    {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-token",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "d61078fa105165ec753ec9e203ad04fa1bb8e828132ce9d48470dace4b8dca28",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
     },
     {
       "repo": "helius-labs/core-ai",
@@ -2501,6 +2501,16 @@
       "version": "main@06b36b8b"
     },
     {
+      "repo": "GMGNAI/gmgn-skills",
+      "skill_path": "skills/gmgn-token-buy",
+      "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
+      "content_sha256": "90322af0eb725bc370b5ba61204dfbdfeb5efbf29fc9fa2e90a9e43f64e06709",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@a7aa99cc"
+    },
+    {
       "repo": "solana-mobile/solana-mobile-dev-skill",
       "skill_path": "skills/solana-mobile-publishing",
       "commit_sha": "5e9958b71a0dd54904eeafc429ac176bf574108d",
@@ -2529,16 +2539,6 @@
       "pay_to": "BcdwLA62UPEAvRn7AWauMUXKtYMXxdLzTPaSQg5tNaFc,Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
       "risk_flags": 0,
       "version": "main@2f0def0f"
-    },
-    {
-      "repo": "GMGNAI/gmgn-skills",
-      "skill_path": "skills/gmgn-cooking",
-      "commit_sha": "09fce2bdf267803688c398db9b19084b0f1c8e0f",
-      "content_sha256": "573325b41b133eceb1478d7c90a3a5e860e9e51b9d856e05d48af82ec48ace1f",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@09fce2bd"
     },
     {
       "repo": "sendaifun/solana-new",
