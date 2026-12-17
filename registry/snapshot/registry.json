@@ -1,13 +1,13 @@
 {
   "spec": "sol-skill-verify:merkle:v1",
   "cluster": "mainnet-beta",
-  "generatedAt": "2026-12-17T00:03:24.193Z",
-  "merkleRoot": "fe107bdb610257c5f25ed1422834e538730fe0e2cad5870af7d71da0c9a88fb4",
+  "generatedAt": "2026-12-17T05:49:03.847Z",
+  "merkleRoot": "84b414b38cb75ad750d584ea96390314e2009b9db4a76b14b16848ff134ab4be",
   "skillCount": 255,
   "manifestUri": "https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot",
   "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
   "rootSolscanUrl": "https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
-  "snapshotSeq": "6",
+  "snapshotSeq": "7",
   "issuer": {
     "name": "sol-skill-verify",
     "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
@@ -1121,16 +1121,6 @@
       "version": "main@2f0def0f"
     },
     {
-      "repo": "0sumTX/sol-skill-verify",
-      "skill_path": "skills/sol-skill-verify",
-      "commit_sha": "17e785ae19a783c6f1c320c1551ea4cb1bc1c5f0",
-      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@17e785ae"
-    },
-    {
       "repo": "sendaifun/skills",
       "skill_path": "skills/meteora",
       "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
@@ -2109,6 +2099,16 @@
       "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
       "risk_flags": 0,
       "version": "main@2f0def0f"
+    },
+    {
+      "repo": "0sumTX/sol-skill-verify",
+      "skill_path": "skills/sol-skill-verify",
+      "commit_sha": "34501320dbb426f1e2bb4c75faf4a48b6ac5249d",
+      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@34501320"
     },
     {
       "repo": "sendaifun/solana-new",
