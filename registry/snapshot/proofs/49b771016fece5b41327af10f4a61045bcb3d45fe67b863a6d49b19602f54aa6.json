@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "b52ae69534056d93351c3eed2002f1e7f221e65913827a065041ea5141461430",
+  "leafHash": "ac1dfacf06b22e83b38f0b18cfb66762f01c2d709a094bbc07be368d0e2ad191",
+  "leaf": {
+    "repo": "jup-ag/agent-skills",
+    "skill_path": ".plugins/integrate-jupiter/codex/skills/jupiter-vrfd",
+    "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+    "content_sha256": "49b771016fece5b41327af10f4a61045bcb3d45fe67b863a6d49b19602f54aa6",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@f949a43e"
+  },
+  "proof": [
+    "ac79233e535745850acd0684f68b189c8b423eabf0ab1470f6e8b62318a32048",
+    "1fb77a38bc20f2a9bd52a57bef206414846667fecb2be093e4d0ab8a3c302ecf",
+    "f9b4992ce0259d8149f709c47175a211638253dd6f21b0f81ea2dba5d158c137",
+    "8890d9c2c62cda78b9b5dca9dad2884c6669612477900a3db2ef3e4552211dd3",
+    "c66d95c8460eac7f088e7d2aed740f90cfe601d2b315ed51606d271e594b4ca2",
+    "c7332433f54ec0f0bb73811c16556cb1a4e0afa0d84e9bd4eced5a982bc7b5e0",
+    "f218ceefe3ece1b7faf2dfd4b025852b5ee79bf89429c41b8500d08e0f045bdb",
+    "79b5f00cad4d398716f4ec0c03e5faee6a37c5d38b0e7eddb8c2ea1be11a6044"
+  ]
+}

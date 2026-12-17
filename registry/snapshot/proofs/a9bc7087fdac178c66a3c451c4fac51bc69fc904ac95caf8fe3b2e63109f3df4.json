@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "b52ae69534056d93351c3eed2002f1e7f221e65913827a065041ea5141461430",
+  "leafHash": "9478b2a1c05bdb91d7c13d81814dbe1f4ceda559dae4bc8b3fcf09c6c9225a8e",
+  "leaf": {
+    "repo": "jup-ag/agent-skills",
+    "skill_path": "skills/jupiter-swap-migration",
+    "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+    "content_sha256": "a9bc7087fdac178c66a3c451c4fac51bc69fc904ac95caf8fe3b2e63109f3df4",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@f949a43e"
+  },
+  "proof": [
+    "9574ddd14ccf6286bd4fe1732ca95775c01bdaeed690c923298d32eb44746bea",
+    "125840adb9ac0f79dc6615c985cb824c907c9800a002e676a6b2251a83556b67",
+    "d47dd6a2ac495c406195633a488f42159a84182d9cb24ad62308760b2ac368f5",
+    "eaac0dcfff9740a287f8649bfd0cd221d0f1b8666cc13d0be28451d75d7e53ab",
+    "52833377f2ec3ed89e72238dc0fda661f7f5f54ef45f8ae4afbcf05971fe0c23",
+    "7cc33e6a547525ede22489e2b9ae0bcaae93c6af40c5ae0b1e1f6ce783daa4a5",
+    "f218ceefe3ece1b7faf2dfd4b025852b5ee79bf89429c41b8500d08e0f045bdb",
+    "79b5f00cad4d398716f4ec0c03e5faee6a37c5d38b0e7eddb8c2ea1be11a6044"
+  ]
+}

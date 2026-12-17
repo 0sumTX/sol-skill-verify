@@ -1,13 +1,13 @@
 {
   "spec": "sol-skill-verify:merkle:v1",
   "cluster": "mainnet-beta",
-  "generatedAt": "2026-12-17T12:58:53.726Z",
-  "merkleRoot": "e7d900c3cc815a6c6b4ec241bc95dce801c4c209b81ca56bfe52fbadc0080aae",
+  "generatedAt": "2026-12-17T18:26:37.791Z",
+  "merkleRoot": "b52ae69534056d93351c3eed2002f1e7f221e65913827a065041ea5141461430",
   "skillCount": 255,
   "manifestUri": "https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot",
   "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
   "rootSolscanUrl": "https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
-  "snapshotSeq": "8",
+  "snapshotSeq": "9",
   "issuer": {
     "name": "sol-skill-verify",
     "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
@@ -189,16 +189,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@9fcc4f52"
-    },
-    {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": ".plugins/integrate-jupiter/codex/skills/jupiter-lend",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "1a894966062556b801b99843fd883baef227767303eb0c5b19a4cce590fdfff6",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -401,16 +391,6 @@
       "version": "main@06b36b8b"
     },
     {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": "skills/jupiter-vrfd",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "d7b6fea381fdf4938ce716ce4b72f9e7783a8362a954e440ea36036a8895e0d3",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
-    },
-    {
       "repo": "sendaifun/solana-new",
       "skill_path": "skills/idea/competitive-landscape",
       "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
@@ -459,16 +439,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@2f0def0f"
-    },
-    {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": ".plugins/integrate-jupiter/codex/skills/jupiter-vrfd",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "d7b6fea381fdf4938ce716ce4b72f9e7783a8362a954e440ea36036a8895e0d3",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
     },
     {
       "repo": "helius-labs/core-ai",
@@ -571,6 +541,16 @@
       "version": "main@9fcc4f52"
     },
     {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": "skills/integrating-jupiter",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "f33e3209704d46295636ad944a0d7acf7a837c1cab2e02bd89aae03f2a6bfe0a",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/google/language",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -611,6 +591,16 @@
       "version": "main@06b36b8b"
     },
     {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": "skills/jupiter-vrfd",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "49b771016fece5b41327af10f4a61045bcb3d45fe67b863a6d49b19602f54aa6",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
+    },
+    {
       "repo": "sendaifun/solana-new",
       "skill_path": "skills/build/build-with-claude",
       "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
@@ -631,16 +621,6 @@
       "version": "main@06b36b8b"
     },
     {
-      "repo": "0sumTX/sol-skill-verify",
-      "skill_path": "skills/sol-skill-verify",
-      "commit_sha": "94d5412bec1c1b58d9aa543bf7a00bcfaad5f639",
-      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@94d5412b"
-    },
-    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/exa/search",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -659,6 +639,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@06b36b8b"
+    },
+    {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": ".plugins/integrate-jupiter/codex/skills/jupiter-swap-migration",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "a9bc7087fdac178c66a3c451c4fac51bc69fc904ac95caf8fe3b2e63109f3df4",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -761,6 +751,16 @@
       "version": "main@2f0def0f"
     },
     {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": ".plugins/integrate-jupiter/claude/skills/jupiter-vrfd",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "49b771016fece5b41327af10f4a61045bcb3d45fe67b863a6d49b19602f54aa6",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/paysponge/wolframalpha",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -801,16 +801,6 @@
       "version": "main@06b36b8b"
     },
     {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": ".plugins/integrate-jupiter/claude/skills/integrating-jupiter",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "f63ba296a09fbf81829153be3ca4aaa1b05c13e8fb69a66a3dc93a2cf33f4a74",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
-    },
-    {
       "repo": "alchemyplatform/skills",
       "skill_path": "skills/alchemy-cli",
       "commit_sha": "add94e5059c39edc9917bb5a4585cc1a1cefeed2",
@@ -841,16 +831,6 @@
       "version": "main@2f0def0f"
     },
     {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": "skills/jupiter-lend",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "1a894966062556b801b99843fd883baef227767303eb0c5b19a4cce590fdfff6",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
-    },
-    {
       "repo": "alchemyplatform/skills",
       "skill_path": "skills/ecosystem/allium",
       "commit_sha": "add94e5059c39edc9917bb5a4585cc1a1cefeed2",
@@ -879,6 +859,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@a7aa99cc"
+    },
+    {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": ".plugins/integrate-jupiter/claude/skills/jupiter-swap-migration",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "a9bc7087fdac178c66a3c451c4fac51bc69fc904ac95caf8fe3b2e63109f3df4",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
     },
     {
       "repo": "sendaifun/skills",
@@ -1101,16 +1091,6 @@
       "version": "main@5e9958b7"
     },
     {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": "skills/integrating-jupiter",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "f63ba296a09fbf81829153be3ca4aaa1b05c13e8fb69a66a3dc93a2cf33f4a74",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
-    },
-    {
       "repo": "sendaifun/skills",
       "skill_path": "skills/pinocchio-development",
       "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
@@ -1149,6 +1129,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@06b36b8b"
+    },
+    {
+      "repo": "0sumTX/sol-skill-verify",
+      "skill_path": "skills/sol-skill-verify",
+      "commit_sha": "d2938ffc8aa4622dfa9d2c3a279b45b932f67452",
+      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@d2938ffc"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -1361,16 +1351,6 @@
       "version": "main@a7aa99cc"
     },
     {
-      "repo": "metaplex-foundation/skill",
-      "skill_path": "skills/metaplex",
-      "commit_sha": "b7a250a126347439b238c4ffa668c21e74ea517e",
-      "content_sha256": "8de9cf772af16271856a6a95a1e93ecd70202b4a829b156e5d5c4bc0818ec8f2",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@b7a250a1"
-    },
-    {
       "repo": "GMGNAI/gmgn-skills",
       "skill_path": "skills/gmgn-narrative",
       "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
@@ -1381,6 +1361,16 @@
       "version": "main@a7aa99cc"
     },
     {
+      "repo": "metaplex-foundation/skill",
+      "skill_path": "skills/metaplex",
+      "commit_sha": "78903ce8717c7ecf973a31ebab7023610c5c5082",
+      "content_sha256": "ca9e1b4c20002d827126cfa6c97b7a6c4e7620a6f96ca38a20e545beaf58883f",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@78903ce8"
+    },
+    {
       "repo": "helius-labs/core-ai",
       "skill_path": ".agents/skills/svm",
       "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
@@ -1389,16 +1379,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@9fcc4f52"
-    },
-    {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": ".plugins/integrate-jupiter/claude/skills/jupiter-lend",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "1a894966062556b801b99843fd883baef227767303eb0c5b19a4cce590fdfff6",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -1459,6 +1439,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@38a494a2"
+    },
+    {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": "skills/jupiter-swap-migration",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "a9bc7087fdac178c66a3c451c4fac51bc69fc904ac95caf8fe3b2e63109f3df4",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -1611,16 +1601,6 @@
       "version": "main@2f0def0f"
     },
     {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": ".plugins/integrate-jupiter/codex/skills/jupiter-swap-migration",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "fd92551123d4801f99ab82b2d90b15b8424d7fb4483a47054e981a7ec17a56ac",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
-    },
-    {
       "repo": "helius-labs/core-ai",
       "skill_path": "helius-skills/helius-jupiter",
       "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
@@ -1701,6 +1681,16 @@
       "version": "main@06b36b8b"
     },
     {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": ".plugins/integrate-jupiter/codex/skills/jupiter-lend",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "fcb834c61dcb8e54f7ccdd1f4600715f8932976b64e5cd045760588f9449834d",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
+    },
+    {
       "repo": "helius-labs/core-ai",
       "skill_path": ".agents/skills/helius-jupiter",
       "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
@@ -1729,6 +1719,16 @@
       "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
       "risk_flags": 0,
       "version": "main@2f0def0f"
+    },
+    {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": ".plugins/integrate-jupiter/codex/skills/integrating-jupiter",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "f33e3209704d46295636ad944a0d7acf7a837c1cab2e02bd89aae03f2a6bfe0a",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
     },
     {
       "repo": "helius-labs/core-ai",
@@ -1781,6 +1781,16 @@
       "version": "main@a7aa99cc"
     },
     {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": ".plugins/integrate-jupiter/codex/skills/jupiter-vrfd",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "49b771016fece5b41327af10f4a61045bcb3d45fe67b863a6d49b19602f54aa6",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/alibaba/modelstudio",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -1791,6 +1801,16 @@
       "version": "main@2f0def0f"
     },
     {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": "skills/jupiter-lend",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "fcb834c61dcb8e54f7ccdd1f4600715f8932976b64e5cd045760588f9449834d",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
+    },
+    {
       "repo": "sendaifun/skills",
       "skill_path": "skills/metaplex",
       "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
@@ -1799,16 +1819,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@06b36b8b"
-    },
-    {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": "skills/jupiter-swap-migration",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "fd92551123d4801f99ab82b2d90b15b8424d7fb4483a47054e981a7ec17a56ac",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -1961,16 +1971,6 @@
       "version": "main@a7aa99cc"
     },
     {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": ".plugins/integrate-jupiter/claude/skills/jupiter-swap-migration",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "fd92551123d4801f99ab82b2d90b15b8424d7fb4483a47054e981a7ec17a56ac",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
-    },
-    {
       "repo": "solanabr/auditor-skill",
       "skill_path": "skills/dnr-analyze",
       "commit_sha": "15dd243ad1165cb7a8298cc9cb97f3392672b419",
@@ -2091,6 +2091,16 @@
       "version": "main@9fcc4f52"
     },
     {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": ".plugins/integrate-jupiter/claude/skills/jupiter-lend",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "fcb834c61dcb8e54f7ccdd1f4600715f8932976b64e5cd045760588f9449834d",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/agentmail/email",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -2159,16 +2169,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@06b36b8b"
-    },
-    {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": ".plugins/integrate-jupiter/claude/skills/jupiter-vrfd",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "d7b6fea381fdf4938ce716ce4b72f9e7783a8362a954e440ea36036a8895e0d3",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -2309,16 +2309,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@9fcc4f52"
-    },
-    {
-      "repo": "jup-ag/agent-skills",
-      "skill_path": ".plugins/integrate-jupiter/codex/skills/integrating-jupiter",
-      "commit_sha": "ee2dd5c172e9ed7224559a345aa79f53e9dbdbec",
-      "content_sha256": "f63ba296a09fbf81829153be3ca4aaa1b05c13e8fb69a66a3dc93a2cf33f4a74",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@ee2dd5c1"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -2499,6 +2489,16 @@
       "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
       "risk_flags": 0,
       "version": "main@2f0def0f"
+    },
+    {
+      "repo": "jup-ag/agent-skills",
+      "skill_path": ".plugins/integrate-jupiter/claude/skills/integrating-jupiter",
+      "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
+      "content_sha256": "f33e3209704d46295636ad944a0d7acf7a837c1cab2e02bd89aae03f2a6bfe0a",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@f949a43e"
     },
     {
       "repo": "sendaifun/skills",
