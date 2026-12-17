@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "b3419c12ac90be5881534f4864bd6b3f1597f6d4b5deec0082e6a3e996749bcb",
+  "root": "fe107bdb610257c5f25ed1422834e538730fe0e2cad5870af7d71da0c9a88fb4",
   "leafHash": "1d64bdcd0d4f4a1dea5934cdc55ff115b0a63ea775af6a0d343b31a31d4c74ea",
   "leaf": {
     "repo": "DFlowProtocol/dflow_phantom-connect-skill",
@@ -19,7 +19,7 @@
     "884c3aa4036a0e9f7081e064dbab3064b671c72d63a961641e36b544cab1e739",
     "d00f7b3d229d1b8ef994e07826344e8c8c34a25eece4bad48c33b92c897fa036",
     "6c685a1bc0b1eba2766aea402fabb10a4dcfc7867091cfabe6c7a1b8c2bb7970",
-    "63e61c67de7b65483989cf25876b63df97ad7e033c547936cddc715ae7c7242d",
-    "f05cc287a33b02d72fd39c540987f783bb2e9864797553478d6d297396e7e535"
+    "aaa53f9bb2a5d9b5b6cbb9b6ae97d8ad50bb029aada5ea68ae38140184d7020f",
+    "fa7c88b4e9e06f0262a0d760179af025a0959c291be6bd3c8b556086102c6e43"
   ]
 }

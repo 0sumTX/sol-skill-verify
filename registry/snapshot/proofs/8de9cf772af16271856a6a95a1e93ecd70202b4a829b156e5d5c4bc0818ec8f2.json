@@ -1,0 +1,25 @@
+{
+  "spec": "sol-skill-verify:leaf:v1",
+  "root": "fe107bdb610257c5f25ed1422834e538730fe0e2cad5870af7d71da0c9a88fb4",
+  "leafHash": "88e51958fc7489d6442fbe65dcc4ff2363a17c36a40bfc9e0e24468253151596",
+  "leaf": {
+    "repo": "metaplex-foundation/skill",
+    "skill_path": "skills/metaplex",
+    "commit_sha": "b7a250a126347439b238c4ffa668c21e74ea517e",
+    "content_sha256": "8de9cf772af16271856a6a95a1e93ecd70202b4a829b156e5d5c4bc0818ec8f2",
+    "service_url": "",
+    "pay_to": "",
+    "risk_flags": 0,
+    "version": "main@b7a250a1"
+  },
+  "proof": [
+    "8ab9c1da702f90fc9d0e8fcf7adc133c7f4204a48e21ed533ecffd35434b799d",
+    "66e07972a24d9cb3699b8ab538e1acefacc3202a0c96031c1fdaa9c4ed4d8d5a",
+    "a8ca1def55312a18ac78e511cf1122c221fc150b6eebfe913b02eea52afd15cd",
+    "d7db11463f9612d5ae01515e2aa7761d23dc3ff3593b9578eabaacc47442acb8",
+    "4086b0bb99ab521cef613356ce10165e278a38a2d37e311dc736652442e7ad06",
+    "ed977c6404078ee64f3beea6b843a49c64791a14e50490455e63bb625260cf89",
+    "155c43b2c3a776c364ccbdc58672e707a3a5142600c9cdfb669d56950f728002",
+    "632e82ff3f8f8137e63d3d59a3b892ecb945f076d0635bfe78d120b7cc4ba26b"
+  ]
+}
