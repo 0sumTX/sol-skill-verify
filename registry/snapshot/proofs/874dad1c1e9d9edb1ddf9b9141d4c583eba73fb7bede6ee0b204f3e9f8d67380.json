@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "9b727afda68cdc1d5ce4ecf92d8aace0d6aed10ab78826b172a990bce91a39b8",
+  "root": "2ce00634f921cc4ee74311a7fadf7a94bb47f023f8deeb49b5fc2e73e568b60d",
   "leafHash": "2c0c6a91658168d8e491379547513458e87d01916a531b8c9f3a1921ff0149a5",
   "leaf": {
     "repo": "solana-foundation/pay-skills",
@@ -19,7 +19,7 @@
     "c829f36e7466dbb65ef169df5dda37c2def76131410c56abd0189e95258b8a76",
     "52d326485ab15932cefebbcc98286d96c3927abe404747bf2a2a3035e9b36479",
     "6c685a1bc0b1eba2766aea402fabb10a4dcfc7867091cfabe6c7a1b8c2bb7970",
-    "474ae33669b5245ccf4bf26c9ba899ae64220189b8084ebb5259f18bdd1733c3",
+    "7cdbee8d5a2cae560b0d3375b259580c1ff84e89e08b77888f15f28c89a1ea1c",
     "5db6877060543c5ddd0f4123c387f3566e622be0dc16f4526e3ceae23b2e76e1"
   ]
 }
