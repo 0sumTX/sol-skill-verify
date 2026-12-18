@@ -1,13 +1,13 @@
 {
   "spec": "sol-skill-verify:merkle:v1",
   "cluster": "mainnet-beta",
-  "generatedAt": "2026-12-18T02:19:02.282Z",
-  "merkleRoot": "2ce00634f921cc4ee74311a7fadf7a94bb47f023f8deeb49b5fc2e73e568b60d",
+  "generatedAt": "2026-12-18T09:31:52.280Z",
+  "merkleRoot": "299318bf6bec16c65c86ecd157698a56c3ac2ad34f7715f580ad5e52259a3f01",
   "skillCount": 255,
   "manifestUri": "https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot",
   "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
   "rootSolscanUrl": "https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
-  "snapshotSeq": "11",
+  "snapshotSeq": "12",
   "issuer": {
     "name": "sol-skill-verify",
     "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
@@ -40,26 +40,6 @@
     }
   ],
   "skills": [
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-skills/helius-okx",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "8a181c718bede10b08be3927eb708a69fc6af70cce67c8bd1b5026077a9884ec",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-skills/helius-dflow",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "d9086dc8f799977ba4cfb395f3a0ecdfed022ad39975a79f225e116c263ed9ca",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
     {
       "repo": "sendaifun/skills",
       "skill_path": "skills/wallet-analysis",
@@ -181,16 +161,6 @@
       "version": "main@38a494a2"
     },
     {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-plugin/skills/build",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "cea8275b0581dd38cb1da5d614f932f5e1cd2329c11a1577a7be6f60d40e2fc1",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/apify/web-data",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -261,6 +231,16 @@
       "version": "main@a7aa99cc"
     },
     {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-cursor/skills/dflow",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "e24aa70b079da66e0d1bf8764b21f2da14d8a11384bab46c7ff8dd1cbcd04ad3",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/clustly/tipping",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -269,6 +249,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/helius-phantom",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "ac064093083d0c47bd5938c7c9710fa08c02c8a50707cbbe8626a1c5d2e264d9",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
     },
     {
       "repo": "sendaifun/skills",
@@ -401,6 +391,16 @@
       "version": "main@38a494a2"
     },
     {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-plugin/skills/okx",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "9476d6878ed2f97fc8a70144515c88133b6f275e2301042e0fed20a80f661d95",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/google/factchecktools",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -442,13 +442,23 @@
     },
     {
       "repo": "helius-labs/core-ai",
-      "skill_path": "helius-skills/helius",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "0c982513136cc0802d15b98b9ce0358c353be9be7c0d884ca413a87559095b4a",
+      "skill_path": ".agents/skills/svm",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "ea2fc058832db30db1a9d92858af4fb813d836f1faa72d897c521b9f586c019f",
       "service_url": "",
       "pay_to": "",
       "risk_flags": 0,
-      "version": "main@9fcc4f52"
+      "version": "main@9df80a09"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/svm",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "72de8f11f24e9072cf5916fb5c231b678ddf110a053830035304e76678532476",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
     },
     {
       "repo": "GMGNAI/gmgn-skills",
@@ -479,6 +489,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": ".agents/skills/helius",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "616b516b8635e64239f13ce2f04efdf8ba328c8161c85f52ce3a746304f20ee1",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -529,16 +549,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@06b36b8b"
-    },
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-cursor/skills/jupiter",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "8d8dcfb851b49c4d98b72065cfe3a805d48e459abfa304b3612eb074aacaf8fb",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
     },
     {
       "repo": "jup-ag/agent-skills",
@@ -681,14 +691,14 @@
       "version": "main@38a494a2"
     },
     {
-      "repo": "0sumTX/sol-skill-verify",
-      "skill_path": "skills/sol-skill-verify",
-      "commit_sha": "845d3da23557276f6816fa6fb598ddeb84a5f059",
-      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-plugin/skills/build",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "58f8dd382f993266a5c2a0d4a7c3879410f6f0aa74fb3e3292f76c28942efdf4",
       "service_url": "",
       "pay_to": "",
       "risk_flags": 0,
-      "version": "main@845d3da2"
+      "version": "main@9df80a09"
     },
     {
       "repo": "sendaifun/skills",
@@ -759,6 +769,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@2f0def0f"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/helius-dflow",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "d9086dc8f799977ba4cfb395f3a0ecdfed022ad39975a79f225e116c263ed9ca",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
     },
     {
       "repo": "jup-ag/agent-skills",
@@ -861,6 +881,16 @@
       "version": "main@38a494a2"
     },
     {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/helius-jupiter",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "27029b9f247d9806016e1f444618e8e1bbe1680ec95ec2b2a832a9f4821bf82c",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
+    },
+    {
       "repo": "GMGNAI/gmgn-skills",
       "skill_path": "skills/gmgn-track",
       "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
@@ -909,6 +939,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@38a494a2"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": ".agents/skills/helius-phantom",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "0d4f19492c77ade2102fc37304ca1dad794d457013f345d3667d72f49bcfa5e2",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -1221,16 +1261,6 @@
       "version": "main@38a494a2"
     },
     {
-      "repo": "helius-labs/core-ai",
-      "skill_path": ".agents/skills/helius-dflow",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "5c63b9302d369932c448edd16ec00d7a7459779c27d257e715f444bc28eb587f",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
       "repo": "alchemyplatform/skills",
       "skill_path": "plugins/alchemy/skills/alchemy-cli",
       "commit_sha": "add94e5059c39edc9917bb5a4585cc1a1cefeed2",
@@ -1281,26 +1311,6 @@
       "version": "main@762b3b28"
     },
     {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-plugin/skills/okx",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "9476d6878ed2f97fc8a70144515c88133b6f275e2301042e0fed20a80f661d95",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-cursor/skills/svm",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "891774d66b6bcf4294a9b89ccce84ba39c2edd5e533e121141ddf6805970166f",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
       "repo": "Lightprotocol/skills",
       "skill_path": "skills/compressed-token",
       "commit_sha": "0f52958edd1872d43c9d94fd58f558abb250789a",
@@ -1321,6 +1331,16 @@
       "version": "main@2f0def0f"
     },
     {
+      "repo": "helius-labs/core-ai",
+      "skill_path": ".agents/skills/helius-dflow",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "5c63b9302d369932c448edd16ec00d7a7459779c27d257e715f444bc28eb587f",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
+    },
+    {
       "repo": "GMGNAI/gmgn-skills",
       "skill_path": "skills/gmgn-wallet-style",
       "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
@@ -1329,16 +1349,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@a7aa99cc"
-    },
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-plugin/skills/svm",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "02acdebe60a1aca47c653c8ad00dda94b60c1bd62d0a8480f122987529ffdbb0",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
     },
     {
       "repo": "GMGNAI/gmgn-skills",
@@ -1369,16 +1379,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@78903ce8"
-    },
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": ".agents/skills/svm",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "ea2fc058832db30db1a9d92858af4fb813d836f1faa72d897c521b9f586c019f",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -1461,16 +1461,6 @@
       "version": "main@38a494a2"
     },
     {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-plugin/skills/jupiter",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "4a5b4f9a3f3f64b41a96c0968307d1db21a3168b57c16d07fa34c638feb9e40c",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
       "repo": "GMGNAI/gmgn-skills",
       "skill_path": "skills/gmgn-token",
       "commit_sha": "a7aa99cc826962d833114aaa4a109772a9f070e6",
@@ -1509,16 +1499,6 @@
       "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
       "risk_flags": 0,
       "version": "main@2f0def0f"
-    },
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-cursor/skills/okx",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "d39314e109fdeda94ee0829a3d8abaa9292471f4d73f3f0a579f480137d18419",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
     },
     {
       "repo": "DFlowProtocol/dflow_phantom-connect-skill",
@@ -1591,6 +1571,36 @@
       "version": "main@0f52958e"
     },
     {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-plugin/skills/phantom",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "43e4028e009b7e2344ff99b8b3b3e6c1cbc78a2aa3759aa7ddd1a92c8f69ca59",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-cursor/skills/okx",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "d39314e109fdeda94ee0829a3d8abaa9292471f4d73f3f0a579f480137d18419",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-plugin/skills/svm",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "02acdebe60a1aca47c653c8ad00dda94b60c1bd62d0a8480f122987529ffdbb0",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/dynamic/checkout",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -1599,26 +1609,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@2f0def0f"
-    },
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-skills/helius-jupiter",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "27029b9f247d9806016e1f444618e8e1bbe1680ec95ec2b2a832a9f4821bf82c",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-cursor/skills/dflow",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "e24aa70b079da66e0d1bf8764b21f2da14d8a11384bab46c7ff8dd1cbcd04ad3",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
     },
     {
       "repo": "sendaifun/skills",
@@ -1691,16 +1681,6 @@
       "version": "main@f949a43e"
     },
     {
-      "repo": "helius-labs/core-ai",
-      "skill_path": ".agents/skills/helius-jupiter",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "2c2b82ef85bd9820bc8b40377aad447e617b2dae146b8c0d26a1a7d63372808b",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
       "repo": "sendaifun/solana-new",
       "skill_path": "skills/launch/create-pitch-deck",
       "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
@@ -1721,6 +1701,16 @@
       "version": "main@2f0def0f"
     },
     {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-cursor/skills/jupiter",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "8d8dcfb851b49c4d98b72065cfe3a805d48e459abfa304b3612eb074aacaf8fb",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
+    },
+    {
       "repo": "jup-ag/agent-skills",
       "skill_path": ".plugins/integrate-jupiter/codex/skills/integrating-jupiter",
       "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
@@ -1729,16 +1719,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@f949a43e"
-    },
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-plugin/skills/phantom",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "5285301b1c08c8dd19d32b32605d377b19068dd46ad499a1c289c91c5eb3ef82",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -1842,13 +1822,13 @@
     },
     {
       "repo": "helius-labs/core-ai",
-      "skill_path": "helius-skills/helius-phantom",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "03cebba0ce2c927116eac5ac20ca30894064d9ad884637577a97e576be59f43c",
+      "skill_path": "helius-plugin/skills/jupiter",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "4a5b4f9a3f3f64b41a96c0968307d1db21a3168b57c16d07fa34c638feb9e40c",
       "service_url": "",
       "pay_to": "",
       "risk_flags": 0,
-      "version": "main@9fcc4f52"
+      "version": "main@9df80a09"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -1871,16 +1851,6 @@
       "version": "main@0f52958e"
     },
     {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-cursor/skills/build",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "33ea542ed0ba809c30c5da258dfdec2d12cc420f9ffa6e17347171a27f80b79e",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/blockrun/blockrun",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -1899,6 +1869,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@72246c1d"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": ".agents/skills/helius-jupiter",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "2c2b82ef85bd9820bc8b40377aad447e617b2dae146b8c0d26a1a7d63372808b",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
     },
     {
       "repo": "GMGNAI/gmgn-skills",
@@ -2031,6 +2011,16 @@
       "version": "main@5e9958b7"
     },
     {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/helius",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "d688296261427342b77c904d2d15e2ab08bd5be6ad14b2a0fe11fa134873d7b7",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/google/bigquery",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -2079,16 +2069,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@0f52958e"
-    },
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-skills/svm",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "72de8f11f24e9072cf5916fb5c231b678ddf110a053830035304e76678532476",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
     },
     {
       "repo": "jup-ag/agent-skills",
@@ -2262,13 +2242,23 @@
     },
     {
       "repo": "helius-labs/core-ai",
-      "skill_path": ".agents/skills/helius-phantom",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "e1a7c1ade67e3b158eefefc9c8c00ad23acd23d8a8bd5f851b5e4af2b305a43d",
+      "skill_path": "helius-cursor/skills/build",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "164fbd7e8438f3215461e83b76dfc207b448892cb25d9c4149780be51960eeb4",
       "service_url": "",
       "pay_to": "",
       "risk_flags": 0,
-      "version": "main@9fcc4f52"
+      "version": "main@9df80a09"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-cursor/skills/svm",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "891774d66b6bcf4294a9b89ccce84ba39c2edd5e533e121141ddf6805970166f",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
     },
     {
       "repo": "sendaifun/skills",
@@ -2279,6 +2269,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@06b36b8b"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-cursor/skills/phantom",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "ab2a69802578ea680c9a95bdaacbfb3d07c2cdd2cf565226d2ed0fbddc648046",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
     },
     {
       "repo": "sendaifun/skills",
@@ -2299,16 +2299,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@06b36b8b"
-    },
-    {
-      "repo": "helius-labs/core-ai",
-      "skill_path": ".agents/skills/helius-okx",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "25b35c18b0dceea83878c43bb8101e9cda0f760402a3023dcd0c8b9b989036d2",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -2351,16 +2341,6 @@
       "version": "main@96cf2c4a"
     },
     {
-      "repo": "helius-labs/core-ai",
-      "skill_path": ".agents/skills/helius",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "c0c0f518d6aca9c8660936c849629a52b4f04a8f4c4bab877efa6361c5b1b554",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/google/kgsearch",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -2391,16 +2371,6 @@
       "version": "main@72246c1d"
     },
     {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-cursor/skills/phantom",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "ee63cebb22e8560d9367f18c07722823ad5801de82111d602450a7aa18afb93a",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/alibaba/anytrans",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -2411,16 +2381,6 @@
       "version": "main@2f0def0f"
     },
     {
-      "repo": "helius-labs/core-ai",
-      "skill_path": "helius-plugin/skills/dflow",
-      "commit_sha": "9fcc4f52863058c9a3cf13b01d204374bd031e02",
-      "content_sha256": "fe6ad363747dda626a11cdced9c8dd0fdbcdcee2e477a69b346b7783ca6f28f8",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@9fcc4f52"
-    },
-    {
       "repo": "sendaifun/solana-new",
       "skill_path": "skills/build/build-data-pipeline",
       "commit_sha": "38a494a21a3b0673e2fd581623a7f80861abd83b",
@@ -2429,6 +2389,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@38a494a2"
+    },
+    {
+      "repo": "0sumTX/sol-skill-verify",
+      "skill_path": "skills/sol-skill-verify",
+      "commit_sha": "dee9404c06be97c74af02f599d2a5fb301915b7c",
+      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@dee9404c"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -2449,6 +2419,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@7b651b91"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-skills/helius-okx",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "8a181c718bede10b08be3927eb708a69fc6af70cce67c8bd1b5026077a9884ec",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
     },
     {
       "repo": "sendaifun/skills",
@@ -2481,6 +2461,16 @@
       "version": "main@06b36b8b"
     },
     {
+      "repo": "helius-labs/core-ai",
+      "skill_path": ".agents/skills/helius-okx",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "25b35c18b0dceea83878c43bb8101e9cda0f760402a3023dcd0c8b9b989036d2",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/google/addressvalidation",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -2499,6 +2489,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@f949a43e"
+    },
+    {
+      "repo": "helius-labs/core-ai",
+      "skill_path": "helius-plugin/skills/dflow",
+      "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
+      "content_sha256": "fe6ad363747dda626a11cdced9c8dd0fdbcdcee2e477a69b346b7783ca6f28f8",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@9df80a09"
     },
     {
       "repo": "sendaifun/skills",
