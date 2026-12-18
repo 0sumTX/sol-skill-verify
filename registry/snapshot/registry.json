@@ -1,13 +1,13 @@
 {
   "spec": "sol-skill-verify:merkle:v1",
   "cluster": "mainnet-beta",
-  "generatedAt": "2026-12-18T16:15:26.743Z",
-  "merkleRoot": "ac7e863015bc0b0d5380485119d9fd7a2586696752d34760a416f0ed62132d31",
+  "generatedAt": "2026-12-18T20:33:06.973Z",
+  "merkleRoot": "1adb3bc3e09ed0714c141c1273ded65f88c618254939599818b36d443a6c46bc",
   "skillCount": 255,
   "manifestUri": "https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot",
   "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
   "rootSolscanUrl": "https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
-  "snapshotSeq": "13",
+  "snapshotSeq": "14",
   "issuer": {
     "name": "sol-skill-verify",
     "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
@@ -291,6 +291,16 @@
       "version": "main@5e9958b7"
     },
     {
+      "repo": "solanabr/ai-kit",
+      "skill_path": ".claude/skills/token-extensions",
+      "commit_sha": "3177948b40d7e542598958a26154c05f8d73b8f0",
+      "content_sha256": "2287525aadbde3abc20e5d280ebdfe5db18c9eb1cff57e0e210c2f66ea94af69",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@3177948b"
+    },
+    {
       "repo": "sendaifun/skills",
       "skill_path": "skills/pumpfun",
       "commit_sha": "06b36b8b420e705ffd57b29e463f01093959d8d4",
@@ -469,6 +479,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@a7aa99cc"
+    },
+    {
+      "repo": "solanabr/ai-kit",
+      "skill_path": ".claude/skills",
+      "commit_sha": "3177948b40d7e542598958a26154c05f8d73b8f0",
+      "content_sha256": "513d603372255831afd15da99f6a3adec5e01a2b2c60af9e1e5eece3fb672035",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 2,
+      "version": "main@3177948b"
     },
     {
       "repo": "sendaifun/skills",
@@ -1121,16 +1141,6 @@
       "version": "main@5e9958b7"
     },
     {
-      "repo": "solanabr/ai-kit",
-      "skill_path": ".claude/skills/token-extensions",
-      "commit_sha": "72246c1ddc420cb60ee2b9200c760ad00fc03e2a",
-      "content_sha256": "2287525aadbde3abc20e5d280ebdfe5db18c9eb1cff57e0e210c2f66ea94af69",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@72246c1d"
-    },
-    {
       "repo": "solana-mobile/solana-mobile-dev-skill",
       "skill_path": "skills/seeker-domains",
       "commit_sha": "5e9958b71a0dd54904eeafc429ac176bf574108d",
@@ -1321,6 +1331,16 @@
       "version": "main@0f52958e"
     },
     {
+      "repo": "solanabr/ai-kit",
+      "skill_path": "plugin/skills/solana-ai-kit",
+      "commit_sha": "3177948b40d7e542598958a26154c05f8d73b8f0",
+      "content_sha256": "39eb9f81758db9d4dcfc1b5c8b61df578769509620829984c5a48436ba51a332",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 2,
+      "version": "main@3177948b"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/dynamic/environments",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -1391,6 +1411,16 @@
       "version": "main@2f0def0f"
     },
     {
+      "repo": "solanabr/ai-kit",
+      "skill_path": ".claude/skills/skill-packs",
+      "commit_sha": "3177948b40d7e542598958a26154c05f8d73b8f0",
+      "content_sha256": "c10108586b440f9152a7419e2fcc17f4accf55a74119d4f818bf8f390dbfeaaa",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@3177948b"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/google/speech",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -1399,6 +1429,16 @@
       "pay_to": "Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP",
       "risk_flags": 0,
       "version": "main@2f0def0f"
+    },
+    {
+      "repo": "0sumTX/sol-skill-verify",
+      "skill_path": "skills/sol-skill-verify",
+      "commit_sha": "8c75f4551e2050126bf5d7ecf185367deba223b8",
+      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@8c75f455"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -1861,16 +1901,6 @@
       "version": "main@2f0def0f"
     },
     {
-      "repo": "solanabr/ai-kit",
-      "skill_path": ".claude/skills/skill-packs",
-      "commit_sha": "72246c1ddc420cb60ee2b9200c760ad00fc03e2a",
-      "content_sha256": "c10108586b440f9152a7419e2fcc17f4accf55a74119d4f818bf8f390dbfeaaa",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@72246c1d"
-    },
-    {
       "repo": "helius-labs/core-ai",
       "skill_path": ".agents/skills/helius-jupiter",
       "commit_sha": "9df80a0900382dcc65fe6622286ad6e67b2b3f54",
@@ -1879,16 +1909,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@9df80a09"
-    },
-    {
-      "repo": "0sumTX/sol-skill-verify",
-      "skill_path": "skills/sol-skill-verify",
-      "commit_sha": "344a136db9b40b7ee36809cb6cc806a1c6fab653",
-      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@344a136d"
     },
     {
       "repo": "GMGNAI/gmgn-skills",
@@ -2131,16 +2151,6 @@
       "version": "main@38a494a2"
     },
     {
-      "repo": "solanabr/ai-kit",
-      "skill_path": ".claude/skills",
-      "commit_sha": "72246c1ddc420cb60ee2b9200c760ad00fc03e2a",
-      "content_sha256": "5f305f1ba49639419863349a267c13f83b84df5ca01f4e7f1ac15c002a5e8129",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 2,
-      "version": "main@72246c1d"
-    },
-    {
       "repo": "quiknode-labs/solana-anchor-claude-skill",
       "skill_path": "skills/solana",
       "commit_sha": "829845d13f307421f9dc33694252b41e424cf132",
@@ -2369,16 +2379,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@38a494a2"
-    },
-    {
-      "repo": "solanabr/ai-kit",
-      "skill_path": "plugin/skills/solana-ai-kit",
-      "commit_sha": "72246c1ddc420cb60ee2b9200c760ad00fc03e2a",
-      "content_sha256": "39eb9f81758db9d4dcfc1b5c8b61df578769509620829984c5a48436ba51a332",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 2,
-      "version": "main@72246c1d"
     },
     {
       "repo": "solana-foundation/pay-skills",
