@@ -3,8 +3,8 @@
 - **Total Skills Verified:** `255` (`179` `SKILL.md` + `76` `PAY.md`, anchored in **1 single SAS PDA**, ~0.003 SOL total)
 - **Live HTTP 402 `payTo` Wallets Pinned:** `52`
 - **Dynamic-DNS Hosts Flagged:** `1`
-- **Merkle Root:** `edae908ec5fc391cc33911069f88601f6d7780be9ec0c2a6b6f3fcdb56b2b844`
-- **Generated:** `2026-12-19T06:12:17.410Z`
+- **Merkle Root:** `083d6fd327505f194fb278b7eaa03082a80707de9e3d6aa57a700dec24b4fa6f`
+- **Generated:** `2026-12-19T12:00:49.791Z`
 - **Live Onchain Root PDA:** [`BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V`](https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V)
 
 ## Quarantined Changes (4)
@@ -71,7 +71,6 @@
 | `SKILL.md` | `sendaifun/skills` | `skills/solana-kit-migration` | [`06b36b8b`](https://github.com/sendaifun/skills/commit/06b36b8b420e705ffd57b29e463f01093959d8d4) | clean | — | [`8h`](proofs/7e321f8000dc20cfeb6088d8f694782cf340d00454c82767f72cbeec30038734.json) |
 | `PAY.md` | `solana-foundation/pay-skills` | `providers/cryptorefills/shopping` | [`2f0def0f`](https://github.com/solana-foundation/pay-skills/commit/2f0def0f857f10ae7fe0c60ab4e1541210407f34) | clean | `https://solana.x402.cryptorefills.com` | [`8h`](proofs/ebd02527673b8afd197ede18cc21b11246e7ae325e483609e4532efac6e2eccf.json) |
 | `SKILL.md` | `helius-labs/core-ai` | `helius-skills/helius` | [`2729aa87`](https://github.com/helius-labs/core-ai/commit/2729aa87175cdee20f1bb014a372661a04cb7082) | clean | — | [`8h`](proofs/d688296261427342b77c904d2d15e2ab08bd5be6ad14b2a0fe11fa134873d7b7.json) |
-| `SKILL.md` | `0sumTX/sol-skill-verify` | `skills/sol-skill-verify` | [`f25f5653`](https://github.com/0sumTX/sol-skill-verify/commit/f25f56532880b6c36d169e94f2cabeb54077d219) | clean | — | [`8h`](proofs/79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd.json) |
 | `PAY.md` | `solana-foundation/pay-skills` | `providers/solana-foundation/alibaba/captcha` | [`2f0def0f`](https://github.com/solana-foundation/pay-skills/commit/2f0def0f857f10ae7fe0c60ab4e1541210407f34) | clean | `https://captcha.alibaba.gateway-402.com` → [`Cs2z..uEqP`](https://solscan.io/account/Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP) | [`8h`](proofs/874dad1c1e9d9edb1ddf9b9141d4c583eba73fb7bede6ee0b204f3e9f8d67380.json) |
 | `PAY.md` | `solana-foundation/pay-skills` | `providers/solana-foundation/google/documentai` | [`2f0def0f`](https://github.com/solana-foundation/pay-skills/commit/2f0def0f857f10ae7fe0c60ab4e1541210407f34) | clean | `https://documentai.google.gateway-402.com` | [`8h`](proofs/cabac2d3998a0d64cbb1bd1b7763a04ccc38dba3c4d8fbdf3d480809734902e1.json) |
 | `PAY.md` | `solana-foundation/pay-skills` | `providers/solana-foundation/alibaba/saf` | [`2f0def0f`](https://github.com/solana-foundation/pay-skills/commit/2f0def0f857f10ae7fe0c60ab4e1541210407f34) | clean | `https://saf.alibaba.gateway-402.com` → [`Cs2z..uEqP`](https://solscan.io/account/Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP) | [`8h`](proofs/198bfd3e86e1cf1f9347f9f59fe6902f2f7d2614324a47c3cf51c4cec45c4a59.json) |
@@ -135,6 +134,7 @@
 | `SKILL.md` | `sendaifun/skills` | `skills/quicknode` | [`06b36b8b`](https://github.com/sendaifun/skills/commit/06b36b8b420e705ffd57b29e463f01093959d8d4) | clean | — | [`8h`](proofs/d6dd69476fdd1d05cffc3eee52fc67ecad864252d6df619b75eca5cb1dff7475.json) |
 | `SKILL.md` | `sendaifun/solana-new` | `skills/build/build-mobile` | [`38a494a2`](https://github.com/sendaifun/solana-new/commit/38a494a21a3b0673e2fd581623a7f80861abd83b) | clean | — | [`8h`](proofs/8d5530e0927497328480ff127f334573369b25d0fdb34a71c83a2c0ed2c4be05.json) |
 | `SKILL.md` | `solana-mobile/solana-mobile-dev-skill` | `skills/seeker-connect` | [`5e9958b7`](https://github.com/solana-mobile/solana-mobile-dev-skill/commit/5e9958b71a0dd54904eeafc429ac176bf574108d) | clean | — | [`8h`](proofs/0c53d105d7a375643494527ef905a5a5e4683e4902802535cce456b613d36502.json) |
+| `SKILL.md` | `0sumTX/sol-skill-verify` | `skills/sol-skill-verify` | [`98effb90`](https://github.com/0sumTX/sol-skill-verify/commit/98effb90bdd886029995ec5a043eec63b0132ceb) | clean | — | [`8h`](proofs/79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd.json) |
 | `SKILL.md` | `solana-mobile/solana-mobile-dev-skill` | `skills/seeker-domains` | [`5e9958b7`](https://github.com/solana-mobile/solana-mobile-dev-skill/commit/5e9958b71a0dd54904eeafc429ac176bf574108d) | clean | — | [`8h`](proofs/2fc40e507d1881100842186eaaf35abbd61077f088a05f2a3fe2355243fdcf2b.json) |
 | `SKILL.md` | `sendaifun/skills` | `skills/pinocchio-development` | [`06b36b8b`](https://github.com/sendaifun/skills/commit/06b36b8b420e705ffd57b29e463f01093959d8d4) | clean | — | [`8h`](proofs/56d9f8e4d03d3e46b3627a906d6263fe58bcb484fc47e63782363089221051fe.json) |
 | `SKILL.md` | `sendaifun/skills` | `skills/metengine` | [`06b36b8b`](https://github.com/sendaifun/skills/commit/06b36b8b420e705ffd57b29e463f01093959d8d4) | clean | — | [`8h`](proofs/aad90a33ba6a080770e18e173340167b05c001148a376959f0799e6eacb628e1.json) |
