@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "083d6fd327505f194fb278b7eaa03082a80707de9e3d6aa57a700dec24b4fa6f",
+  "root": "14819bc7887c2e496bf14b90fb2201a90e1d3042eb25c97dae145226493bc7dc",
   "leafHash": "82cd59cb82d9caacb907d8f11ff3f3c9344834ef36ce790d341964497d0e0c56",
   "leaf": {
     "repo": "Lightprotocol/skills",
@@ -20,6 +20,6 @@
     "ff544ea7aa6611e6cc3fa717c68b4622050ee6fdfab19e8c41f57b8b611658c9",
     "d2d1874a89e1a0ed09a9d8fda8d60b1c794b4a09d0bf8d859c92fe22ae53bffe",
     "b921993f5baa05664357c700724683a10e93c1bdc6e27ccea74a63d929203878",
-    "4e895d7aae7d5a48d14b5497a2f70f31f83e2d3606403281ee5c7d0f08f61e3b"
+    "a88543d4e02fe4a5259ce5f16c907c706ae4ebeabd96ac882574efd3f6c329c4"
   ]
 }
