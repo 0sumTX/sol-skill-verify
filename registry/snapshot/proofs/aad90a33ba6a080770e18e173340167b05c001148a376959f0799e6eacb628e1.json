@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "1adb3bc3e09ed0714c141c1273ded65f88c618254939599818b36d443a6c46bc",
+  "root": "fd2b3f0843a72887a2b3e9627b9ae15ce35a6fadc1fc1b039c3af31117b937a2",
   "leafHash": "6aa3325fdc7a6c10793c5edde5616f4ff3bd14fefff0f58fe24154b490e6dc40",
   "leaf": {
     "repo": "sendaifun/skills",
@@ -20,6 +20,6 @@
     "30ceaa8b2e5736eaefbd2d7e544838504a520f58feda76d12458d58e9d2a2257",
     "7ad34d2a295a5bbf74c3873de46f2d5e2acf4df5f9d6520fe06d6768458c78fd",
     "5ae8571ef91513c104a2b05fa01c3686efbd027508a8bc1da6ff9c26aa077757",
-    "1d61bacc593945687f1b66c6218b576602e2d853ab2e4593ae78cebdc18939db"
+    "b001c2e4eb0f922a7aed842931d6ed16cd01bc9368df1f310f57920bb5c7de94"
   ]
 }

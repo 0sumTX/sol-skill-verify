@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "1adb3bc3e09ed0714c141c1273ded65f88c618254939599818b36d443a6c46bc",
+  "root": "fd2b3f0843a72887a2b3e9627b9ae15ce35a6fadc1fc1b039c3af31117b937a2",
   "leafHash": "21daea59609067db8cf46911ab5dec2c8f211b3cb04ca123966f90c3edfb7d7c",
   "leaf": {
     "repo": "helius-labs/core-ai",
@@ -20,6 +20,6 @@
     "c25433bbb4d11c778e37c88b4dde118ccd594eec808ad48f6736d2569611f899",
     "7e5baef6e1e8ecb16decd995267f85bb9e74229696ad84b2cce736835edd6b15",
     "fe1d68b9cd8814ea83aa81b8481c2af9f4bdc5b2099c162e0b6fe2b52d321485",
-    "1d61bacc593945687f1b66c6218b576602e2d853ab2e4593ae78cebdc18939db"
+    "b001c2e4eb0f922a7aed842931d6ed16cd01bc9368df1f310f57920bb5c7de94"
   ]
 }
