@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "ceaff0e2dd03a7f7f02c3c3fc6d622f2e1925ea98c9727f953bd41100778000a",
+  "root": "235279bc1f36a893c6187f7ef8f4fb0c32dafac5d9435ae2c94d370dfba03901",
   "leafHash": "a139fbde5c94d00bbb8ce2545e0e7ffd9126ef8d91635bceae2228baee7bf033",
   "leaf": {
     "repo": "sendaifun/solana-new",
@@ -15,10 +15,10 @@
   "proof": [
     "a11c71ecb5825c37427ae49cc5a04bf2169d6480145bd2bd3042c88e8196b2cc",
     "0fb80f0017ed466d5872cf147588854904b1e8af03f0c1c6c62b2e019fa4f3ce",
-    "91a4b08ad4a197dca29a3834f51fa0e01f0e24a7f08ede6d9da0e3e221bdc70e",
+    "6f059945341c28febed335112f78bdcd7bdadf329eeff140cbe0a1a8eabd9364",
     "cdd3600d0efccb28eab303d2a0fee91a1ef11af8638059f93d2e1e084d8333ee",
     "e2d49ca1896b3880014bfe0af643f422c24b8ee6ece82fae1b37583eef9ae63d",
-    "2091ad69118d8e5117f90afcbd001d7302027b9f6d21ca62bea823e43f7e1e88",
+    "d4bcee849c3340fedb77c72b74f31460f20caf3e12efabad4fe247fb23b7c578",
     "b921993f5baa05664357c700724683a10e93c1bdc6e27ccea74a63d929203878",
     "cab96dd4ffd87aa54e3ef2057b33850ae90b3d8a0d735c0b017e92a8828d43eb"
   ]

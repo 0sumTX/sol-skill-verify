@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "ceaff0e2dd03a7f7f02c3c3fc6d622f2e1925ea98c9727f953bd41100778000a",
+  "root": "235279bc1f36a893c6187f7ef8f4fb0c32dafac5d9435ae2c94d370dfba03901",
   "leafHash": "e2aaa370f72fdc82cf0ae4f2a8640e6249ef8988cdb9ea121bf42df83e5cc3cd",
   "leaf": {
     "repo": "bitget-wallet-ai-lab/bitget-wallet-skill",
@@ -19,7 +19,7 @@
     "f3229a123b1c2d4d27a515ca5eb445a1439bec95f3c09a72fbe29395c81618d5",
     "f887fa085daa591abdb2eb86bd87fef3217d3306a4e6a9739043882029245503",
     "4cbf33e1fa12088339053f5497dc8fc60e097abe9642022e54b0f24e215f6f04",
-    "37eab313ff7084c8cd0f899406b2d0af12b1643e5ce9c91a469e3d839cffc009",
+    "cac7cb695cf809b9f79e44a2fdbac5faf867730b7adda2e439f3f1ff9384818f",
     "cab96dd4ffd87aa54e3ef2057b33850ae90b3d8a0d735c0b017e92a8828d43eb"
   ]
 }

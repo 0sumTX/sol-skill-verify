@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "ceaff0e2dd03a7f7f02c3c3fc6d622f2e1925ea98c9727f953bd41100778000a",
+  "root": "235279bc1f36a893c6187f7ef8f4fb0c32dafac5d9435ae2c94d370dfba03901",
   "leafHash": "c6cfa3ae9078ff2ccf19ac2be49bfe7cbbc3c1aa4c92f07579684367f607d1c1",
   "leaf": {
     "repo": "quiknode-labs/blockchain-skills",
@@ -19,7 +19,7 @@
     "f6dcafbbe98268ae30149a9bfaa8133e888ac3bfe732597bf00d66bdace6662a",
     "ceb8c4326351d95188c39d2d6871e12e42c66a59ba2d16544f21bcd94b8a6746",
     "5895f4e6d2dfd3e53572bc5e30cc48643fc75bbce0daf8e88aa06fd024372bb1",
-    "37eab313ff7084c8cd0f899406b2d0af12b1643e5ce9c91a469e3d839cffc009",
+    "cac7cb695cf809b9f79e44a2fdbac5faf867730b7adda2e439f3f1ff9384818f",
     "cab96dd4ffd87aa54e3ef2057b33850ae90b3d8a0d735c0b017e92a8828d43eb"
   ]
 }
