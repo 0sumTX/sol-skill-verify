@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "0e3aaf952e5d6b90bd729b8914e08d5dece7ea6f500158217bdce6a34920cf7e",
+  "root": "58dbd2e82eeb606ee1c832b18e9878673aa096e10ddb0ffd664b6ab14eb7272f",
   "leafHash": "f91f3b34aefbaa6ed8b292c01dfee60232bcead40afbcf3146da58aca413a936",
   "leaf": {
     "repo": "GMGNAI/gmgn-skills",
@@ -19,7 +19,7 @@
     "71a07286b3224ddae8844388e2b611988729697b0c79a82b2f4813ff6eb2c955",
     "3abd4bb5d7c8d434e06e73080462cdc88c597eb3b2c7ae26914beefc1fc38eea",
     "4c296fd045b09b64ad949bb14cc4b2c404dfbd43a98bfdcee6755948a6ac7de5",
-    "00fb28d3099b962007d7cdedbccca6d146a6c811b59d12447b1118fe9310e0c2",
-    "a9662904f64364d1db3e7601fa1b2e878ad5de79ddcb31895d971b7d617e8cb6"
+    "c84b32f94c8bc8449885774bcf102a09cd5f53f10e56dbab52cddeee3452d5f5",
+    "e01be7b8a14797e12ce9b482be30674b837ae4eff6a5cfee1b26e58dcd330ad5"
   ]
 }

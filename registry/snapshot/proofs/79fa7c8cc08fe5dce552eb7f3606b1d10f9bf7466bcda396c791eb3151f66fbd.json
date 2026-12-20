@@ -1,25 +1,25 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "0e3aaf952e5d6b90bd729b8914e08d5dece7ea6f500158217bdce6a34920cf7e",
-  "leafHash": "4a89e70e0f43f048c8a464a9f061d8487cf6733d63ab33e39d407950e092bcb0",
+  "root": "58dbd2e82eeb606ee1c832b18e9878673aa096e10ddb0ffd664b6ab14eb7272f",
+  "leafHash": "8ccbc67f49dc043df47dac83156ef69947e6ebf3d070845c91577f77c47c5e58",
   "leaf": {
     "repo": "0sumTX/sol-skill-verify",
     "skill_path": "skills/sol-skill-verify",
-    "commit_sha": "6c03468d70d1278c775700356d0cacafb5a72bcd",
+    "commit_sha": "94b98ce4172ec1480bb55f7a0e3690c62ea2667d",
     "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
     "service_url": "",
     "pay_to": "",
     "risk_flags": 0,
-    "version": "main@6c03468d"
+    "version": "main@94b98ce4"
   },
   "proof": [
-    "4b8856b4cea8bcf909744c2dcc9607d0decae4851a1c1eac9cdfb995a72b854f",
-    "71bb9f4469188cdf70525107488b23e681acf268c97ab36bd005ff1193f4db60",
-    "82b236e5c9d9c2bc40efa32f9789c17f04449271a3f5d6bd6df02ddc1db213eb",
-    "bac94c7d3891896dcca5ac9f1d57e4b0ffce277c602ff23f465d2aacea1ce16d",
-    "094aad50eae1c90684b55445b9085f8332a434356c1e83d891a67cecce6a772c",
-    "b3c61d04f545f36772873f6731f2ba65b8d67ab938de99b750046a48e5f11d67",
-    "081d4d9c223d01f091dbff2ad1089e4e44b92e5117dc1ef12848901a5656335a",
-    "ebb4ff5d84961ac590b4ac19185f6858435dc8c9afbbb187b7ad8c2d47f2bd59"
+    "8da84704df986133794c77cfbb1e58162dcbee3ca2767b41057b9a84d31d4c77",
+    "d24dd250edcf660a6a5e75a1764452563951ec578570c86ccb00c913a1e4c622",
+    "2fd0bb49315858f7f201013c617e4236def9a28ac64a99222c90ab7bbf2540af",
+    "bee963c5e89a108f7a6479822375ea94a50fcaab4c4ee80c48758c5a808c0ca9",
+    "306151d88f85ad68ae599c6e999979de5961251731d69abb379bb3b9a5ee20c3",
+    "e6d07c0e4235b20cf7fbbef866bce008c9b179a6b2cc3276413c479fc6846e28",
+    "8bd26870e0a2bbd20e3bf2ab783e15fcd8d45c4bce78e7046a187110f2739083",
+    "e01be7b8a14797e12ce9b482be30674b837ae4eff6a5cfee1b26e58dcd330ad5"
   ]
 }
