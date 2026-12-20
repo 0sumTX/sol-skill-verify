@@ -3,8 +3,8 @@
 - **Total Skills Verified:** `255` (`179` `SKILL.md` + `76` `PAY.md`, anchored in **1 single SAS PDA**, ~0.003 SOL total)
 - **Live HTTP 402 `payTo` Wallets Pinned:** `52`
 - **Dynamic-DNS Hosts Flagged:** `1`
-- **Merkle Root:** `235279bc1f36a893c6187f7ef8f4fb0c32dafac5d9435ae2c94d370dfba03901`
-- **Generated:** `2026-12-19T23:04:14.237Z`
+- **Merkle Root:** `256dff3848d43b54c0d318e956424db9ed17ac42176e877c854257c464fa9840`
+- **Generated:** `2026-12-20T01:55:32.761Z`
 - **Live Onchain Root PDA:** [`BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V`](https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V)
 
 ## Quarantined Changes (4)
@@ -183,7 +183,6 @@
 | `SKILL.md` | `GMGNAI/gmgn-skills` | `skills/gmgn-cooking` | [`a7aa99cc`](https://github.com/GMGNAI/gmgn-skills/commit/a7aa99cc826962d833114aaa4a109772a9f070e6) | clean | — | [`8h`](proofs/573325b41b133eceb1478d7c90a3a5e860e9e51b9d856e05d48af82ec48ace1f.json) |
 | `PAY.md` | `solana-foundation/pay-skills` | `providers/solana-foundation/alibaba/facebody` | [`2f0def0f`](https://github.com/solana-foundation/pay-skills/commit/2f0def0f857f10ae7fe0c60ab4e1541210407f34) | clean | `https://facebody.alibaba.gateway-402.com` → [`Cs2z..uEqP`](https://solscan.io/account/Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP) | [`8h`](proofs/7a3e8e61f8f24a44a6cff073063db912e2f707ec5f5c1e35e227174c28fc3d57.json) |
 | `PAY.md` | `solana-foundation/pay-skills` | `providers/nansen-ai/nansen-api` | [`2f0def0f`](https://github.com/solana-foundation/pay-skills/commit/2f0def0f857f10ae7fe0c60ab4e1541210407f34) | clean | `https://api.nansen.ai` → [`J7Zv..PZYx`](https://solscan.io/account/J7ZvJEspvwP1oRxQZ7mYmNmT22NTm3GWq3t7HEbvPZYx) | [`8h`](proofs/c99d3cf4a32f1a344764fd60ef4cb754494ae30343741919be4b6ea6d907714a.json) |
-| `SKILL.md` | `0sumTX/sol-skill-verify` | `skills/sol-skill-verify` | [`f977422c`](https://github.com/0sumTX/sol-skill-verify/commit/f977422c75c9479565673fb34abab4ca89bc80c9) | clean | — | [`8h`](proofs/79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd.json) |
 | `SKILL.md` | `Lightprotocol/skills` | `skills/zk` | [`0f52958e`](https://github.com/Lightprotocol/skills/commit/0f52958edd1872d43c9d94fd58f558abb250789a) | clean | — | [`8h`](proofs/1cdd72b4cd0272e6ebdbbedc41578e46bdf50d21ee8b46e23095df9ade69253a.json) |
 | `PAY.md` | `solana-foundation/pay-skills` | `providers/dynamic/checkout` | [`2f0def0f`](https://github.com/solana-foundation/pay-skills/commit/2f0def0f857f10ae7fe0c60ab4e1541210407f34) | clean | `https://app.dynamicauth.com/api/v0` | [`8h`](proofs/3aa035e5d5776e6add67a1a5a8ef999fd14cffebc966327ce4d33bf699e57b91.json) |
 | `SKILL.md` | `sendaifun/skills` | `skills/coingecko` | [`06b36b8b`](https://github.com/sendaifun/skills/commit/06b36b8b420e705ffd57b29e463f01093959d8d4) | clean | — | [`8h`](proofs/eb34967595e9e9f4ee20bc035036180508407ecd5516923d0d9609bb1be86944.json) |
@@ -209,6 +208,7 @@
 | `SKILL.md` | `helius-labs/core-ai` | `helius-plugin/skills/svm` | [`2729aa87`](https://github.com/helius-labs/core-ai/commit/2729aa87175cdee20f1bb014a372661a04cb7082) | clean | — | [`8h`](proofs/02acdebe60a1aca47c653c8ad00dda94b60c1bd62d0a8480f122987529ffdbb0.json) |
 | `PAY.md` | `solana-foundation/pay-skills` | `providers/solana-foundation/alibaba/intelligentspeechinteraction` | [`2f0def0f`](https://github.com/solana-foundation/pay-skills/commit/2f0def0f857f10ae7fe0c60ab4e1541210407f34) | clean | `https://intelligentspeechinteraction.alibaba.gateway-402.com` → [`Cs2z..uEqP`](https://solscan.io/account/Cs2zdfUNonRdRGsiZUQQLdTxzxVvJZmgiX2mpLYKuEqP) | [`8h`](proofs/8aa9e63f15599e397699b8644751a7237066b1b35d25f0a00d0a01c341001a2a.json) |
 | `SKILL.md` | `Lightprotocol/skills` | `skills/ask-mcp` | [`0f52958e`](https://github.com/Lightprotocol/skills/commit/0f52958edd1872d43c9d94fd58f558abb250789a) | clean | — | [`8h`](proofs/66fa1e761e3c4a3356733096c65a18e7f10b291e8195dd82bb945e527c0caa34.json) |
+| `SKILL.md` | `0sumTX/sol-skill-verify` | `skills/sol-skill-verify` | [`440a1e60`](https://github.com/0sumTX/sol-skill-verify/commit/440a1e605111f8f22e5ef69650efe8c0e5bf48ca) | clean | — | [`8h`](proofs/79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd.json) |
 | `SKILL.md` | `helius-labs/core-ai` | `.agents/skills/helius` | [`2729aa87`](https://github.com/helius-labs/core-ai/commit/2729aa87175cdee20f1bb014a372661a04cb7082) | clean | — | [`8h`](proofs/616b516b8635e64239f13ce2f04efdf8ba328c8161c85f52ce3a746304f20ee1.json) |
 | `SKILL.md` | `helius-labs/core-ai` | `helius-plugin/skills/okx` | [`2729aa87`](https://github.com/helius-labs/core-ai/commit/2729aa87175cdee20f1bb014a372661a04cb7082) | clean | — | [`8h`](proofs/9476d6878ed2f97fc8a70144515c88133b6f275e2301042e0fed20a80f661d95.json) |
 | `PAY.md` | `solana-foundation/pay-skills` | `providers/blockrun/blockrun` | [`2f0def0f`](https://github.com/solana-foundation/pay-skills/commit/2f0def0f857f10ae7fe0c60ab4e1541210407f34) | clean | `https://sol.blockrun.ai` | [`8h`](proofs/06302a2601a7fc9efaf63b11d137ff930d56227984ca95186139211707f1b55a.json) |

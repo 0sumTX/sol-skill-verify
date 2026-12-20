@@ -1,13 +1,13 @@
 {
   "spec": "sol-skill-verify:merkle:v1",
   "cluster": "mainnet-beta",
-  "generatedAt": "2026-12-19T23:04:14.237Z",
-  "merkleRoot": "235279bc1f36a893c6187f7ef8f4fb0c32dafac5d9435ae2c94d370dfba03901",
+  "generatedAt": "2026-12-20T01:55:32.761Z",
+  "merkleRoot": "256dff3848d43b54c0d318e956424db9ed17ac42176e877c854257c464fa9840",
   "skillCount": 255,
   "manifestUri": "https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot",
   "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
   "rootSolscanUrl": "https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
-  "snapshotSeq": "20",
+  "snapshotSeq": "21",
   "issuer": {
     "name": "sol-skill-verify",
     "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
@@ -1671,16 +1671,6 @@
       "version": "main@2f0def0f"
     },
     {
-      "repo": "0sumTX/sol-skill-verify",
-      "skill_path": "skills/sol-skill-verify",
-      "commit_sha": "f977422c75c9479565673fb34abab4ca89bc80c9",
-      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@f977422c"
-    },
-    {
       "repo": "Lightprotocol/skills",
       "skill_path": "skills/zk",
       "commit_sha": "0f52958edd1872d43c9d94fd58f558abb250789a",
@@ -1929,6 +1919,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@0f52958e"
+    },
+    {
+      "repo": "0sumTX/sol-skill-verify",
+      "skill_path": "skills/sol-skill-verify",
+      "commit_sha": "440a1e605111f8f22e5ef69650efe8c0e5bf48ca",
+      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@440a1e60"
     },
     {
       "repo": "helius-labs/core-ai",
