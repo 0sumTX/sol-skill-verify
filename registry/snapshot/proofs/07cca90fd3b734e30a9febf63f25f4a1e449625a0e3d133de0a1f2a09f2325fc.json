@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "55f06af3e1140d108d70f5508ed59a8b1bc7691a8fc008599bfef6a4ebacf4cb",
+  "root": "0e3aaf952e5d6b90bd729b8914e08d5dece7ea6f500158217bdce6a34920cf7e",
   "leafHash": "371440d0f185c94b803bc87cfa2767d4628831a170a7ebfb0abde93e6cb44fbc",
   "leaf": {
     "repo": "alchemyplatform/skills",
@@ -19,7 +19,7 @@
     "b1cdc88754f8f896e75e19c0453c16b0cd355cbfc356511de84458c50c2d4633",
     "a1f69a6ff4d9623bddba207820dadd92a0a7205afbbc3e7bfefcec99685b2509",
     "8d15cb698b273768ad9fa0de5e97969f52e89fafc3ac6c7c3b1fde96efff4860",
-    "c5547be880198f275139861c96c4fa64bc046019c84f6879a7bc8c8c6272321a",
-    "f7baa403059b017d208a6eee235f57408516a658ca0f62ae055e559d01050639"
+    "8d674393afc5bcb388e35dd3e8bc6651eb1d7963f780b0cc2e2cbca06eab0c1b",
+    "ebb4ff5d84961ac590b4ac19185f6858435dc8c9afbbb187b7ad8c2d47f2bd59"
   ]
 }
