@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "58dbd2e82eeb606ee1c832b18e9878673aa096e10ddb0ffd664b6ab14eb7272f",
+  "root": "5c3b60d140db845d21b8a79a3ac914e1b555b9fbcdab4e900206ad4c954ffbc9",
   "leafHash": "c872cb9a7cdfd173f9b60b036c4b4889405e8cc48c327027648965c519cbb44e",
   "leaf": {
     "repo": "solana-mobile/solana-mobile-dev-skill",
@@ -19,7 +19,7 @@
     "f6dcafbbe98268ae30149a9bfaa8133e888ac3bfe732597bf00d66bdace6662a",
     "b70a37aad19873594848ed51ca8f1e75153bc4ef5bb4fe499952d2506071c585",
     "5e5118676ff029eedd5f47bf1db6732860acdd40214551a9a182b288bfdc8964",
-    "c84b32f94c8bc8449885774bcf102a09cd5f53f10e56dbab52cddeee3452d5f5",
+    "8ef4bc36ebce369ca014bde5abd6a36b6e0d88f9ee8dffcba588cc7fd3cf539f",
     "e01be7b8a14797e12ce9b482be30674b837ae4eff6a5cfee1b26e58dcd330ad5"
   ]
 }

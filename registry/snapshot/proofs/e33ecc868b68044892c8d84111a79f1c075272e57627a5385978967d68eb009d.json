@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "58dbd2e82eeb606ee1c832b18e9878673aa096e10ddb0ffd664b6ab14eb7272f",
+  "root": "5c3b60d140db845d21b8a79a3ac914e1b555b9fbcdab4e900206ad4c954ffbc9",
   "leafHash": "ef4af71a81408b54b980e28282e187a27b128a4a6a9354330d157512b418cce5",
   "leaf": {
     "repo": "sendaifun/solana-new",
@@ -19,7 +19,7 @@
     "f9e476c51a5c7031403ed8d57826d6aad205ef5f4689a55e6876d4901eec270c",
     "f887fa085daa591abdb2eb86bd87fef3217d3306a4e6a9739043882029245503",
     "4c296fd045b09b64ad949bb14cc4b2c404dfbd43a98bfdcee6755948a6ac7de5",
-    "c84b32f94c8bc8449885774bcf102a09cd5f53f10e56dbab52cddeee3452d5f5",
+    "8ef4bc36ebce369ca014bde5abd6a36b6e0d88f9ee8dffcba588cc7fd3cf539f",
     "e01be7b8a14797e12ce9b482be30674b837ae4eff6a5cfee1b26e58dcd330ad5"
   ]
 }
