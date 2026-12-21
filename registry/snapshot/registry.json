@@ -1,13 +1,13 @@
 {
   "spec": "sol-skill-verify:merkle:v1",
   "cluster": "mainnet-beta",
-  "generatedAt": "2026-12-21T05:34:47.027Z",
-  "merkleRoot": "5c3b60d140db845d21b8a79a3ac914e1b555b9fbcdab4e900206ad4c954ffbc9",
+  "generatedAt": "2026-12-21T15:10:35.902Z",
+  "merkleRoot": "a72a342acd2c0dbf95510d4a84c086cac45b8e323f17498bc9db0d5ab6f13c7d",
   "skillCount": 255,
   "manifestUri": "https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot",
   "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
   "rootSolscanUrl": "https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
-  "snapshotSeq": "25",
+  "snapshotSeq": "26",
   "issuer": {
     "name": "sol-skill-verify",
     "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
@@ -239,6 +239,16 @@
       "pay_to": "9246XrsAEKH6hAyEQe5PvdpUL1p5Ktj9c7ySnwQn6ois",
       "risk_flags": 0,
       "version": "main@2f0def0f"
+    },
+    {
+      "repo": "0sumTX/sol-skill-verify",
+      "skill_path": "skills/sol-skill-verify",
+      "commit_sha": "d279202c48e2f36e1c55894ae71472af5227f8a8",
+      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@d279202c"
     },
     {
       "repo": "GMGNAI/gmgn-skills",
@@ -619,6 +629,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@f949a43e"
+    },
+    {
+      "repo": "magicblock-labs/magicblock-dev-skill",
+      "skill_path": "skill",
+      "commit_sha": "96b112120ad42d9fde6110499712cf4cef3483b2",
+      "content_sha256": "8c02860881c8b2453d3359630f2685df399c6b12e93a9761f6361f3fb9f0cd12",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@96b11212"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -1479,16 +1499,6 @@
       "pay_to": "3Wuj6VjJXuCmQZjGRhW56xbEk6TzCyMEUVRZgLBYNE2Z",
       "risk_flags": 0,
       "version": "main@2f0def0f"
-    },
-    {
-      "repo": "0sumTX/sol-skill-verify",
-      "skill_path": "skills/sol-skill-verify",
-      "commit_sha": "661cc7ccecac5561d82f2573b56263501a5e3c49",
-      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@661cc7cc"
     },
     {
       "repo": "solanabr/ai-kit",
@@ -2369,16 +2379,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@5e9958b7"
-    },
-    {
-      "repo": "magicblock-labs/magicblock-dev-skill",
-      "skill_path": "skill",
-      "commit_sha": "96cf2c4ad76ef3673032e60c8ca87bac43257f0a",
-      "content_sha256": "647c67d43566f67886fedbb2a2bdc6ca327fc4e89a1e4600f5521efa1c07f531",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@96cf2c4a"
     },
     {
       "repo": "solana-foundation/pay-skills",

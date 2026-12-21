@@ -1,6 +1,6 @@
 {
   "spec": "sol-skill-verify:leaf:v1",
-  "root": "5c3b60d140db845d21b8a79a3ac914e1b555b9fbcdab4e900206ad4c954ffbc9",
+  "root": "a72a342acd2c0dbf95510d4a84c086cac45b8e323f17498bc9db0d5ab6f13c7d",
   "leafHash": "c531bbc9756b99f7ec16025670f5295ff1a25de25d3c9b0bd1b66acfcf94edca",
   "leaf": {
     "repo": "solana-foundation/pay-skills",
@@ -13,13 +13,13 @@
     "version": "main@2f0def0f"
   },
   "proof": [
-    "c6cfa3ae9078ff2ccf19ac2be49bfe7cbbc3c1aa4c92f07579684367f607d1c1",
-    "07fcbe94700bcc8a6df166c0c49eea4d4176221c20fc78693825b7d9766e9d8b",
-    "a45dd56dce495fc628de408ae8ca612cb46c3fd1d3e681eb37096bf0d0d10277",
-    "f6dcafbbe98268ae30149a9bfaa8133e888ac3bfe732597bf00d66bdace6662a",
-    "b70a37aad19873594848ed51ca8f1e75153bc4ef5bb4fe499952d2506071c585",
-    "5e5118676ff029eedd5f47bf1db6732860acdd40214551a9a182b288bfdc8964",
-    "8ef4bc36ebce369ca014bde5abd6a36b6e0d88f9ee8dffcba588cc7fd3cf539f",
-    "e01be7b8a14797e12ce9b482be30674b837ae4eff6a5cfee1b26e58dcd330ad5"
+    "c4a851cc9466f96d8feda7e2fc699363c1d5070bb0f16a6ae31568dae8ea7a74",
+    "d0deb74f7fa140e26d8118053cf011263fa6b2a7336dd4e08bad4a1aaee4440d",
+    "bb83283beffa4dc21ca3c55961614b091d2b694ac8a48ccaadaf8a7e37b8a7fc",
+    "9d5e14cc6f5c622262900b1c7420cc356d035875275596d6c4e8e1cb9b775d83",
+    "69576e193bdccb44c786cf5bf0bb4e33a6c5758c98dc8d6255c707c3b40572c2",
+    "f826eea313fecafdd00d996912f3eb29bfc3ee9b6ef8ecb80e5d168fabbcca93",
+    "5d99709ded419e498a0e119c44c05f826338724ea15dcde7fa593fb22d0bd5e6",
+    "ce323e43eaf1643e909d987321c7f3441ae25baccacee9eb0577e6e5a3790600"
   ]
 }
