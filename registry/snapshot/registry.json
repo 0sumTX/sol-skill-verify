@@ -1,13 +1,13 @@
 {
   "spec": "sol-skill-verify:merkle:v1",
   "cluster": "mainnet-beta",
-  "generatedAt": "2026-12-22T11:33:09.642Z",
-  "merkleRoot": "a4c40ef6fbff8c0762cf050c8e346326a63872b3a1aad9213048df70143d4332",
+  "generatedAt": "2026-12-22T19:19:02.245Z",
+  "merkleRoot": "b1745087411d7995b308592875c997f1914c652ebed84b3bf59d163acd35eec1",
   "skillCount": 255,
   "manifestUri": "https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot",
   "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
   "rootSolscanUrl": "https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
-  "snapshotSeq": "29",
+  "snapshotSeq": "30",
   "issuer": {
     "name": "sol-skill-verify",
     "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
@@ -399,6 +399,16 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@2f0def0f"
+    },
+    {
+      "repo": "metaplex-foundation/skill",
+      "skill_path": "skills/metaplex",
+      "commit_sha": "4fd6ac1b241b81108c4a510c41e54f81432b135f",
+      "content_sha256": "1e0a799a7a873c9858160a5414207018f05c9354ff215e8ced0bb336043b8086",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@4fd6ac1b"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -1041,6 +1051,16 @@
       "version": "main@06b36b8b"
     },
     {
+      "repo": "0sumTX/sol-skill-verify",
+      "skill_path": "skills/sol-skill-verify",
+      "commit_sha": "8cf8cde5bafb220755b5ad64b0ced93a3ffe196e",
+      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@8cf8cde5"
+    },
+    {
       "repo": "solana-foundation/pay-skills",
       "skill_path": "providers/solana-foundation/alibaba/machinetranslation",
       "commit_sha": "2f0def0f857f10ae7fe0c60ab4e1541210407f34",
@@ -1159,16 +1179,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@5e9958b7"
-    },
-    {
-      "repo": "0sumTX/sol-skill-verify",
-      "skill_path": "skills/sol-skill-verify",
-      "commit_sha": "d9d536c82528693bf3392cd0988866bf63dc65ec",
-      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@d9d536c8"
     },
     {
       "repo": "solana-mobile/solana-mobile-dev-skill",
@@ -1449,16 +1459,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@a7aa99cc"
-    },
-    {
-      "repo": "metaplex-foundation/skill",
-      "skill_path": "skills/metaplex",
-      "commit_sha": "78903ce8717c7ecf973a31ebab7023610c5c5082",
-      "content_sha256": "ca9e1b4c20002d827126cfa6c97b7a6c4e7620a6f96ca38a20e545beaf58883f",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@78903ce8"
     },
     {
       "repo": "solana-foundation/pay-skills",
