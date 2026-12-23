@@ -1,13 +1,13 @@
 {
   "spec": "sol-skill-verify:merkle:v1",
   "cluster": "mainnet-beta",
-  "generatedAt": "2026-12-23T05:57:50.993Z",
-  "merkleRoot": "a263f0f673d77aef72df1e6474cb31b5f0efb7fc7ce2c955431dc81469af1fb2",
+  "generatedAt": "2026-12-23T13:44:32.578Z",
+  "merkleRoot": "afb66616120a06a5b2fe7009d7899898dd43003574129549127256c9465357b9",
   "skillCount": 255,
   "manifestUri": "https://raw.githubusercontent.com/0sumTX/sol-skill-verify/main/registry/snapshot",
   "rootPda": "BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
   "rootSolscanUrl": "https://solscan.io/account/BYNtrhMcEsszYGA8VqVzWNNYsv8rWYYDvGwbFaE7a8V",
-  "snapshotSeq": "32",
+  "snapshotSeq": "33",
   "issuer": {
     "name": "sol-skill-verify",
     "credential": "G6c5C3K8zYKf39JXNU5dzFJd3P3EfM3UEY6vi82X8WPv",
@@ -399,16 +399,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@2f0def0f"
-    },
-    {
-      "repo": "metaplex-foundation/skill",
-      "skill_path": "skills/metaplex",
-      "commit_sha": "4fd6ac1b241b81108c4a510c41e54f81432b135f",
-      "content_sha256": "1e0a799a7a873c9858160a5414207018f05c9354ff215e8ced0bb336043b8086",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@4fd6ac1b"
     },
     {
       "repo": "sendaifun/solana-new",
@@ -1049,6 +1039,16 @@
       "pay_to": "",
       "risk_flags": 2,
       "version": "main@06b36b8b"
+    },
+    {
+      "repo": "0sumTX/sol-skill-verify",
+      "skill_path": "skills/sol-skill-verify",
+      "commit_sha": "e56d97f2ad7490e2ee490f47bcdaa8a17e20c1ce",
+      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@e56d97f2"
     },
     {
       "repo": "solana-foundation/pay-skills",
@@ -1811,6 +1811,16 @@
       "version": "main@a7aa99cc"
     },
     {
+      "repo": "metaplex-foundation/skill",
+      "skill_path": "skills/metaplex",
+      "commit_sha": "64696aeb15e1d81a5c49429124297db7384801ea",
+      "content_sha256": "4aa554a7eeb61ca5a5f1f09b9922e804bdad761f3c7eb3ca38efc211c3ec1267",
+      "service_url": "",
+      "pay_to": "",
+      "risk_flags": 0,
+      "version": "main@64696aeb"
+    },
+    {
       "repo": "jup-ag/agent-skills",
       "skill_path": ".plugins/integrate-jupiter/codex/skills/jupiter-vrfd",
       "commit_sha": "f949a43ec473e7a41171b0f11452d8e449f5e423",
@@ -2189,16 +2199,6 @@
       "pay_to": "",
       "risk_flags": 0,
       "version": "main@38a494a2"
-    },
-    {
-      "repo": "0sumTX/sol-skill-verify",
-      "skill_path": "skills/sol-skill-verify",
-      "commit_sha": "802d27c44ff01504b8fdc4d8fa8879ff151e62f3",
-      "content_sha256": "79fa7c8cc08fe5dce552eb7f3606b1d10f9bf7466bcda396c791eb3151f66fbd",
-      "service_url": "",
-      "pay_to": "",
-      "risk_flags": 0,
-      "version": "main@802d27c4"
     },
     {
       "repo": "quiknode-labs/solana-anchor-claude-skill",
